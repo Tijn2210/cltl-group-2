@@ -1,0 +1,152 @@
+{
+  "event1": {
+    "event_type": "leisure",
+    "event_label": "scrolling on phone",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "phone"
+    ],
+    "description": "lay in his bed and scrolled on his phone",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "What did you do at 10 o'clock?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Who were you with?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "What did it involve? For example, what did you eat, make, read or talk about?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "What did you use for it, such as tools, devices or a vehicle?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Where were you?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "At what time exactly did you start?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "lay in my bed and scrolled on my phone"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "no one"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "scrolling on my phone"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "phone"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "in my bed at home"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "10 am"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "1 hour"
+      }
+    ],
+    "where": [
+      "bed of his house",
+      "house",
+      "Amsterdam",
+      "the netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "breakfast",
+      "YouTube"
+    ],
+    "description": "ate breakfast and watched YouTube on his TV",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "What did you do at 11 o'clock?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "have breakfast and watched youtube on my tv"
+      }
+    ],
+    "where": [
+      "his house",
+      "Amsterdam",
+      "the netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "TV"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    }
+  ]
+}

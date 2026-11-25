@@ -40,8 +40,4 @@ htmlcov/
 # Notebook caches
 .ipynb_checkpoints/
 
-# Generated interaction data
-data/collected_days/
-data/emissor/
-data/simulated_days/
 
