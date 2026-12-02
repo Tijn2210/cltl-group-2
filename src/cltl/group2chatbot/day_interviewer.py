@@ -29,7 +29,7 @@ from datetime import datetime
 
 from openai import OpenAI
 
-from src.cltl.demo_chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
+from src.cltl.group2chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
 
 LLAMA_CPP_URL = "http://localhost:8080/v1"
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
