@@ -60,7 +60,7 @@ import re
 import numpy as np
 from scipy.optimize import linear_sum_assignment
 
-from src.cltl.demo_chatbot.day_statistics import get_events, get_role_values, get_turns, get_utterances
+from src.cltl.group2chatbot.day_statistics import get_events, get_role_values, get_turns, get_utterances
 
 ROLES = ["who", "what", "with_what", "with_whom", "where", "when", "how_long"]
 COREFERENCE_ROLES = ["who", "with_whom"]

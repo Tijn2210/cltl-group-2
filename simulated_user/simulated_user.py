@@ -24,8 +24,8 @@ from collections import Counter
 
 from openai import OpenAI
 
-from src.cltl.demo_chatbot.day_interviewer import DayInterviewer, LLAMA_CPP_URL, PROJECT_ROOT
-from src.cltl.demo_chatbot.day_statistics import get_events, get_role_values
+from src.cltl.group2chatbot.day_interviewer import DayInterviewer, LLAMA_CPP_URL, PROJECT_ROOT
+from src.cltl.group2chatbot.day_statistics import get_events, get_role_values
 
 OUTPUT_FOLDER = os.path.join(PROJECT_ROOT, "data", "simulated_days")
 STOP_UTTERANCE = "stop"

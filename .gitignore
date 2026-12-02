@@ -41,3 +41,5 @@ htmlcov/
 .ipynb_checkpoints/
 
 
+#models folder
+./models/

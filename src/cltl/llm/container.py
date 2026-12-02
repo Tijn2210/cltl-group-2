@@ -4,7 +4,7 @@ from cltl.combot.infra.container import InfraContainer
 from cltl.combot.infra.di_container import singleton
 
 from cltl.llm.api import LLM
-from cltl.llm.llama_cpp import LLMImpl
+from cltl.llm.interview_llm import InterviewLLM      # import was replaced to ours
 from cltl.llm.service import LLMService
 
 logger = logging.getLogger(__name__)
@@ -14,8 +14,8 @@ class LLMContainer(InfraContainer):
     @property
     @singleton
     def llm(self) -> LLM:
-        logger.info("Starting LLM through llama_cpp")
-        return LLMImpl.from_config(self.config_manager)
+        logger.info("Starting interview LLM through llama_cpp")
+        return InterviewLLM.from_config(self.config_manager)
 
     @property
     @singleton
