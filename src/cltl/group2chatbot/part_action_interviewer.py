@@ -290,9 +290,10 @@ class Actioninterviewer:
         self.examples = get_example_prompts(days)
         self.schema = get_slot_schema(self.event_types)
 
-        self.state = "name"
+        # changed for standard intro
+        self.state = "introduction"
         self.name = ""
-        self.pronoun = "their"
+        self.pronoun = ""
         self.home = ""
         # the index in PARTS_OF_THE_DAY of the part of the day the agent asks about
         self.part = 0
@@ -330,16 +331,25 @@ class Actioninterviewer:
         return PARTS_OF_THE_DAY[self.part]
 
     ## Talking
+    # def start(self):
+    #     self.turn_id = 1
+    #     return self.speak(Act(
+    #         "Greet the user, say you would like to hear about their day, part by part, and that they can type 'stop' "
+    #         "at any time. Then ask for their name.",
+    #         "Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?"))
+
     def start(self):
         self.turn_id = 1
         return self.speak(Act(
-            "Greet the user, say you would like to hear about their day, part by part, and that they can type 'stop' "
-            "at any time. Then ask for their name.",
-            "Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?"))
+            "",
+            "Hi! I'm Leolani. I'd love to hear about your day! "
+            "You can type 'stop' at any time. "
+            "Before we start, could you tell me your name, "
+            "your pronouns and where you live (city and country)?"))
 
     def speak(self, act: Act):
         """Lets the writer phrase the act, or takes the scripted text, and remembers it as the last question."""
-        text = self.writer.write(self.name or "the user", self.history, act) if self.writer else None
+        text = self.writer.write(self.name or "the user", self.history, act) if self.writer and act.instruction else None
         text = (text or act.fallback) + (" " + act.suffix if act.suffix else "")
         self.question = text
         self.history.append(("Agent", text))
@@ -360,25 +370,76 @@ class Actioninterviewer:
         return reply
 
     ## Getting to know the user
-    def _on_name(self, utterance):
-        self.name = parse_name(utterance)
-        self.state = "pronoun"
-        return Act(f"Say it is nice to meet {self.name}. Then ask clearly which pronouns {self.name} would like you to "
-                   f"use for them in your notes about their day. Name all three options: he/him, she/her or they/them.",
-                   f"Nice to meet you, {self.name}! Which pronouns should I use for you in my notes: "
-                   f"he/him, she/her or they/them?",
-                   keywords=("she", "they"))
+    # def _on_name(self, utterance):
+    #     self.name = parse_name(utterance)
+    #     self.state = "pronoun"
+    #     return Act(f"Say it is nice to meet {self.name}. Then ask clearly which pronouns {self.name} would like you to "
+    #                f"use for them in your notes about their day. Name all three options: he/him, she/her or they/them.",
+    #                f"Nice to meet you, {self.name}! Which pronouns should I use for you in my notes: "
+    #                f"he/him, she/her or they/them?",
+    #                keywords=("she", "they"))
          
          
-    def _on_pronoun(self, utterance):
-        words = set(re.findall(r"[a-z]+", utterance.lower()))
-        self.pronoun = "her" if words & {"she", "her"} else "his" if words & {"he", "him", "his"} else "their"
-        self.state = "home"
-        return Act("Thank them. Then ask where they live, the town and the country.",
-                   "Where do you live? Please give the town and the country.")
+    # def _on_pronoun(self, utterance):
+    #     words = set(re.findall(r"[a-z]+", utterance.lower()))
+    #     self.pronoun = "her" if words & {"she", "her"} else "his" if words & {"he", "him", "his"} else "their"
+    #     self.state = "home"
+    #     return Act("Thank them. Then ask where they live, the town and the country.",
+    #                "Where do you live? Please give the town and the country.")
 
-    def _on_home(self, utterance):
-        self.home = utterance.strip(" .") or "unknown"
+    # def _on_home(self, utterance):
+    #     self.home = utterance.strip(" .") or "unknown"
+    #     return self.ask_part(0)
+    def _on_introduction(self, utterance):
+        """Extract the personal details of the user."""
+        instruction = """
+            Extract the personal details from the user's answer.
+            - name: the name of the user
+            - pronoun: possessive pronoun (his, her or their)
+            - home: city and country where the user lives
+            Only use information provided by the user.
+            Use null if information is missing.
+            """
+
+        schema = {
+            "type": "object",
+            "required": ["name", "pronoun", "home"],
+            "properties": {
+                "name": {"type": ["string", "null"]},
+                "pronoun": {"enum": ["his", "her", "their", None]},
+                "home": {"type": ["string", "null"]}
+            }
+        }
+
+        response = self.client.chat.completions.create(
+            model=self.model, temperature=0,
+            messages=[
+                {"role": "system", "content": instruction},
+                {"role": "user", "content": f"Question: {self.question}\nAnswer: {utterance}"}
+            ],
+            response_format={"type": "json_schema", "json_schema": {
+                "name": "introduction", "schema": schema}}
+        )
+
+        details = parse_json(response.choices[0].message.content)
+
+        self.name = details.get("name") or self.name
+        self.pronoun = details.get("pronoun") or self.pronoun
+        self.home = details.get("home") or self.home
+
+        # Ask for missing information
+        missing = []
+
+        if not self.name:
+            missing.append("your name")
+        if not self.pronoun:
+            missing.append("your pronouns")
+        if not self.home:
+            missing.append("where you live (city and country)")
+
+        if missing:
+            return Act("", f"Could you also tell me {' and '.join(missing)}?")
+
         return self.ask_part(0)
 
     ## Asking for the actions per part of the day
@@ -476,14 +537,14 @@ class Actioninterviewer:
         self.turns.append(("Agent", self.question_id, self.question))
         self.turns.append(("User", self.turn_id, utterance))
 
-        # check which slots have now been answered
-        mentioned = self.get_mentioned_slots()
+        # only check if there are still pending slots, saves 1 call to slot LLM
+        if self.pending_slots:
+            mentioned = self.get_mentioned_slots()
 
-        # remove answered slots from the questions still to ask
-        self.pending_slots = [
-            slot for slot in self.pending_slots
-            if not mentioned.get(slot, False)
-        ]
+            self.pending_slots = [
+                slot for slot in self.pending_slots
+                if not mentioned.get(slot, False)
+            ]
 
         return self.ask_next()
 

@@ -1,0 +1,110 @@
+{
+  "event1": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "egg",
+      "bread",
+      "coffee"
+    ],
+    "description": "ate egg on bread and drank coffee while with his girlfriend",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "That sounds great, Tijn! How did your morning go?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Oh, egg on bread—simple but nice. Tijn, what made that morning breakfast special for you?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Got it! It’s nice to hear you enjoyed breakfast with someone special. How did you get ready to eat that egg on bread?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Ah, perfect timing—so much easier with company. Where did you go after cooking the egg?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Wow, that sounds like a cozy morning start! How long did breakfast take for you in total?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I had breakfast at 9, egg on bread"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "I was with my girlfriend"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Woke up at 8:30, showered and then went to cook the egg with a pan"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "to my room, and i worked from behind my desk on my laptop"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "pan",
+      "mug"
+    ],
+    "with_whom": [
+      "girlfriend"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "girlfriend",
+      "name": "girlfriend",
+      "type": "person",
+      "description": "Tijn's romantic partner",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "girlfriend"
+        }
+      ]
+    }
+  ]
+}
