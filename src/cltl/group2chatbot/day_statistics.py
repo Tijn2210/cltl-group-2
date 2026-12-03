@@ -4,7 +4,7 @@ with_what with their frequencies. The statistics are saved next to the day file 
 
 Run it from the root of the project with one or more day files or folders with day files:
 
-    python -m src.cltl.demo_chatbot.day_statistics data/example_days data/collected_days/day_fred_20261020_1518.json
+    python -m src.cltl.group2chatbot.day_statistics data/example_days data/collected_days/day_fred_20261020_1518.json
 """
 import argparse
 import glob

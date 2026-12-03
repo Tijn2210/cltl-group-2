@@ -1,6 +1,6 @@
 # simulated_user: a simulated user for the day interviewer
 
-Talking to an agent about a day takes a lot of time. This module has a **simulated user** that does it for you: an LLM that plays the person of one of the example days in ```data/example_days``` and answers the questions of the agent. It lets you test an agent, such as the [day interviewer](../demo_chatbot/README.md), on all example days and compare versions of the agent in the same way.
+Talking to an agent about a day takes a lot of time. This module has a **simulated user** that does it for you: an LLM that plays the person of one of the example days in ```data/example_days``` and answers the questions of the agent. It lets you test an agent, such as the [day interviewer](../group2chatbot/README.md), on all example days and compare versions of the agent in the same way.
 
 | File | Contents |
 | --- | --- |

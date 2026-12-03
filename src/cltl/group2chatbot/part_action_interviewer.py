@@ -28,7 +28,7 @@ Start two llama.cpp servers:
 
 !! run the agent from the root of the project:
 
-    python -m src.cltl.demo_chatbot.part_action_interviewer
+    python -m src.cltl.group2chatbot.part_action_interviewer
 
 Type 'stop' at any moment to end the conversation and save the day. Use --plain to run without the writer LLM.
 """
@@ -42,7 +42,7 @@ from datetime import datetime
 
 from openai import OpenAI
 
-from cltl.demo_chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
+from cltl.group2chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
 
 
 SLOT_URL = "http://localhost:8081/v1"
@@ -475,7 +475,18 @@ class Actioninterviewer:
     def _on_slot(self, utterance):
         self.turns.append(("Agent", self.question_id, self.question))
         self.turns.append(("User", self.turn_id, utterance))
+
+        # check which slots have now been answered
+        mentioned = self.get_mentioned_slots()
+
+        # remove answered slots from the questions still to ask
+        self.pending_slots = [
+            slot for slot in self.pending_slots
+            if not mentioned.get(slot, False)
+        ]
+
         return self.ask_next()
+
 
     def save_action(self):
         self.add_event()

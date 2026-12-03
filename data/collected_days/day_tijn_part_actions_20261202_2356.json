@@ -1,0 +1,1096 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up in the bedroom of their house",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Oh, that’s a great place to live—Amsterdam is so vibrant! So, what did you do this morning?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Ah, nine in the morning—that’s pretty relaxed! So, what did waking up actually involve?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "Oh, stepping out of bed alone sounds peaceful enough. How did you get there, did you use anything to help you?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Oh, okay, got it—waking up feels like a big deal when you’re already done with it. You just said \"bro what\" when I asked. Where were you when you woke up?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "How long did it take to get from not being asleep to that point?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I woke up at 9, had breakfast with my girlfriend"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "stepping out of bed"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "bro what, I just woke up"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "In my bedroom of course, do you understand what waking up is"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "a split second, do you know what waking up is"
+      }
+    ],
+    "where": [
+      "bedroom of their house in Amsterdam",
+      "bedroom",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "avocado",
+      "boiled eggs",
+      "bread"
+    ],
+    "description": "ate avocado and boiled eggs on bread",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Oh, that’s a great place to live—Amsterdam is so vibrant! So, what did you do this morning?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "That sounds like a fun little morning routine! What exactly did you eat for breakfast today?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "That sounds so simple compared to what you just described—avocado, eggs, and bread. Where were you when you finished eating?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Oh, that’s a really simple but tasty breakfast for sure. How long did it take to finish eating?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I woke up at 9, had breakfast with my girlfriend"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "avocado and boiled eggs on bread"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "On my couch in the living room"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "living room of their house in Amsterdam",
+      "living room",
+      "their house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "knife",
+      "fork",
+      "plate"
+    ],
+    "with_whom": [
+      "girlfriend"
+    ]
+  },
+  "event3": {
+    "event_type": "work",
+    "event_label": "work on laptop",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "emails"
+    ],
+    "description": "sent emails using Outlook",
+    "agent_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "Oh, right, so much detail about breakfast—any other morning plans before you settled in?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Ah, laptop work sounds productive—what kind of tasks were you doing?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Ah, emails must be smooth work—so what did you use to send them?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Oh, emails on Outlook—that’s efficient. You’re always on top of things. Did you start right after breakfast?"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "Wow, emails and TV in between—got the balance just right. How long did it take before you dove back into the laptop?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Yeah I did some work in my laptop in my room"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "For my job, I sent some emails"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "my laptop, outlook specifically"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "no I watched some tv beforehand"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "1 hour"
+      }
+    ],
+    "where": [
+      "room of their house in Amsterdam",
+      "room",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "study",
+    "event_label": "cycling to university",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "cycled from their home to the Vrije Universiteit van Amsterdam",
+    "agent_turn": [
+      {
+        "turn_id": 34,
+        "utterance": "Of course, let’s chat about that! What did you get up to in the afternoon after your work?"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Ah, cycling sounds like such a great way to start the day—very fresh and active! What was it like getting to your university lecture that way?"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "It sounds nice to hear you cycled, that’s a good way to start the day. What did it involve?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "How did you actually move your bike there?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "Ah, okay—what an interesting way to travel. Where were you when you cycled to university?"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "Oh, that sounds efficient—just a short ride! How long did that journey take overall?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 35,
+        "utterance": "I had a lecture on my university, so I cycled there and the lecture started at 13:30"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "it was fine"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "me pushing the pedals to cycle"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "by cycling"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "I cycled from my home to the Vrije Universiteit van Amsterdam, approximately 10 mins"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "10 mins"
+      }
+    ],
+    "where": [
+      "their house",
+      "Vrije Universiteit van Amsterdam",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "study",
+    "event_label": "lecture attendance",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "lectures",
+      "laptops",
+      "beamer"
+    ],
+    "description": "attended a lecture with around 15 people and two lecturers",
+    "agent_turn": [
+      {
+        "turn_id": 46,
+        "utterance": "That sounds like a straightforward day! Did you do anything else after your ride?"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "Oh, so you actually just had a lecture right after biking. That’s a busy schedule! Were you in a group for that class or alone?"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "Wow, a lecture with that many people sounds quite engaging. What did you use for it, such as tools, devices or a vehicle?"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "That’s a great detail about the setup! So, where did you end up giving that lecture?"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "Right, I see—so it was just attending, not leading it. Do you remember the time you started that lecture?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Oh, an hour then?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "attend the lecture"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "yeah there were around 15 people in class, and two lecturers"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "laptops and a beamer"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "I was attending, not giving it. It was in the main building"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "yes it was 13:30, and it ended at 14:30"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "yep"
+      }
+    ],
+    "where": [
+      "main building",
+      "building",
+      "their university",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "laptops",
+      "beamer"
+    ],
+    "with_whom": [
+      "15 students",
+      "2 lecturers"
+    ]
+  },
+  "event6": {
+    "event_type": "study",
+    "event_label": "meeting with group",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "project related tasks",
+      "code"
+    ],
+    "description": "met with the group to work on the Leolani project",
+    "agent_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "Ah, an hour’s worth of lectures, so busy! Did you have any other plans or do something else in that same afternoon?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "That sounds like a productive afternoon! I’m curious, what was it like working with your group on the Leolani project?"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "That’s great to hear about your project—it sounds like a teamwork effort! Where exactly were you meeting with your group?"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "Oh, so you started right after lectures?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "That makes sense, meeting in the VU building during off-hours. How long did those meetings with your group actually last?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 59,
+        "utterance": "Yes I met up with my group for our project on Leolani, until around 16:00"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "it was fun, but a bit frustrating at times as we don't have got our code to run properly"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "In the main building of the VU"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "Yes"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "an hour"
+      }
+    ],
+    "where": [
+      "main building of the VU",
+      "main building",
+      "VU",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "notebooks",
+      "laptops"
+    ],
+    "with_whom": [
+      "group members"
+    ]
+  },
+  "event7": {
+    "event_type": "leisure",
+    "event_label": "cycling home",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "laptop",
+      "groceries"
+    ],
+    "description": "cycled home in a relaxing manner with a backpack containing a laptop",
+    "agent_turn": [
+      {
+        "turn_id": 68,
+        "utterance": "Yeah, so you mentioned your meeting was just an hour—did you do anything else after that?"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "That sounds like a nice way to wrap up the day. How was cycling home, by the way?"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "Oh, relaxing?"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "Ah, that sounds perfect—always nice to end the day that way. What did you take with you for cycling home?"
+      },
+      {
+        "turn_id": 76,
+        "utterance": "Where were you exactly when you cycled home?"
+      },
+      {
+        "turn_id": 78,
+        "utterance": "Oh, cycling home after a good day sounds wonderful. How did it feel to have that laptop with you all the way?"
+      },
+      {
+        "turn_id": 80,
+        "utterance": "Ah, sounds like a nice ride! What was the distance you cycled?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 69,
+        "utterance": "I cycled home again, and did some groceries for diner"
+      },
+      {
+        "turn_id": 71,
+        "utterance": "relaxing"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "my backpack with my laptop"
+      },
+      {
+        "turn_id": 77,
+        "utterance": "on the way home"
+      },
+      {
+        "turn_id": 79,
+        "utterance": "fine"
+      },
+      {
+        "turn_id": 81,
+        "utterance": "5 km"
+      }
+    ],
+    "where": [
+      "on the way home from the meeting location",
+      "the way home",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "backpack"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "shopping",
+    "event_label": "doing groceries",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "pasta",
+      "discounted items"
+    ],
+    "description": "bought pasta and found some items with discounts",
+    "agent_turn": [
+      {
+        "turn_id": 68,
+        "utterance": "Yeah, so you mentioned your meeting was just an hour—did you do anything else after that?"
+      },
+      {
+        "turn_id": 82,
+        "utterance": "That sounds like a great way to end the day! Tell me, how did that experience of doing groceries go for you today?"
+      },
+      {
+        "turn_id": 84,
+        "utterance": "That’s cool hearing you got some discounts—did you use a cart for moving the groceries around?"
+      },
+      {
+        "turn_id": 86,
+        "utterance": "Ah, great to hear you had a good day with those discounts! You were at the grocery store, right?"
+      },
+      {
+        "turn_id": 88,
+        "utterance": "Oh, I see—grocery shopping time again! You were out late enough to find discounts?"
+      },
+      {
+        "turn_id": 90,
+        "utterance": "Wow, discounts must be so helpful. It sounds like a smooth trip. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 69,
+        "utterance": "I cycled home again, and did some groceries for diner"
+      },
+      {
+        "turn_id": 83,
+        "utterance": "it went fine, some stuff I needed had a discount so I was quite happy. I got pasta for diner"
+      },
+      {
+        "turn_id": 85,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 87,
+        "utterance": "yes, the Albert heijn to be precise"
+      },
+      {
+        "turn_id": 89,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 91,
+        "utterance": "15 mins"
+      }
+    ],
+    "where": [
+      "Albert Heijn grocery store",
+      "Albert Heijn",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "shopping cart"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "shopping",
+    "event_label": "grabbing pizzas",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "pizzas"
+    ],
+    "description": "grabbed frozen pizzas while doing grocery shopping",
+    "agent_turn": [
+      {
+        "turn_id": 92,
+        "utterance": "Did you grab anything extra on your way out, or was it just those deals that kept you there?"
+      },
+      {
+        "turn_id": 94,
+        "utterance": "That sounds fun—pizzas make any trip feel a little more casual. I'd love to hear how those pizzas ended up on your list. Who were you with?"
+      },
+      {
+        "turn_id": 96,
+        "utterance": "Ah, solo trips with pizzas—that’s a great way to stay warm! How did you carry those pizzas, like bags or something?"
+      },
+      {
+        "turn_id": 98,
+        "utterance": "Ah, solo pizza runs—that’s cozy! Where did you end up grabbing those pizzas?"
+      },
+      {
+        "turn_id": 100,
+        "utterance": "Oh, the Albert Heijn for pizzas—that’s unexpected! When did you decide it was time to hit the store for pizza?"
+      },
+      {
+        "turn_id": 102,
+        "utterance": "That’s a fun combo—shopping for groceries and grabbing pizza, all in one trip. How long did it take to get that pizza while doing your shopping?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 93,
+        "utterance": "yeah I grabbed some pizzas"
+      },
+      {
+        "turn_id": 95,
+        "utterance": "I saw them and thought yummy. I was by myself"
+      },
+      {
+        "turn_id": 97,
+        "utterance": "yeah in my backpack"
+      },
+      {
+        "turn_id": 99,
+        "utterance": "the Albert heijn, where I was doing grocery shopping"
+      },
+      {
+        "turn_id": 101,
+        "utterance": "after my lecture"
+      },
+      {
+        "turn_id": 103,
+        "utterance": "also 15 minutes, they are frozen pizzas so part of grocery shopping"
+      }
+    ],
+    "where": [
+      "Albert Heijn store",
+      "Albert Heijn",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:15",
+      "quarter past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "backpack"
+    ],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "pizza dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "frozen pizza"
+    ],
+    "description": "made and ate frozen pizza alone",
+    "agent_turn": [
+      {
+        "turn_id": 106,
+        "utterance": "Oh, that sounds like a quick and easy evening for you—just pizza after the lecture?"
+      },
+      {
+        "turn_id": 108,
+        "utterance": "Wow, frozen pizzas sound like a great way to keep things simple tonight! Who were you with for that pizza break?"
+      },
+      {
+        "turn_id": 110,
+        "utterance": "Oh, well, that’s nice you hit the gym too—what were those frozen pizzas doing without company?"
+      },
+      {
+        "turn_id": 112,
+        "utterance": "Ah, pizza alone still feels like a fun little treat—what was it for?"
+      },
+      {
+        "turn_id": 114,
+        "utterance": "Oh, okay, so it was just pizza then?"
+      },
+      {
+        "turn_id": 116,
+        "utterance": "I see, so pizza alone was a treat for dinner—how long did it take to make it or eat it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 107,
+        "utterance": "Yes it was, and then I hit the gym"
+      },
+      {
+        "turn_id": 109,
+        "utterance": "nobody"
+      },
+      {
+        "turn_id": 111,
+        "utterance": "what?"
+      },
+      {
+        "turn_id": 113,
+        "utterance": "diner"
+      },
+      {
+        "turn_id": 115,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 117,
+        "utterance": "13 minutes to make it, 10 minutes to eat it"
+      }
+    ],
+    "where": [
+      "kitchen of their house",
+      "kitchen",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 23,
+    "with_what": [
+      "oven"
+    ],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "sport",
+    "event_label": "gym session",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "cable machines",
+      "other machines"
+    ],
+    "description": "worked out using cable machines and other machines",
+    "agent_turn": [
+      {
+        "turn_id": 106,
+        "utterance": "Oh, that sounds like a quick and easy evening for you—just pizza after the lecture?"
+      },
+      {
+        "turn_id": 118,
+        "utterance": "Ah, that sounds efficient—eating pizza quickly is nice. Tell me, how often are you hitting the gym these days?"
+      },
+      {
+        "turn_id": 120,
+        "utterance": "Wow, that’s a solid workout schedule. How did your gym session go exactly?"
+      },
+      {
+        "turn_id": 122,
+        "utterance": "Oof, feeling a bit off after a gym session isn’t ideal. What kind of equipment did you actually use today?"
+      },
+      {
+        "turn_id": 124,
+        "utterance": "Ah, cable machines sound like a solid way to work out, but it’s frustrating when you don’t feel your best. Where were you going to the gym today?"
+      },
+      {
+        "turn_id": 126,
+        "utterance": "That’s a great place—Rai’s always got good vibes. How did you feel when you arrived?"
+      },
+      {
+        "turn_id": 128,
+        "utterance": "Nice to hear you enjoyed being there already! How long did it take you to get there today?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 107,
+        "utterance": "Yes it was, and then I hit the gym"
+      },
+      {
+        "turn_id": 119,
+        "utterance": "I try to go 3 times per week"
+      },
+      {
+        "turn_id": 121,
+        "utterance": "I went badly today, I didn't feel energized"
+      },
+      {
+        "turn_id": 123,
+        "utterance": "Cable machines and other machines"
+      },
+      {
+        "turn_id": 125,
+        "utterance": "At Sportcity at the Rai convention centre in Amsterdam"
+      },
+      {
+        "turn_id": 127,
+        "utterance": "Well I was feeling happy to workout"
+      },
+      {
+        "turn_id": 129,
+        "utterance": "5 mins"
+      }
+    ],
+    "where": [
+      "Sportcity at the Rai convention centre in Amsterdam",
+      "Sportcity",
+      "Rai convention centre",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "gym equipment"
+    ],
+    "with_whom": []
+  },
+  "event12": {
+    "event_type": "travel",
+    "event_label": "short drive",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "drove for a short distance",
+    "agent_turn": [
+      {
+        "turn_id": 130,
+        "utterance": "Oh, so short drive then?"
+      },
+      {
+        "turn_id": 132,
+        "utterance": "That sounds like a quick and easy way to start your day! How’s that short drive usually feel for you?"
+      },
+      {
+        "turn_id": 134,
+        "utterance": "Oh, so that short drive felt fine to you—nice to know you had enough time to just get there without rushing. What did you do during those five minutes?"
+      },
+      {
+        "turn_id": 136,
+        "utterance": "Sounds like you still prefer something active over sitting, even in short bursts. What kind of bike did you ride?"
+      },
+      {
+        "turn_id": 138,
+        "utterance": "That’s a great way to move around, even in quick moments. Where were you when you cycled on your ebike?"
+      },
+      {
+        "turn_id": 140,
+        "utterance": "That makes sense, cycling counts as a little active time. When did you usually begin that short drive?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 131,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 133,
+        "utterance": "fine"
+      },
+      {
+        "turn_id": 135,
+        "utterance": "cycle, can we wrap this up please"
+      },
+      {
+        "turn_id": 137,
+        "utterance": "an ebike"
+      },
+      {
+        "turn_id": 139,
+        "utterance": "on my way"
+      },
+      {
+        "turn_id": 141,
+        "utterance": "20:00"
+      }
+    ],
+    "where": [
+      "on the way to another location",
+      "on the way",
+      "their house",
+      "In Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "20:00",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "girlfriend",
+      "name": "girlfriend",
+      "type": "person",
+      "description": "Tijn's romantic partner",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "girlfriend"
+        }
+      ]
+    },
+    {
+      "entity_id": "students",
+      "name": "students",
+      "type": "group",
+      "description": "Tijn's students or classmates",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "15 students"
+        }
+      ]
+    },
+    {
+      "entity_id": "lecturers",
+      "name": "lecturers",
+      "type": "group",
+      "description": "Tijn's colleagues or professors",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "2 lecturers"
+        }
+      ]
+    },
+    {
+      "entity_id": "group_members",
+      "name": "group members",
+      "type": "group",
+      "description": "Tijn's group members or teammates",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "group members"
+        }
+      ]
+    }
+  ]
+}
