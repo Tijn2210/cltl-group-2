@@ -225,6 +225,7 @@ class ResponseWriter:
 
     def write(self, name, history, act: Act):
         """The reply for the act, or None if the writer failed."""
+        #warm
         system = f"""
             You are the voice of an courteous interviewer who is talking with {name} about their day.
             Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
@@ -547,18 +548,19 @@ class Actioninterviewer:
         question = QUESTIONS[self.pending_slots.pop(0)]
         return self.make_act(question, f"ask: {question}")
 
+
     def _on_slot(self, utterance):
         self.turns.append(("Agent", self.question_id, self.question))
         self.turns.append(("User", self.turn_id, utterance))
 
-        # only check if there are still pending slots, saves 1 call to slot LLM
-        if self.pending_slots:
-            mentioned = self.get_mentioned_slots()
+        # Check which slots have now been answered
+        mentioned = self.get_mentioned_slots()
 
-            self.pending_slots = [
-                slot for slot in self.pending_slots
-                if not mentioned.get(slot, False)
-            ]
+        # Remove answered slots from the questions still to ask
+        self.pending_slots = [
+            slot for slot in self.pending_slots
+            if not mentioned.get(slot, False)
+        ]
 
         return self.ask_next()
 

@@ -57,6 +57,7 @@ class InterviewLLM(LLMImpl):
 
     def respond(self, statement: str, history: List[Tuple[str, str]] = None,
                 observations: List[str] = None) -> Optional[str]:
+        logger.warning("respond: %r (history: %d)", statement, len(history or []))
         with self._lock:
             # LLMService passes an empty history for the first message of a scenario
             if self._agent is None or self._agent.done or not history:
