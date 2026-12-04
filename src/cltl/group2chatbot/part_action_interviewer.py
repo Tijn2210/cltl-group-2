@@ -225,8 +225,9 @@ class ResponseWriter:
 
     def write(self, name, history, act: Act):
         """The reply for the act, or None if the writer failed."""
+        #warm
         system = f"""
-            You are the voice of a warm, friendly interviewer who is talking with {name} about their day.
+            You are the voice of a helpful interviewer who is talking with {name} about their day.
             Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
             Rules:
             - Do what the instruction says. If it tells you to ask something, ask that, you may reword it a little but it
@@ -234,7 +235,8 @@ class ResponseWriter:
             - Begin with a short, genuine reaction to what {name} just said, one sentence at most. Only use what {name}
               actually said, do not make up facts, do not give advice and do not judge. If there is no conversation yet,
               greet {name} instead.
-            - At most three short sentences, simple and casual. No lists, no emojis.
+            - respond warmly when the current topic is sensitive and calls for it.
+            - At most three short sentences or less, simple and casual. No lists, no emojis.
             - Only write the words of the interviewer, no quotes and no labels.
             - Be clear and direct. The question must make sense on its own, without the rest of the reply. Never make
               it vaguer or more indirect than the instruction, and use plain words.
@@ -472,10 +474,22 @@ class Actioninterviewer:
         question = QUESTIONS[self.pending_slots.pop(0)]
         return self.make_act(question, f"ask: {question}")
 
+
     def _on_slot(self, utterance):
         self.turns.append(("Agent", self.question_id, self.question))
         self.turns.append(("User", self.turn_id, utterance))
+
+        # Check which slots have now been answered
+        mentioned = self.get_mentioned_slots()
+
+        # Remove answered slots from the questions still to ask
+        self.pending_slots = [
+            slot for slot in self.pending_slots
+            if not mentioned.get(slot, False)
+        ]
+
         return self.ask_next()
+
 
     def save_action(self):
         self.add_event()
