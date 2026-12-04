@@ -1,0 +1,431 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up in bed and snoozed for 10 minutes before being fully awake",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds great! What did you do in the morning?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Ah, sounds like a pretty solid start to a day! Tell me more about that time you woke up—what was your morning like before the rest of it?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "What kind of alarm did you use to wake up at 9?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, that’s straightforward—so you woke up in one place?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "How long did it usually take before you were fully awake after your alarm went off?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and then went to uni afterwards"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "At 9 i woke up"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "My phone"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "Yes in my bed"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "10 minutes, some snoozing"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Amsterdam",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "egg",
+      "bread"
+    ],
+    "description": "made an egg and put it on some bread",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds great! What did you do in the morning?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Got it—you were already talking about waking up. Nice to hear you stick with your routine! Okay, let’s chat about breakfast—what did you make or eat there?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Ah, okay, so eggs and bread then?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Right, thanks for sharing that—breakfast sounds simple but tasty! Where were you when you ate that egg and bread?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "What time were you eating that egg and bread?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and then went to uni afterwards"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "I made an egg and put it on some bread"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "On my coach in the living room"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "From 9:30 to 10"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:30",
+      "half past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "pan",
+      "plate"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "sport",
+    "event_label": "gym",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "bench press",
+      "towel",
+      "water bottle"
+    ],
+    "description": "used the bench press and a towel and a water bottle",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds great! What did you do in the morning?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "I see you mentioned gym today. Tell me about that. Were you with anyone while you were there?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "That’s interesting, lifting more than me makes me wonder about the setup. What did you use for the gym, like tools or any equipment?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Ah, interesting how he felt about that weight difference. So, what gym exactly were you at?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "How long were you there at Sportcity for?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and then went to uni afterwards"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Yes I was with Yorick, he benched 20 kilos more then me, i feel insecure"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "We used the bench press, and a towel, and a water bottle"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "I was at Sportcity at the Rai"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "1,5 hour"
+      }
+    ],
+    "where": [
+      "gym at Sportcity at the Rai",
+      "gym",
+      "Sportcity at the Rai",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "bench press machine",
+      "towel",
+      "water bottle"
+    ],
+    "with_whom": [
+      "friend Yorick"
+    ]
+  },
+  "event4": {
+    "event_type": "study",
+    "event_label": "going to uni",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "laptop"
+    ],
+    "description": "biked to university and used a laptop during classes",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds great! What did you do in the morning?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Nice detail about the gym tools. How did you feel about lifting with those few tools in place?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Ah, Tijn, it sounds like you had a short session there—what did university classes feel like?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, uni felt fine, but it sounds like you need specifics about the setup then. What did you rely on, like tools or transport?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I see, you biked to classes and used your laptop. How long was that journey to uni?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and then went to uni afterwards"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "insecure, i didnt do much"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "They felt fine, do you want more practical information on them?"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "Yes i used my bike to get there, and used my laptop during class"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "15 minutes"
+      }
+    ],
+    "where": [
+      "university campus",
+      "campus",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:15",
+      "quarter past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "study",
+    "event_label": "in classes",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "attended classes at the VU Amsterdam",
+    "agent_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "Got it, so let’s talk about what happened next in the afternoon then. What was your schedule like from 13 to 16?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Oh, really?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "That sounds like a lot of classes already—what made those sessions work for you?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "That makes sense. Where were you actually studying or taking those classes?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "At what point in the day did you typically begin those classes?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "That’s a good schedule—so what was the length of each class session?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 40,
+        "utterance": "I was in classes, as i just told u"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "Yes"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "Just getting enough sdone"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "At the Vu Amsterdam"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "13:00"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "1,5 hours each, so i had 2"
+      }
+    ],
+    "where": [
+      "classroom at the VU Amsterdam",
+      "classroom",
+      "VU Amsterdam",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:00",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 90,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "yorick",
+      "name": "Yorick",
+      "type": "person",
+      "description": "Tijn's friend",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "friend Yorick"
+        }
+      ]
+    }
+  ]
+}

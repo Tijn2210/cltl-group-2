@@ -226,18 +226,31 @@ class ResponseWriter:
     def write(self, name, history, act: Act):
         """The reply for the act, or None if the writer failed."""
         system = f"""
-            You are the voice of a warm, friendly interviewer who is talking with {name} about their day.
+            You are the voice of an courteous interviewer who is talking with {name} about their day.
             Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
             Rules:
             - Do what the instruction says. If it tells you to ask something, ask that, you may reword it a little but it
-              must ask for the same thing. Ask only one question and end your reply with it.
+              must ask for the same thing. Ask a question about one or more slots that are unfilled for that event.
             - Begin with a short, genuine reaction to what {name} just said, one sentence at most. Only use what {name}
               actually said, do not make up facts, do not give advice and do not judge. If there is no conversation yet,
               greet {name} instead.
-            - At most three short sentences, simple and casual. No lists, no emojis.
+            - respond properly when the current topic is sensitive and calls for it.
+            - At most three short sentences or less, simple and casual. No lists, no emojis.
             - Only write the words of the interviewer, no quotes and no labels.
             - Be clear and direct. The question must make sense on its own, without the rest of the reply. Never make
               it vaguer or more indirect than the instruction, and use plain words.
+
+            MORE RULES:
+            - React naturally to what the user just said.
+            - Use at most one short sentence.
+            - Only use information the user actually provided.
+            - Do not ask any questions.
+            - Do not introduce new topics.
+            - Do not ask about feelings, opinions, motivations or experiences.
+            - Do not give advice or make assumptions.
+            - Keep the tone warm, friendly and conversational.
+            - Only write the reaction, not the next question.
+            - If there is nothing meaningful to react to, return an empty response.
             """
         recent = "\n".join(f"{'Interviewer' if speaker == 'Agent' else name}: {text}"
                            for speaker, text in history[-self.nr_of_turns:]) or "(nothing yet)"
@@ -390,6 +403,7 @@ class Actioninterviewer:
     # def _on_home(self, utterance):
     #     self.home = utterance.strip(" .") or "unknown"
     #     return self.ask_part(0)
+
     def _on_introduction(self, utterance):
         """Extract the personal details of the user."""
         instruction = """
@@ -571,33 +585,208 @@ class Actioninterviewer:
         turns = "\n".join(f"{speaker}: {text}" for speaker, _, text in self.turns)
         return f"{turns}\n\n{self.get_focus()}"
 
+    # def extract_actions(self):
+    #     """Asks the slot LLM for the separate actions in the answer about a part of the day, in temporal order."""
+    #     noted = ""
+    #     if self.part_labels:
+    #         noted = f"\nThese were already noted, do not list them again: {', '.join(self.part_labels)}."
+    #     instruction = f"""
+    #         You list the actions in the {self.part_name} of {self.name} from what {self.name} said in an interview.
+    #         Return a JSON object with a list of actions, one for each separate thing {self.name} did, in the order in
+    #         which they happened. If the user does not say when, put them in the order that makes sense,
+    #         e.g. waking up before breakfast. Each action has:
+    #         - label: a short label, e.g. "breakfast" or "cycling to work"
+    #         - text: what the user said about this action, copied from the answer, only the part about this action
+    #         Only use what the user said. Return an empty list if the user did not do anything or has nothing to tell.{noted}
+    #         """
+    #     try:
+    #         response = self.client.chat.completions.create(
+    #             model=self.model, temperature=0,
+    #             messages=[{"role": "system", "content": instruction},
+    #                       {"role": "user", "content": f"Agent: {self.part_question}\nUser: {self.part_answer}\n\nJSON:"}],
+    #             response_format={"type": "json_schema", "json_schema": {"name": "actions", "schema": ACTIONS_SCHEMA}})
+    #         actions = parse_json(response.choices[0].message.content).get("actions", [])
+    #     except Exception as e:
+    #         print("Could not list the actions:", e)
+    #         return []
+    #     return [{"label": str(action.get("label") or "").strip() or "activity",
+    #              "text": str(action.get("text") or "").strip() or self.part_answer}
+    #             for action in actions if isinstance(action, dict)]
+
     def extract_actions(self):
-        """Asks the slot LLM for the separate actions in the answer about a part of the day, in temporal order."""
+        """Extracts all distinct activities from the user's answer, in chronological order."""
+
         noted = ""
         if self.part_labels:
-            noted = f"\nThese were already noted, do not list them again: {', '.join(self.part_labels)}."
-        instruction = f"""
-            You list the actions in the {self.part_name} of {self.name} from what {self.name} said in an interview.
-            Return a JSON object with a list of actions, one for each separate thing {self.name} did, in the order in
-            which they happened. If the user does not say when, put them in the order that makes sense,
-            e.g. waking up before breakfast. Each action has:
-            - label: a short label, e.g. "breakfast" or "cycling to work"
-            - text: what the user said about this action, copied from the answer, only the part about this action
-            Only use what the user said. Return an empty list if the user did not do anything or has nothing to tell.{noted}
+            noted = f"""
+            Activities already recorded in this part of the day:
+            {json.dumps(self.part_labels)}
+
+            Do not extract these activities again. However, if the user
+            provides genuinely new information about an existing activity,
+            do not create a duplicate activity.
             """
+
+        instruction = f"""
+        You are an activity extraction component in a conversational
+        agent that reconstructs someone's daily activities.
+
+        Your task is to identify ALL distinct activities mentioned by
+        {self.name} in their answer about the {self.part_name}.
+
+        IMPORTANT: One user answer can contain MANY activities.
+        You must extract every distinct activity, not just the first
+        or most important one.
+
+        RULES:
+
+        1. Extract every distinct activity explicitly mentioned.
+        2. Maintain the chronological order in which the activities
+        happened.
+        3. If the user mentions multiple activities in one sentence,
+        separate them into individual activities where appropriate.
+        4. Do not combine independent activities into one event.
+        5. Do not unnecessarily split one coherent activity into
+        several smaller actions.
+        6. Use the original information provided by the user.
+        Never invent activities or additional details.
+        7. Each activity must have:
+        - label: A short, descriptive name.
+        - text: The specific part of the user's answer describing
+            that activity.
+        8. If the user mentions an activity that was already recorded,
+        do not extract it again.
+        9. If no activities are mentioned, return an empty list.
+
+        EXAMPLE 1:
+
+        User:
+        "I woke up at 7, had breakfast with my girlfriend,
+        cycled to university and attended a lecture."
+
+        Output:
+        {{
+            "actions": [
+                {{
+                    "label": "waking up",
+                    "text": "I woke up at 7"
+                }},
+                {{
+                    "label": "breakfast",
+                    "text": "had breakfast with my girlfriend"
+                }},
+                {{
+                    "label": "cycling to university",
+                    "text": "cycled to university"
+                }},
+                {{
+                    "label": "attending a lecture",
+                    "text": "attended a lecture"
+                }}
+            ]
+        }}
+
+        EXAMPLE 2:
+
+        User:
+        "I went to the supermarket, bought groceries,
+        came home and cooked dinner."
+
+        Output:
+        {{
+            "actions": [
+                {{
+                    "label": "grocery shopping",
+                    "text": "went to the supermarket and bought groceries"
+                }},
+                {{
+                    "label": "cooking dinner",
+                    "text": "came home and cooked dinner"
+                }}
+            ]
+        }}
+
+        EXAMPLE 3:
+
+        User:
+        "I had lunch with Sarah and then we went shopping.
+        Afterwards, I watched television at home."
+
+        Output:
+        {{
+            "actions": [
+                {{
+                    "label": "having lunch",
+                    "text": "had lunch with Sarah"
+                }},
+                {{
+                    "label": "shopping",
+                    "text": "we went shopping"
+                }},
+                {{
+                    "label": "watching television",
+                    "text": "I watched television at home"
+                }}
+            ]
+        }}
+
+        {noted}
+
+        Return ONLY the JSON object containing all extracted activities.
+        """
+
         try:
             response = self.client.chat.completions.create(
-                model=self.model, temperature=0,
-                messages=[{"role": "system", "content": instruction},
-                          {"role": "user", "content": f"Agent: {self.part_question}\nUser: {self.part_answer}\n\nJSON:"}],
-                response_format={"type": "json_schema", "json_schema": {"name": "actions", "schema": ACTIONS_SCHEMA}})
-            actions = parse_json(response.choices[0].message.content).get("actions", [])
+                model=self.model,
+                temperature=0,
+                messages=[
+                    {"role": "system", "content": instruction},
+                    {
+                        "role": "user",
+                        "content": (
+                            f"Agent: {self.part_question}\n"
+                            f"User: {self.part_answer}\n\nJSON:"
+                        )
+                    }
+                ],
+                response_format={
+                    "type": "json_schema",
+                    "json_schema": {
+                        "name": "actions",
+                        "schema": ACTIONS_SCHEMA
+                    }
+                }
+            )
+
+            actions = parse_json(
+                response.choices[0].message.content
+            ).get("actions", [])
+
         except Exception as e:
             print("Could not list the actions:", e)
             return []
-        return [{"label": str(action.get("label") or "").strip() or "activity",
-                 "text": str(action.get("text") or "").strip() or self.part_answer}
-                for action in actions if isinstance(action, dict)]
+
+        extracted = []
+
+        for action in actions:
+            if not isinstance(action, dict):
+                continue
+
+            label = str(action.get("label") or "").strip()
+            text = str(action.get("text") or "").strip()
+
+            if label and text:
+                extracted.append({
+                    "label": label,
+                    "text": text
+                })
+
+        # Debugging: inspect what the model extracted
+        print("\nExtracted activities:")
+        for i, action in enumerate(extracted, 1):
+            print(f"{i}. {action['label']}: {action['text']}")
+
+        return extracted
 
     def get_mentioned_slots(self):
         """Asks the slot LLM which slots the user already answered about this action, so that the agent only asks for
@@ -652,6 +841,25 @@ class Actioninterviewer:
             or said there was nothing or nobody, e.g. ["alone"] or ["herself"] is wrong, [] is right.
             Also use an empty list if the user does not remember or does not know, do not make things up.
             Use null for start_time and how_long if the user did not say them or does not know, do not estimate them.
+
+            - mentioned: true only if the user already said it for this activity, also when the answer is nobody or nothing.
+            - ask: true if the interviewer should still ask it. Decide this for every slot separately, and set it to
+            false whenever asking would be pointless or odd: the slot does not make sense for this activity, or the
+            answer is obvious or private. This holds for every slot, with_whom, what, with_what, where, start_time
+            and how_long alike. Ask only what a curious person would really want to know about this activity.
+            - default: values to assume if the slot is not asked, only when they are obvious and nearly always true for
+            this activity, otherwise []. Never for with_whom, start_time or how_long.
+            Examples:
+            - "I woke up": with_whom ask false, what ask false, with_what ask false default ["bed", "alarm clock"],
+            where ask false default ["bedroom"], start_time ask true, how_long ask false.
+            - "I took a shower": with_whom ask false, what ask false, with_what ask false default ["shower"],
+            where ask false default ["bathroom"], start_time ask true, how_long ask false.
+            - "I made pasta": what mentioned, with_what ask false default ["pot", "stove"], with_whom ask false,
+            where ask false default ["kitchen"], start_time ask true, how_long ask true.
+            - "I had a meeting": with_whom ask true, what ask true, with_what ask false, where ask true,
+            start_time ask true, how_long ask true.
+            - "I cycled to work": with_whom ask false, what ask false, with_what mentioned or default ["bicycle"],
+            where ask false, start_time ask true, how_long ask true.
             """
         instruction += "\nExamples of events from other people:\n\n" + "\n\n".join(self.examples)
         return [{"role": "system", "content": instruction},
