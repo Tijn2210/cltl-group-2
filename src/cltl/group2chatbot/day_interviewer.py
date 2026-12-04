@@ -16,7 +16,7 @@ Start the llama.cpp server before running the agent, e.g.:
 
 and run the agent from the root of the project:
 
-    python -m src.cltl.demo_chatbot.day_interviewer
+    python -m src.cltl.group2chatbot.day_interviewer
 
 Type 'stop' at any moment to end the conversation and save the day.
 """

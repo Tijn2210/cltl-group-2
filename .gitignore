@@ -41,5 +41,8 @@ htmlcov/
 .ipynb_checkpoints/
 
 
-#models folder
+# models folder
 ./models/
+
+# Local configuration
+config/custom.config

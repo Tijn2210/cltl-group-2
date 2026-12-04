@@ -1,6 +1,6 @@
 # task_evaluation: evaluating a collected day against a GOLD day
 
-This module evaluates how well an agent did its task: a day collected by an agent, such as the [day interviewer](../demo_chatbot/README.md), is compared with a GOLD description of the same day, such as the example days in ```data/example_days```. Both are JSON files with the events ```event1```, ```event2```, ... and the ```coreference_chains```, as described in the [README of demo_chatbot](../demo_chatbot/README.md#the-day-descriptions).
+This module evaluates how well an agent did its task: a day collected by an agent, such as the [day interviewer](../group2chatbot/README.md), is compared with a GOLD description of the same day, such as the example days in ```data/example_days```. Both are JSON files with the events ```event1```, ```event2```, ... and the ```coreference_chains```, as described in the [README of group2chatbot](../group2chatbot/README.md#the-day-descriptions).
 
 | File | Contents |
 | --- | --- |

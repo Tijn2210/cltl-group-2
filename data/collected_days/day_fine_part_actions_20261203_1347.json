@@ -1,0 +1,340 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "fine"
+    ],
+    "what": [
+      "peanut butter sandwich",
+      "coffee"
+    ],
+    "description": "woke up and made a sandwich with peanut butter and a coffee",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "That sounds wonderful, actually. What did you do in the morning?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "That sounds like a nice way to start the day. Did the morning feel particularly calm or busy for you?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "Oh, busy mornings must be nice sometimes. What did you use to wake up, like an alarm or something?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "It seems like you’ve got a routine that fits really well. So, where were you when you woke up?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "That’s interesting how routines can shape our mornings. How long did it take you to wake up and get ready?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I woke up at 8:30, made myself a sandwich with peanutbutter and a coffee, and I had a meetin with my work at 9:15"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "It felt a bit busy"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Yes i used the alarm on my phone"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "In my bed in my bedroom"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "15 mins"
+      }
+    ],
+    "where": [
+      "bedroom of their house",
+      "bedroom",
+      "their house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "fine"
+    ],
+    "what": [
+      "sandwich with peanut butter",
+      "coffee"
+    ],
+    "description": "made a sandwich with peanut butter and drank coffee",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "That sounds wonderful, actually. What did you do in the morning?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Wow, fifteen minutes sounds pretty smooth—you seem really efficient with your mornings. How did you usually make breakfast?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Oh, that’s a simple but tasty way to start the day—sounds cozy. Where were you while you were making your sandwich?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Oh, the whole sandwich thing sounds efficient and quick. How long did it take to prepare your sandwich?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I woke up at 8:30, made myself a sandwich with peanutbutter and a coffee, and I had a meetin with my work at 9:15"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "I grab a plate and a knife, the bread, and then i make my sandwich"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "In the kitchen"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "1 minute i think, and then 1 more minute to make the coffee"
+      }
+    ],
+    "where": [
+      "kitchen of their house",
+      "kitchen",
+      "their house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 2,
+    "with_what": [
+      "plate",
+      "knife",
+      "bread",
+      "coffee mug"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "work",
+    "event_label": "work meeting",
+    "who": [
+      "fine"
+    ],
+    "what": [
+      "work call"
+    ],
+    "description": "had a call with work until approximately 10",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "That sounds wonderful, actually. What did you do in the morning?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "It sounds like you’ve got that routine down real well—just quick and smooth. What about those work meetings?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Ah, quick call—how fun that you wrapped it up so smoothly. How were you on that meeting?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "That’s understandable, what with everything running together. Where were you during that meeting?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I woke up at 8:30, made myself a sandwich with peanutbutter and a coffee, and I had a meetin with my work at 9:15"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Yes i had a call at 9:15 until approximately 10"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "I was feeling a bit stressed, because one of my projexts was bein released"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "I did it from home, behind my desk"
+      }
+    ],
+    "where": [
+      "behind their desk at home",
+      "desk",
+      "their house",
+      "amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:15",
+      "quarter past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "computer"
+    ],
+    "with_whom": [
+      "colleagues"
+    ]
+  },
+  "event4": {
+    "event_type": "study",
+    "event_label": "working on an assignment",
+    "who": [
+      "fine"
+    ],
+    "what": [
+      "assignment"
+    ],
+    "description": "worked on an assignment for their study using a notebook on their laptop",
+    "agent_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "That sounds like a busy half-day so far. How did the afternoon shape up for you?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "You’ve got a steady focus there, balancing that assignment well. Tell me about the project—any details you’re really enjoying or finding tricky?"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "That sounds like a hands-on challenge—really interesting how someone would tackle that kind of project. What tools or devices did you use for it?"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Oh, that’s fascinating—how can you actually manage a conversation with an agent like you’re doing?"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "How about that notebook on your laptop?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "How long did you spend working on that assignment?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "I was working on an assignment for my study"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Yes it is about getting an agent to manage a conversation properly, like you actually. But its a bit hard sometimes"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I used my laptop"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "In a notebook on my laptop"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "idk"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "4 hours"
+      }
+    ],
+    "where": [
+      "laptop",
+      "their study room",
+      "their house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": 240,
+    "with_what": [
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "fine",
+      "name": "fine",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "fine"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "fine"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "fine"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "fine"
+        }
+      ]
+    },
+    {
+      "entity_id": "colleagues",
+      "name": "colleagues",
+      "type": "group",
+      "description": "fine's colleagues",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "colleagues"
+        }
+      ]
+    }
+  ]
+}
