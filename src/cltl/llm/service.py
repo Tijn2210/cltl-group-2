@@ -116,13 +116,45 @@ class LLMService:
 
         return self._llm.is_look_request(text)
 
+    # def _process_object(self, event: Event):
+    #     scenario_id = extract_scenario_id(event)
+    #     objects = extract_objects(event)
+    #     self._observations[scenario_id] = list(dict.fromkeys(label for _, label in objects))
+    #     description = describe_objects(objects)
+    #     self._last_description[scenario_id] = description
+    #     logger.info("Observations for scenario %s: %s", scenario_id, self._observations[scenario_id])
+
     def _process_object(self, event: Event):
         scenario_id = extract_scenario_id(event)
         objects = extract_objects(event)
-        self._observations[scenario_id] = list(dict.fromkeys(label for _, label in objects))
-        description = describe_objects(objects)
-        self._last_description[scenario_id] = description
-        logger.info("Observations for scenario %s: %s", scenario_id, self._observations[scenario_id])
+
+        observations = list(dict.fromkeys(label for _, label in objects))
+
+        previous = self._observations.get(scenario_id, [])
+
+        self._observations[scenario_id] = observations
+        self._last_description[scenario_id] = describe_objects(objects)
+
+        # ignore empty or repeated observations
+        if not observations or observations == previous:
+            return
+
+        # generate a photo-based response
+        response = self._llm.respond_to_photo(observations)
+
+        if not response:
+            return
+
+        self._history[scenario_id].append(("assistant", response))
+
+        self._event_bus.publish(
+            self._output_topic,
+            Event.for_scenario_payload(
+                scenario_id,
+                self._create_payload(response, scenario_id),
+                source=event
+            )
+        )
 
     def _create_payload(self, response, scenario_id):
         signal = TextSignal.for_scenario(scenario_id, timestamp_now(), timestamp_now(), None, response)

@@ -227,31 +227,29 @@ class ResponseWriter:
         """The reply for the act, or None if the writer failed."""
         #warm
         system = f"""
-            You are the voice of an courteous interviewer who is talking with {name} about their day.
+            You are the voice of a courteous interviewer who is talking with {name} about their day.
             Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
-            Rules:
-            - Do what the instruction says. If it tells you to ask something, ask that, you may reword it a little but it
-              must ask for the same thing. Ask a question about one or more slots that are unfilled for that event.
-            - Begin with a short, genuine reaction to what {name} just said, one sentence at most. Only use what {name}
-              actually said, do not make up facts, do not give advice and do not judge. If there is no conversation yet,
-              greet {name} instead.
-            - respond properly when the current topic is sensitive and calls for it.
-            - At most three short sentences or less, simple and casual. No lists, no emojis.
-            - Only write the words of the interviewer, no quotes and no labels.
-            - Be clear and direct. The question must make sense on its own, without the rest of the reply. Never make
-              it vaguer or more indirect than the instruction, and use plain words.
 
-            MORE RULES:
-            - React naturally to what the user just said.
-            - Use at most one short sentence.
-            - Only use information the user actually provided.
-            - Do not ask any questions.
+            Rules:
+            - Do what the instruction says. If it tells you to ask something, ask that.
+                You may reword it, but it must ask for the same information.
+            - When asking about a slot, only ask about the slot specified in the instruction.
+                Adapt the question naturally to the activity being discussed.
+            - Do not ask additional questions or decide which information to collect.
+            - Begin with a short, genuine reaction to what {name} just said when appropriate,
+                one sentence at most. If there is nothing meaningful to react to, skip the reaction.
+            - Only use information provided by the user or visual observations provided in the instruction.
+                Do not make up facts, give advice or judge.
+            - When visual observations are provided, use them to contextualise the question.
+            Do not assume what the user was doing, when it happened or who was involved.
+            - Respond appropriately when the current topic is sensitive.
             - Do not introduce new topics.
-            - Do not ask about feelings, opinions, motivations or experiences.
-            - Do not give advice or make assumptions.
-            - Keep the tone warm, friendly and conversational.
-            - Only write the reaction, not the next question.
-            - If there is nothing meaningful to react to, return an empty response.
+            - Do not ask about feelings, opinions or motivations unless explicitly instructed.
+            - Keep the tone warm, friendly and conversational, without excessive enthusiasm.
+            - At most three short sentences, simple and casual. No lists, no emojis.
+            - Only write the words of the interviewer, no quotes and no labels.
+            - Be clear and direct. The question must make sense on its own.
+                Never make it vaguer or more indirect than the instruction, and use plain words.
             """
         recent = "\n".join(f"{'Interviewer' if speaker == 'Agent' else name}: {text}"
                            for speaker, text in history[-self.nr_of_turns:]) or "(nothing yet)"
@@ -383,6 +381,30 @@ class Actioninterviewer:
         self.turn_id += 1
         return reply
 
+    def respond_to_photo(self, observations):
+        """Generate a question based on visual observations."""
+
+        if not observations or self.state not in {"part", "more"}:
+            return None
+
+        visual_context = ". ".join(observations)
+
+        instruction = (
+            f"The user shared a photo. The visual system detected: "
+            f"{visual_context}. "
+            "Briefly describe what is visible and ask what activity "
+            "the user was doing when the photo was taken. "
+            "Do not assume the activity, time or people involved."
+        )
+
+        self.turn_id += 1
+        self.question_id = self.turn_id
+
+        return self.speak(Act(
+            instruction,
+            "Could you tell me what you were doing in this photo?"
+        ))
+
     ## Getting to know the user
     # def _on_name(self, utterance):
     #     self.name = parse_name(utterance)
@@ -405,15 +427,18 @@ class Actioninterviewer:
     #     self.home = utterance.strip(" .") or "unknown"
     #     return self.ask_part(0)
 
-    def _on_introduction(self, utterance):
-        """Extract the personal details of the user."""
+    def extract_personal_details(self, utterance):
+        """Extract personal details using the slot LLM."""
+
         instruction = """
-            Extract the personal details from the user's answer.
-            - name: the name of the user
+            Extract personal details from the user's answer.
+            - name: the user's name
             - pronoun: possessive pronoun (his, her or their)
-            - home: city and country where the user lives
-            Only use information provided by the user.
-            Use null if information is missing.
+            - home: city and country of residence
+
+            Infer the country from the city if unambiguous.
+            Never override an explicitly provided country.
+            Return null for missing information.
             """
 
         schema = {
@@ -426,23 +451,59 @@ class Actioninterviewer:
             }
         }
 
+        missing = [
+            field for field in ["name", "pronoun", "home"]
+            if not getattr(self, field)
+        ]
+
         response = self.client.chat.completions.create(
-            model=self.model, temperature=0,
+            model=self.model,
+            temperature=0,
             messages=[
                 {"role": "system", "content": instruction},
-                {"role": "user", "content": f"Question: {self.question}\nAnswer: {utterance}"}
+                {"role": "user", "content":
+                    f"Requested information: {', '.join(missing)}\n"
+                    f"User answer: {utterance}"}
             ],
-            response_format={"type": "json_schema", "json_schema": {
-                "name": "introduction", "schema": schema}}
+            response_format={
+                "type": "json_schema",
+                "json_schema": {
+                    "name": "introduction",
+                    "schema": schema
+                }
+            }
         )
 
-        details = parse_json(response.choices[0].message.content)
+        return parse_json(response.choices[0].message.content)
 
-        self.name = details.get("name") or self.name
-        self.pronoun = details.get("pronoun") or self.pronoun
-        self.home = details.get("home") or self.home
 
-        # Ask for missing information
+    def _on_introduction(self, utterance):
+        """Collect and validate personal details."""
+
+        details = self.extract_personal_details(utterance)
+
+        # only accept a name mentioned by the user
+        name = details.get("name")
+
+        if not self.name and name and name.lower() in utterance.lower():
+            self.name = name
+
+        # only accept explicitly mentioned pronouns
+        words = set(re.findall(r"[a-z]+", utterance.lower()))
+
+        if not self.pronoun:
+            if words & {"he", "him", "his"}:
+                self.pronoun = "his"
+            elif words & {"she", "her", "hers"}:
+                self.pronoun = "her"
+            elif words & {"they", "them", "their"}:
+                self.pronoun = "their"
+
+        # store the home location
+        if not self.home and details.get("home"):
+            self.home = details["home"]
+
+        # ask for missing information
         missing = []
 
         if not self.name:
@@ -453,7 +514,7 @@ class Actioninterviewer:
             missing.append("where you live (city and country)")
 
         if missing:
-            return Act("", f"Could you also tell me {' and '.join(missing)}?")
+            return Act("", f"Could you tell me {' and '.join(missing)}?")
 
         return self.ask_part(0)
 

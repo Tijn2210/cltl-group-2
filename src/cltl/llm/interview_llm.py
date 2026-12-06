@@ -67,3 +67,12 @@ class InterviewLLM(LLMImpl):
                                                 self._examples_folder, self._output_folder)
                 return self._agent.start()
             return self._agent.respond(statement)
+
+    def respond_to_photo(self, observations):
+        """Forward visual observations to the interviewer."""
+
+        with self._lock:
+            if self._agent is None or self._agent.done:
+                return None
+
+            return self._agent.respond_to_photo(observations)

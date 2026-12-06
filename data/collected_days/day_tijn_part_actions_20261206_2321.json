@@ -1,0 +1,719 @@
+{
+  "event1": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "pasta"
+    ],
+    "description": "ate leftover pasta in the microwave",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, nice to meet you, Tijn! Let’s start with that morning—what did you do to kick things off?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Of course, Tijn! How did your breakfast go this morning, was it something you enjoyed doing alone or with someone?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "That sounds like a lovely start to the day! So, what did you use to prepare or enjoy your breakfast together?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, interesting detail about pasta! Where did you warm that up in the microwave?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "How long did it take you to warm up the pasta there?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I had breakfast at 9"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "I was with my girlfriend"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "I had some pasta leftover from yesterday, so I warmed that up in the microwave"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "At my mom's house in Zandvoort, in the kitchen"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "5 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his mom's house in Zandvoort",
+      "kitchen",
+      "his mom's house",
+      "Zandvoort",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "microwave"
+    ],
+    "with_whom": [
+      "girlfriend"
+    ]
+  },
+  "event2": {
+    "event_type": "hobby",
+    "event_label": "decorating for Christmas",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "artificial Christmas tree",
+      "Christmas lights",
+      "Christmas ornaments"
+    ],
+    "description": "helped decorate with an artificial Christmas tree, Christmas lights, and ornaments",
+    "agent_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "The photo you shared looks charming—those little houses and trees on the windowsill really make it feel cozy. It looks like you were settling into a quiet moment, enjoying that evening view. What were you doing with those items around the window at that time?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Wow, those decorations look festive—thanks for sharing! Now, let’s talk more about decorating—what specific things did you use for that?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Right, I see the decorations now—those lights and ornaments definitely add some magic to the space. Where were you exactly while you were working with your mom?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Ah, that makes sense—Zandvoort sounds like a lovely spot for festive decorating! When exactly did you begin helping your mom?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "I was helping my mom decorate for christmas"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "An artificial Christmas tree, Christmas light and Christmas ornaments"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Zandvoort, at her houde"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "at 12:00, we decorated for around 1 hour, so we finished at 13:00"
+      }
+    ],
+    "where": [
+      "her house in Zandvoort",
+      "house",
+      "her house",
+      "Zandvoort",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": [
+      "his mom"
+    ]
+  },
+  "event3": {
+    "event_type": "travel",
+    "event_label": "taking the train",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "train"
+    ],
+    "description": "took the train from Zandvoort to Amsterdam and listened to music on the way",
+    "agent_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "Did you do anything else besides decorating before or after that hour at twelve?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Alright, let’s dive into that train ride—what was that trip like?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh, that sounds quite efficient! The trip must have been smooth with such a quick arrival. Did you use any special devices or tools—like a phone, earpieces, or anything—to help with that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "At 15:00, I took the train from Zandvoort to Amsterdam, which took half an hour. Then I walked to my house in Amsterdam and arrived there at 16:00"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "It was fast, I could sit so pretty decent"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Yes I used my phone and earpieces to listen to some music along the way"
+      }
+    ],
+    "where": [
+      "train from Zandvoort to Amsterdam",
+      "train",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "phone",
+      "earpieces"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "walking to the house",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "music"
+    ],
+    "description": "walked to his house in Amsterdam while listening to music",
+    "agent_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "Did you do anything else besides decorating before or after that hour at twelve?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Well, walking seems like a nice change from the train too. Tell me, what was your route like as you walked to your home in Amsterdam?"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "Was there anything particular you did to pass the time or keep busy while walking?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "That’s great you kept busy while walking—how long did the walk from the train station to your home actually take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "At 15:00, I took the train from Zandvoort to Amsterdam, which took half an hour. Then I walked to my house in Amsterdam and arrived there at 16:00"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "It was also nice, a bit chilly, but due to walking I warmed up a little, Again I used my phone and earpieces for listening to music, which was nice"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Yes listening to music"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Half an hour"
+      }
+    ],
+    "where": [
+      "from the train station in Zandvoort to his house in Amsterdam, Netherlands",
+      "from the train station in Zandvoort",
+      "train station in Zandvoort",
+      "Amsterdam, Netherlands",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "phone",
+      "earpieces"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "watching a football match",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "football match",
+      "Ajax",
+      "Utrecht"
+    ],
+    "description": "watched Ajax play against Utrecht on live TV",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Alright, how did your evening go after the day’s wrap-up at 16:00?"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "Ah, football sounds like a great way to unwind—what kind of match were you watching, then?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "Oh, so Utrecht—nice pick, though a bit of a long way from Ajax’s usual form right now?"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "What time were you actually kicking off the match on the TV?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "Was the game on live TV or were you watching it on delay?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "I watched a football match from Ajax on my tv. Then I had dinner with my friend Friso and my flatmate Dean. Then I worked on a university project and went to sleep"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Ajax against Utrecht"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "They were opponents"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "The match started at 16:00"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Live tv"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "TV"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "curry madras"
+    ],
+    "description": "cooked and ate curry madras with friend Friso and flatmate Dean",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Alright, how did your evening go after the day’s wrap-up at 16:00?"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "Ah, dinner sounds like a great way to recharge after that match, wasn’t it?"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "Did you enjoy having dinner together or were you just a little too full after the match’s energy?"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "Oh, that sounds like a delicious start to the evening then! What time did you actually begin eating?"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "Ah, nice timing—so you finished by nine o’clock?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "I watched a football match from Ajax on my tv. Then I had dinner with my friend Friso and my flatmate Dean. Then I worked on a university project and went to sleep"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Yes it was, we made curry madras and it was very good."
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Yes I enjoyed it very much"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "19:00"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "No I finished at 19:45"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "pots",
+      "pans",
+      "spoons",
+      "plates",
+      "cutlery"
+    ],
+    "with_whom": [
+      "friend Friso",
+      "flatmate Dean"
+    ]
+  },
+  "event7": {
+    "event_type": "study",
+    "event_label": "working on a university project",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "university project"
+    ],
+    "description": "worked on a university project with Yorick and Rita using a laptop, keyboard, mouse, and monitor",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Alright, how did your evening go after the day’s wrap-up at 16:00?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Oh, university projects can be quite fun when they work out! So, who were you working with on that project?"
+      },
+      {
+        "turn_id": 58,
+        "utterance": "That sounds like a productive collaboration—what tools did you use for that project?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "Ah, makes perfect sense—I’m glad to hear the details! Were you working in the university library or at home with your own setup?"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "What time did you kick off the project?"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "How did the project unfold over those hours?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "I watched a football match from Ajax on my tv. Then I had dinner with my friend Friso and my flatmate Dean. Then I worked on a university project and went to sleep"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "With Yorick and Rita"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "My laptop, keyboard, mouse and monitor"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "At home with my own setup"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "21:00"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "We worked out some thing, and then we were done for the day at 23:30, and went to sleep"
+      }
+    ],
+    "where": [
+      "home of his house",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 150,
+    "with_what": [
+      "laptop",
+      "keyboard",
+      "mouse",
+      "monitor"
+    ],
+    "with_whom": [
+      "Yorick",
+      "Rita"
+    ]
+  },
+  "event8": {
+    "event_type": "personal_care",
+    "event_label": "going to sleep",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "YouTube video"
+    ],
+    "description": "watched YouTube on his phone and fell asleep",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Alright, how did your evening go after the day’s wrap-up at 16:00?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "That sounds like a nice way to wrap up the day—what a great pace to end things on! What did you do right before you went to sleep?"
+      },
+      {
+        "turn_id": 68,
+        "utterance": "Ah, 23:45—did you fall asleep straight off that YouTube video, or did you switch to something more relaxing first?"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "Oh, 23:45 then—where did you wind down to drift off?"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "Oh, I see—so you watched that YouTube for the actual wind-down?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 39,
+        "utterance": "I watched a football match from Ajax on my tv. Then I had dinner with my friend Friso and my flatmate Dean. Then I worked on a university project and went to sleep"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "I watched some YouTube on my phone for 15 minutes, and fell asleep at 23:45. That was my day"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "Straight of that video, I was feeling really tired"
+      },
+      {
+        "turn_id": 71,
+        "utterance": "In my bed in my room"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "yes"
+      }
+    ],
+    "where": [
+      "bed in his room",
+      "bed",
+      "his room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "23:45",
+      "quarter to twelve",
+      "12 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "yorick",
+      "name": "Yorick",
+      "type": "person",
+      "description": "Tijn's colleague",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "Yorick"
+        }
+      ]
+    },
+    {
+      "entity_id": "rita",
+      "name": "Rita",
+      "type": "person",
+      "description": "Tijn's colleague",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "Rita"
+        }
+      ]
+    },
+    {
+      "entity_id": "dean",
+      "name": "Dean",
+      "type": "person",
+      "description": "Tijn's flatmate",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "flatmate Dean"
+        }
+      ]
+    },
+    {
+      "entity_id": "friso",
+      "name": "Friso",
+      "type": "person",
+      "description": "Tijn's friend",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "friend Friso"
+        }
+      ]
+    },
+    {
+      "entity_id": "mom",
+      "name": "mom",
+      "type": "person",
+      "description": "Tijn's mother",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "his mom"
+        }
+      ]
+    },
+    {
+      "entity_id": "girlfriend",
+      "name": "girlfriend",
+      "type": "person",
+      "description": "Tijn's girlfriend",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "girlfriend"
+        }
+      ]
+    }
+  ]
+}

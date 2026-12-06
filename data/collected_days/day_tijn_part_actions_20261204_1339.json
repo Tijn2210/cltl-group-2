@@ -1,0 +1,528 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up after swinging from a rope for 2 hours",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds nice—Amsterdam is a great place to start a day. How did your morning go?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "That sounds like a very late wake-up time—it’s usually too early to start the day at that hour. Were you with anyone when you woke up?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "I see that picture now. You mentioned you woke up at 9, so what did it involve?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh wow, that’s a late wake-up for sure! What did you use to wake up?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "You look like you’ve got an interesting way of starting your mornings. Where were you when you woke up?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "How long did swinging from that rope take before you finally woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and played video games for the rest of the day"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "do you see the picture"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "What is in the picture"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I used a chainsaw"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "I was hanging upside down, from a rope from the ceiling"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "2 hours, I was being tortured"
+      }
+    ],
+    "where": [
+      "ceiling of his house in Amsterdam",
+      "ceiling",
+      "his house",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "chainsaw",
+      "rope from the ceiling"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "bread"
+    ],
+    "description": "ate a small slice of bread",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds nice—Amsterdam is a great place to start a day. How did your morning go?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "That sounds intense, but I’m curious how the rest of your morning went after that. What did you have for breakfast today?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "That bread sounds almost like something you'd eat in a prison cell. How did Victor help you prepare it?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "I see, so you had that bread around the same time as waking up?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "That happened pretty fast. How long did it take to get that bread after you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and played video games for the rest of the day"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "I had 1 small slice of bread, in my cell, with my cellmate Victor"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "He didn't, he actually stole half of my slice"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "no afterwards, I was de-attached from the rope and forced back into my cell, and then I got the bread"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "cell of his prison",
+      "cell",
+      "prison",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "cellmate Victor"
+    ]
+  },
+  "event3": {
+    "event_type": "sport",
+    "event_label": "going to the gym",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "boxing gloves"
+    ],
+    "description": "went to the gym and did boxing with Victor",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds nice—Amsterdam is a great place to start a day. How did your morning go?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Right, let’s talk about the gym. Tell me what happened there. Who did you go with?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "How did your boxing session with Victor go exactly?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Ah, boxing sessions always feel intense! Where exactly were you?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Oh, the details! So you were there with Victor doing boxing?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "How long did you spend there after arriving?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and played video games for the rest of the day"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "With victor as well, we went boxing and I choked him out"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "I punched him in the face and then choked him out, I used boxing gloves"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "the"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "I was in the central workout room of the prison, and I was boxing yeah"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "What?"
+      }
+    ],
+    "where": [
+      "central workout room of the prison",
+      "workout room",
+      "prison",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "boxing gloves"
+    ],
+    "with_whom": [
+      "Victor"
+    ]
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "playing video games",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "PS5",
+      "controller",
+      "TV"
+    ],
+    "description": "played video games on the PS5 with Victor",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, that sounds nice—Amsterdam is a great place to start a day. How did your morning go?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Ah, video games must be a nice break then. Who were you playing with?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "I see. What kind of gaming setup did you use—did you use a controller, laptop, or anything else?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "Where did you end up after arriving there?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Nice to hear you enjoyed playing on the PS5 with Victor. When exactly did you begin that session?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Wow, 16:00—that sounds like a great timing for a session! How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9, had breakfast, went to the gym and played video games for the rest of the day"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "With victor"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "I used my ps5, with a controller, and a tv ofcourse"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "our cell"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "16:00"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "5 hours"
+      }
+    ],
+    "where": [
+      "our cell",
+      "cell",
+      "his house",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 300,
+    "with_what": [
+      "PS5",
+      "controller",
+      "TV"
+    ],
+    "with_whom": [
+      "Victor"
+    ]
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "gaming",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "GTA 6"
+    ],
+    "description": "played GTA 6 in the cell",
+    "agent_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "That sounds like a solid gaming marathon—what did you do in the afternoon?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "That sounds like a solid gaming session indeed—what kind of content were you playing then?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Oh, *GTA 6*—cool game! Where exactly were you focusing on that?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Ah, cell time—did you dive right into that immediately after lunch?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "Ah, the cell, huh. How long did you get lost in there?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 46,
+        "utterance": "We were gamin, as I just told u rememeber"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "GTA 6"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "In the cell"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "I already said at 16:00"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "the whole, im a prisoner"
+      }
+    ],
+    "where": [
+      "cell",
+      "his house",
+      "Amsterdam",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "personal_care",
+    "event_label": "going to sleep",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "blanket",
+      "pillow"
+    ],
+    "description": "settled down for the night using a blanket and a pillow on the floor of the prison",
+    "agent_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "It sounds like you’ve really leaned into that time together—what did you do when the daylight ended?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "That sounds pretty stark. What exactly did you use to settle in for the night?"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "It seems like you were very practical about the situation. Could you tell me roughly what time you began settling down for the night?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "That was a really intense way to wind down the day. How long did it take to settle down?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "Very poetic, We went to sleep, without dinner"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "A blanket and a pillow, on the floor of the prison, we unfortunately didn't have a mattress"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "21:00"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "floor of the prison cell",
+      "floor",
+      "prison cell",
+      "prison",
+      "null",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "victor",
+      "name": "Victor",
+      "type": "person",
+      "description": "Tijn's cellmate",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "cellmate Victor"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "Victor"
+        },
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "Victor"
+        }
+      ]
+    }
+  ]
+}

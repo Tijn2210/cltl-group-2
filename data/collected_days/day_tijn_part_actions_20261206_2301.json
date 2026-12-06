@@ -1,0 +1,178 @@
+{
+  "event1": {
+    "event_type": "sport",
+    "event_label": "work out at the gym",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "exercises for back"
+    ],
+    "description": "did exercises for his back",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Ah, that sounds lovely—decorating must’ve been so relaxing after your morning. What did you do in the afternoon?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Oh, gym time sounds like a good way to clear your head—what kind of exercises were you doing?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "How did you get to the gym today?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Hmm, biking to the gym—did you head straight there after the gym or took a quick break for something?"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "That sounds like a great way to make the most of your bike ride! You mentioned something quick—was it coffee, a snack, or maybe just a quick stretch?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Interesting—quick stretch sounds like a smart way to start. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "I worked out at the gym"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "I was doing exercises for my back"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "By bike"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "A quick stretch then"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "10 minutes"
+      }
+    ],
+    "where": [
+      "gym"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "gym equipment"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "going to sleep",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "YouTube video"
+    ],
+    "description": "went to sleep after watching a YouTube video",
+    "agent_turn": [
+      {
+        "turn_id": 18,
+        "utterance": "Did you have plans for the rest of the afternoon after your bike ride?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Oh that’s a bit early for bedtime?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "It’s not unusual to sleep off a full day of activity, right?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "That sounds like a restful way to finish the day. Where were you before you went to sleep?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Ah, Zandvoort—nice to remember even after all these years. At what time exactly did you start?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "That video must have been relaxing. How long did it take from waking up until you went to sleep?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "No I did not, I went to sleep and that was the day"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Yes it was, I was really tired"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Yes"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "I was at my mothers house, in Zandvoort, in my childhood bedroom"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "I went to bed at 21:00, then watched a YouTube video until 21:45. And then fell asleep"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "I woke up at 7 that day, so until approximately 22:00 it was 15 hours"
+      }
+    ],
+    "where": [
+      "childhood bedroom of his mother's house in Zandvoort",
+      "childhood bedroom",
+      "his mother's house",
+      "Zandvoort",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 45,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    }
+  ]
+}
