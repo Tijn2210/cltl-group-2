@@ -1,0 +1,755 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "took time to get out of bed after waking up",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, morning sounds like a great place to start! What did you do in the morning?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Oh, a late morning start—how interesting! Let’s talk a bit more about waking up. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 9, had a shower, had breakfast and watched some tv"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "it took me around 20 minutes to finally get out of bed"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "took a full shower",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, morning sounds like a great place to start! What did you do in the morning?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "That’s fascinating—20 minutes to get going?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "So you got moving pretty quickly after that—at what time did you start your shower?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, a 9:30 start—did you have a quick rinse or a full shower?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "A full shower at 9:30?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 9, had a shower, had breakfast and watched some tv"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "9:30"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "a full shower"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "yes"
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:30",
+      "half past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "shower",
+      "shampoo",
+      "soap",
+      "shower curtain"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "eggs",
+      "toast"
+    ],
+    "description": "ate eggs on toast while watching TV",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, morning sounds like a great place to start! What did you do in the morning?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Ah, breakfast—now that’s a whole other story. What did it involve?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, you got me curious—what did breakfast actually look like?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "So, eggs on toast—that’s a solid choice. At what time did you start your breakfast?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Ah, eggs on toast at ten—got it. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 9, had a shower, had breakfast and watched some tv"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "i had eggs on toast"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "at 10 am"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "half an hour"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "toaster",
+      "plate",
+      "knife",
+      "fork",
+      "TV"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "watching YouTube",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "Fortnite gameplay",
+      "Royalistiq's content"
+    ],
+    "description": "watched a YouTuber play *Fortnite*",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Oh, morning sounds like a great place to start! What did you do in the morning?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Oh, speaking of winding down, you mentioned watching TV—what channel or show were you into?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "And you were glued to the screen for how long?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "So you spent those two hours with Royalistiq—did you start right after breakfast, or was there a gap in between?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 9, had a shower, had breakfast and watched some tv"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "I was watching my favorite youtuber, Royalistiq, play some fortnite"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "2 hours"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "no right after breakfast"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "smart TV",
+      "laptop",
+      "YouTube app"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "meal",
+    "event_label": "lunch",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "sausage breads"
+    ],
+    "description": "ate sausage breads while sitting down",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Well, that’s a solid two hours—must’ve been intense. Alright, switching gears: what did you do in the afternoon?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, sausage breads sound great—anyone join you for that?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Got it—so what did it involve?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "Right, so what did you actually eat for lunch—just the sausage breads, or was there anything else?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Oh, cool—so how long did it take to eat those sausage breads?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "As I was saying, I had lunch at 13:30, some sausage breads"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "yes my frined joris joined me"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "no only the sausage breads"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "15 minutes, i was really hungry"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "plate",
+      "knife",
+      "fork"
+    ],
+    "with_whom": [
+      "friend Joris"
+    ]
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "eating sausage breads",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "sausage breads"
+    ],
+    "description": "ate sausage breads with his friend Joris",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Well, that’s a solid two hours—must’ve been intense. Alright, switching gears: what did you do in the afternoon?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Got it—so let’s talk a bit more about eating those sausage breads. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "As I was saying, I had lunch at 13:30, some sausage breads"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "I already said it was 15 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "plates",
+      "knives",
+      "forks"
+    ],
+    "with_whom": [
+      "friend Joris"
+    ]
+  },
+  "event7": {
+    "event_type": "sport",
+    "event_label": "going to the gym",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "back muscles",
+      "exercise routine"
+    ],
+    "description": "worked out to train back muscles",
+    "agent_turn": [
+      {
+        "turn_id": 43,
+        "utterance": "Did you do anything else in the afternoon? Must’ve been a busy one if the sausage breads were it."
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Oh, the gym sounds like it packed a punch—how long did that take?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Right, and where were you at the gym?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "That’s the big one—Rai Sportcity’s a beast. At what time did you start?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Oh, and who was keeping you company during that workout?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "Got it—so what did you actually do there?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "No ofcourse i did something else. I went to the gym"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "60 minutes"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "at the Rai Sportcity"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "15:00"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "Joris"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "I trained my back muscles"
+      }
+    ],
+    "where": [
+      "Rai Sportcity gym",
+      "Rai Sportcity",
+      "Amsterdam Bijlmer",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "gym equipment (e.g., lat pulldown machine, bench press, rows)"
+    ],
+    "with_whom": [
+      "friend Joris"
+    ]
+  },
+  "event8": {
+    "event_type": "meal",
+    "event_label": "having dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "pre-made pizza bases",
+      "pizza toppings"
+    ],
+    "description": "prepared pizzas with pre-made bases and added toppings together",
+    "agent_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "Alright, switching gears a bit—what did you do in the evening?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "Got it, sounds like a nice evening—what did it involve?"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "Oh, pizza sounds like fun—did you actually make the dough from scratch or use pre-made bases?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "Oh, cool—where were you having dinner? That sounds like a fun spot."
+      },
+      {
+        "turn_id": 65,
+        "utterance": "You were at your place the whole time?"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "Got it—so you stayed in all evening?"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "Oh, I see—so when did you actually start cooking or setting up for dinner?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "I had dinner with joris and my roommate dean"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "we made pizzas ourselves"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "we used pre-made bases, but we put toppings on them ourselves"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "At my place"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 68,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "18:30 we stared"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:30",
+      "half past six",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [
+      "rolling pin",
+      "cutting board",
+      "knife",
+      "oven",
+      "pizza pans",
+      "bowls",
+      "spatula"
+    ],
+    "with_whom": [
+      "friend Joris",
+      "roommate Dean"
+    ]
+  },
+  "event9": {
+    "event_type": "leisure",
+    "event_label": "watching football game",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "football game",
+      "live match"
+    ],
+    "description": "watched a live football match",
+    "agent_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "Oh, anything else pop up while you were cooking or after dinner?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "Oh, nice! Did you catch the whole match, or was it just the highlights?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "we watched a football game at nine"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "we watched the whole match live"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 90,
+    "with_what": [
+      "television",
+      "smart TV"
+    ],
+    "with_whom": [
+      "friend Joris",
+      "roommate Dean"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "joris",
+      "name": "Joris",
+      "type": "person",
+      "description": "Tijn's friend",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "friend Joris"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "friend Joris"
+        },
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "friend Joris"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "friend Joris"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "friend Joris"
+        }
+      ]
+    },
+    {
+      "entity_id": "dean",
+      "name": "Dean",
+      "type": "person",
+      "description": "Tijn's roommate",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "roommate Dean"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "roommate Dean"
+        }
+      ]
+    }
+  ]
+}

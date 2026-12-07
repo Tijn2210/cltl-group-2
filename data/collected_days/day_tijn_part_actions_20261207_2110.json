@@ -1,0 +1,177 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "alarm on the phone"
+    ],
+    "description": "woke up and used the alarm on the phone",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Alright, Tijn, let’s start with the morning then—what did you do?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Ah, morning routine! That’s a bit late for waking up, but I’m all ears. Let’s talk a bit more about waking up. Where were you?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Alright, got it—let’s zoom in on that cozy morning scene. Where were you *actually* when you woke up at 9 AM?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, a classic 9 AM wake-up—now we’re talking about the *tools* here. What did you use to jolt yourself out of that cozy slumber?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "How long did it take before you heard that alarm blaring like a rooster at dawn?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "You were alone in the bed at home, right? I’m just curious who else might have been *technically* around you at that moment."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9 am and had breakfast"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "i like football"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "my favorite color is blue"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I used the alarm on my phone, oh and btw I was just in myy bed at home"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "10 minutes"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "Yeah i was alone, so no one"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Amsterdam",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "phone"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "breakfast food"
+    ],
+    "description": "ate breakfast while sitting on the couch",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Alright, Tijn, let’s start with the morning then—what did you do?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Alright, time to talk about that first meal of the day—breakfast! Who did you share that with?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "At the kitchen table, right?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh, the couch breakfast then?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Alright, how long did it take to finish that couch breakfast?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "How did you set up that couch breakfast exactly?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, a couch breakfast—what a novel setup! What did you use for it, like bowls, utensils, or even a portable pan?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9 am and had breakfast"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "with my grilfriend"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "no, on the couch actually"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Yes we ate our breakfast while sitting on the coach"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "30 mins"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "ahh like that, yeah i used a plate and glass"
+      }
+    ],
+    "where": [
+      "couch",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "plate",
+      "glass"
+    ],
+    "with_whom": [
+      "girlfriend"
+    ]
+  }
+}

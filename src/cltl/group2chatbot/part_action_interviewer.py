@@ -62,6 +62,121 @@ PARTS_OF_THE_DAY = ["morning", "afternoon", "evening"]
 SLOT_ORDER = ["with_whom", "what", "with_what", "where", "start_time", "how_long"]
 LIST_SLOTS = ["what", "with_what", "with_whom", "where"]
 NOT_OTHERS = {"alone", "nobody", "no one", "none", "myself", "herself", "himself", "themselves", "themself", "self"}
+
+# Slot priority per activity category (1 = highest, 6 = lowest)
+SLOT_PRIORITY = {
+    "waking_up": {
+        "start_time": 1,
+        "where": 2,
+        "with_what": 3,
+        "how_long": 4,
+        "with_whom": 5,
+        "what": 6
+    },
+    "sleeping": {
+        "start_time": 1,
+        "how_long": 2,
+        "where": 3,
+        "with_whom": 4,
+        "with_what": 5,
+        "what": 6
+    },
+    "personal_care": {
+        "start_time": 1,
+        "how_long": 2,
+        "where": 3,
+        "with_what": 4,
+        "what": 5,
+        "with_whom": 6
+    },
+    "food_and_drink": {
+        "what": 1,
+        "with_whom": 2,
+        "where": 3,
+        "start_time": 4,
+        "how_long": 5,
+        "with_what": 6
+    },
+    "transport": {
+        "where": 1,
+        "with_what": 2,
+        "start_time": 3,
+        "how_long": 4,
+        "with_whom": 5,
+        "what": 6
+    },
+    "work_and_education": {
+        "what": 1,
+        "with_whom": 2,
+        "where": 3,
+        "start_time": 4,
+        "how_long": 5,
+        "with_what": 6
+    },
+    "social": {
+        "with_whom": 1,
+        "what": 2,
+        "where": 3,
+        "how_long": 4,
+        "start_time": 5,
+        "with_what": 6
+    },
+    "leisure_and_sports": {
+        "what": 1,
+        "how_long": 2,
+        "where": 3,
+        "start_time": 4,
+        "with_whom": 5,
+        "with_what": 6
+    },
+    "daily_tasks": {
+        "what": 1,
+        "where": 2,
+        "with_what": 3,
+        "how_long": 4,
+        "start_time": 5,
+        "with_whom": 6
+    },
+    "other": {
+        "with_whom": 1,
+        "what": 2,
+        "with_what": 3,
+        "where": 4,
+        "start_time": 5,
+        "how_long": 6
+    }
+}
+
+INFERENCE_RULES = """
+    Use explicit information and reasonable common-sense inferences.
+    Prefer information provided by the user over inferred information.
+
+    - Infer tools, objects and locations when they are strongly
+    associated with the activity or its context.
+    - Infer additional details from information provided in later answers.
+    - Make reasonable common-sense assumptions when information
+    is strongly implied by the activity or conversation.
+    - Infer start times and durations when sufficient temporal
+    information is available.
+    - Do not assume that consecutive activities happen immediately
+    after each other.
+    - Estimate start times when activities naturally follow
+    each other and a significant gap is unlikely.
+    - Prefer asking about start times when there may have been
+    a significant gap or a change of location.
+    - Prefer asking when multiple significantly different
+    answers are equally plausible.
+    - Do not confuse what an activity was about with the tools used.
+    - Do not infer values that contradict the user's answers.
+
+    Examples:
+    - Waking up usually takes place in a bedroom.
+    - Cycling implies a bicycle.
+    - Taking a shower implies a shower and a bathroom.
+    - Eating soup usually implies a bowl and spoon.
+    - Having breakfast does not specify which food was eaten.
+"""
+
 # When the user mentions a photo of an action, the agent asks what is on it. The roles that can be seen on the photo
 # get the value <PHOTO> and their values are kept in the photo of the event, as in the example days
 PHOTO_WORDS = re.compile(r"\b(photos?|pictures?|pics?|snapshots?|selfies?)\b", re.IGNORECASE)
@@ -73,7 +188,7 @@ QUESTIONS = {
     "what": "What did it involve? For example, what did you eat, make, read or talk about?",
     "with_what": "What did you use for it, such as tools, devices or a vehicle?",
     "where": "Where were you?",
-    "start_time": "At what time exactly did you start?",
+    "start_time": "At what time did you start?",
     "how_long": "How long did it take?",
 }
 
@@ -191,9 +306,27 @@ def get_slot_schema(event_types):
                   "how_long": {"anyOf": [{"type": "integer"}, {"type": "null"}]}}
     return {"type": "object", "properties": properties, "required": list(properties)}
 
-ACTIONS_SCHEMA = {"type": "object", "required": ["actions"], "properties": {"actions": {"type": "array", "items": {
-    "type": "object", "required": ["label", "text"], "properties": {"label": {"type": "string"},
-                                                                     "text": {"type": "string"}}}}}}
+ACTIONS_SCHEMA = {
+    "type": "object",
+    "required": ["actions"],
+    "properties": {
+        "actions": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "required": ["label", "text", "category"],
+                "properties": {
+                    "label": {"type": "string"},
+                    "text": {"type": "string"},
+                    "category": {
+                        "type": "string",
+                        "enum": list(SLOT_PRIORITY.keys())
+                    }
+                }
+            }
+        }
+    }
+}
 
 def parse_json(text):
     """Parses the JSON in the answer of the LLM, also when there is text around it."""
@@ -227,7 +360,7 @@ class Act:
 class ResponseWriter:
     """Phrases the reply of the agent with a small instruct LLM (Ministral 3B), following the instruction of the policy."""
 
-    def __init__(self, client: OpenAI, model, temperature=0.5, nr_of_turns=6):
+    def __init__(self, client: OpenAI, model, temperature=0.4, nr_of_turns=6):
         self.client = client
         self.model = model
         self.temperature = temperature
@@ -249,9 +382,12 @@ class ResponseWriter:
             - When visual observations are provided, use them to contextualise the question.
             - Do not introduce new topics.
             - Do not ask about feelings, opinions or motivations.
-            - Keep the tone goofy, but without excessive enthusiasm.
+            - Keep the conversation friendly, curious and playful. Sound like a natural conversation rather than a formal interview.
+                Avoid forced jokes, exaggerated reactions and repetitive phrases.
             - At most three short sentences, simple and casual. No lists, no emojis.
             - Only write the words of the interviewer, no quotes and no labels.
+            - Do not make assumptions or suggest answers to your own questions.
+            - Ask directly for the required information without changing its meaning.
     
             """
         recent = "\n".join(f"{'Interviewer' if speaker == 'Agent' else name}: {text}"
@@ -260,7 +396,13 @@ class ResponseWriter:
             response = self.client.chat.completions.create(
                 model=self.model, temperature=self.temperature, max_tokens=150,
                 messages=[{"role": "system", "content": system},
-                          {"role": "user", "content": f"Conversation so far:\n{recent}\n\nINSTRUCTION: {act.instruction}"}])
+                          {"role": "user", "content":
+                            f"Conversation context:\n{recent}\n\n"
+                            f"INSTRUCTION: {act.instruction}\n"
+                            f"TARGET SLOT: {act.slot or 'Not applicable'}\n"
+                            f"REQUIRED QUESTION: {act.fallback}\n\n"
+                            "Write the next interviewer response. "
+                            "Preserve the meaning of the required question."}])
             return self.clean(response.choices[0].message.content or "", act)
         except Exception as e:
             print("Could not write the reply:", e)
@@ -310,27 +452,40 @@ class Actioninterviewer:
         self.name = ""
         self.pronoun = ""
         self.home = ""
+
         # the index in PARTS_OF_THE_DAY of the part of the day the agent asks about
         self.part = 0
+
         # the last reply of the agent and its turn number, and the turns of the conversation for the writer
         self.question = ""
         self.turn_id = 0
         self.question_id = 0
         self.history = []
+
         # the question about the part of the day (or "anything else?") and the answer with the actions in it
         self.part_question = ""
         self.part_question_id = 0
         self.part_answer = ""
         self.part_turn_id = 0
+
         # the actions still to go through, the current action and the labels of all the actions in this part
         self.actions = []
         self.action = None
         self.part_labels = []
+
         # whether the next question is the first one about the current action
         self.announce = False
+
         # the turns about the current action as (speaker, turn_id, utterance), starting with the part of day turns
         self.turns = []
         self.pending_slots = []
+
+        ###
+        self.current_slot = None
+        self.slot_attempts = {}
+        self.slot_statuses = {}
+        ###
+
         # the description of the photo of the current action by the user and what the slot LLM got from it
         self.photo_description = None
         self.photo = None
@@ -541,8 +696,8 @@ class Actioninterviewer:
         self.question_id = self.turn_id + 1
         name = self.part_name
         return Act(f"You have been through everything {self.name} told about the {name}. "
-                   f"Ask whether {self.name} did anything else in the {name}.",
-                   f"Did you do anything else in the {name}?")
+                    f"Ask whether {self.name} did anything else in the {name}.",
+                    f"Did you do anything else in the {name}?")
 
     def _on_part(self, utterance):
         return self.take_answer(utterance, more=False)
@@ -568,13 +723,32 @@ class Actioninterviewer:
         if not self.actions:
             return self.ask_more()
         self.action = self.actions.pop(0)
+
+        ###
+        self.slot_attempts = {}
+        self.current_slot = None
+        self.slot_statuses = {}
+        ###
+
         self.part_labels.append(self.action["label"])
         self.turns = [("Agent", self.part_question_id, self.part_question), ("User", self.part_turn_id, self.part_answer)]
         self.photo_description = None
         self.photo = None
         self.announce = True
-        mentioned = {} if self.ask_all else self.get_mentioned_slots()
-        self.pending_slots = [slot for slot in SLOT_ORDER if not mentioned.get(slot)]
+
+        statuses = {} if self.ask_all else self.get_slot_statuses()
+
+        category = self.action.get("category", "other")
+        priorities = SLOT_PRIORITY.get(category, SLOT_PRIORITY["other"])
+
+        self.pending_slots = sorted(
+            [
+                slot for slot in SLOT_ORDER
+                if statuses.get(slot, "missing") == "missing"
+            ],
+            key=lambda slot: priorities[slot]
+        )
+
         return self.ask_next()
 
     def make_act(self, question, instruction, slot=""):
@@ -591,7 +765,7 @@ class Actioninterviewer:
         if self.photo_description is None and self.has_photo():
             self.state = "photo"
             return self.make_act(PHOTO_QUESTION, f"ask {self.name} to describe what is on the photo they mentioned: "
-                                                 f"who and what can be seen, and where it was taken.")
+                                    f"who and what can be seen, and where it was taken.")
         return self.ask_slot()
 
     def _on_photo(self, utterance):
@@ -607,26 +781,57 @@ class Actioninterviewer:
     def ask_slot(self):
         if not self.pending_slots:
             return self.save_action()
-        self.state = "slot"
-        slot = self.pending_slots.pop(0)
-        question = QUESTIONS[slot]
-        return self.make_act(question, f"ask: {question}", slot)
 
+        self.state = "slot"
+
+        slot = self.pending_slots[0]
+        self.current_slot = slot
+
+        # track how often the slot has been asked
+        self.slot_attempts[slot] = self.slot_attempts.get(slot, 0) + 1
+
+        question = QUESTIONS[slot]
+
+        return self.make_act(question, f"ask: {question}", slot)
 
     def _on_slot(self, utterance):
         self.turns.append(("Agent", self.question_id, self.question))
         self.turns.append(("User", self.turn_id, utterance))
 
-        # Check which slots have now been answered
-        mentioned = self.get_mentioned_slots()
+        statuses = self.get_slot_statuses()
 
-        # Remove answered slots from the questions still to ask
-        self.pending_slots = [
-            slot for slot in self.pending_slots
-            if not mentioned.get(slot, False)
-        ]
+        category = self.action.get("category", "other")
+        priorities = SLOT_PRIORITY.get(category, SLOT_PRIORITY["other"])
+
+        photo_fills = self.photo["fills"] if self.photo else []
+
+        self.pending_slots = sorted(
+            [
+                slot for slot in SLOT_ORDER
+                if statuses.get(slot, "missing") == "missing"
+                and self.slot_attempts.get(slot, 0) < 2
+                and slot not in photo_fills
+            ],
+            key=lambda slot: priorities[slot]
+        )
 
         return self.ask_next()
+
+    # def _on_slot(self, utterance):
+    #     self.turns.append(("Agent", self.question_id, self.question))
+    #     self.turns.append(("User", self.turn_id, utterance))
+
+    #     # Check which slots have now been answered
+    #     mentioned = self.get_mentioned_slots()
+
+    #     # Remove answered slots or slots that have been asked twice
+    #     self.pending_slots = [
+    #         slot for slot in self.pending_slots
+    #         if not mentioned.get(slot, False)
+    #         and self.slot_attempts.get(slot, 0) < 2
+    #     ]
+
+    #     return self.ask_next()
 
 
     def save_action(self):
@@ -648,8 +853,33 @@ class Actioninterviewer:
         return f"The activity to fill in is: {self.action['label']} ({self.action['text']})"
 
     def get_conversation(self):
-        turns = "\n".join(f"{speaker}: {text}" for speaker, _, text in self.turns)
-        return f"{turns}\n\n{self.get_focus()}"
+        turns = "\n".join(
+            f"{speaker}: {text}"
+            for speaker, _, text in self.turns
+        )
+
+        previous_activities = []
+
+        for event in self.day.values():
+            previous_activities.append({
+                "activity": event.get("event_label"),
+                "when": event.get("when"),
+                "how_long": event.get("how_long"),
+                "where": event.get("where"),
+                "with_whom": event.get("with_whom")
+            })
+
+        context = (
+            "Previously recorded activities "
+            "(may contain inferred values):\n"
+            + json.dumps(previous_activities, ensure_ascii=False)
+        )
+
+        return f"{context}\n\n{turns}\n\n{self.get_focus()}"
+    
+    # def get_conversation(self):
+    #     turns = "\n".join(f"{speaker}: {text}" for speaker, _, text in self.turns)
+    #     return f"{turns}\n\n{self.get_focus()}"
 
     # def extract_actions(self):
     #     """Asks the slot LLM for the separate actions in the answer about a part of the day, in temporal order."""
@@ -717,9 +947,28 @@ class Actioninterviewer:
         6. Use the original information provided by the user.
         Never invent activities or additional details.
         7. Each activity must have:
-        - label: A short, descriptive name.
-        - text: The specific part of the user's answer describing
-            that activity.
+            - label: A short, descriptive name.
+            - text: The specific part of the user's answer describing
+                that activity.
+            - category: The most appropriate activity category.
+
+            ACTIVITY CATEGORIES:
+
+            - waking_up: waking up or getting out of bed.
+            - sleeping: going to sleep, sleeping or taking a nap.
+            - personal_care: showering, brushing teeth, getting dressed.
+            - food_and_drink: eating, drinking or preparing meals.
+            - transport: walking, cycling, driving or travelling somewhere.
+            - work_and_education: working, studying, lectures or meetings.
+            - social: visiting friends, calling family or socialising.
+            - leisure_and_sports: exercising, gaming, reading or watching TV.
+            - daily_tasks: shopping, cleaning, decorating or household tasks.
+            - other: activities that do not fit the categories above.
+
+            Assign exactly one category to each activity.
+            Classify based on the purpose of the activity.
+            For example, cycling to university is transport,
+            while cycling for exercise is leisure_and_sports.
         8. If the user mentions an activity that was already recorded,
         do not extract it again.
         9. If no activities are mentioned, return an empty list.
@@ -840,11 +1089,16 @@ class Actioninterviewer:
 
             label = str(action.get("label") or "").strip()
             text = str(action.get("text") or "").strip()
+            category = action.get("category", "other")
+
+            if category not in SLOT_PRIORITY:
+                category = "other"
 
             if label and text:
                 extracted.append({
                     "label": label,
-                    "text": text
+                    "text": text,
+                    "category": category
                 })
 
         # Debugging: inspect what the model extracted
@@ -854,30 +1108,121 @@ class Actioninterviewer:
 
         return extracted
 
-    def get_mentioned_slots(self):
-        """Asks the slot LLM which slots the user already answered about this action, so that the agent only asks for
-        the others. A yes/no question per slot is more reliable than checking which slots the LLM leaves empty,
-        since the LLM tends to guess the slots that were not mentioned."""
-        instruction = """
-            Read what the user said and tell for each question whether the user already answered it for the
-            activity at the end. Only that activity counts, not the other activities in the answer.
-            - with_whom: who took part in the activity, or that the user was alone
-            - what: what the activity was about, e.g. the food, objects or topics
+    def get_slot_statuses(self):
+        """Assess which slots still require a question."""
+
+        instruction = f"""
+            Read what the user said about the activity at the end.
+            Only assess that activity, not the other activities.
+
+            Slots:
+            - with_whom: who took part in the activity
+            - what: the specific content, objects or topics involved.
+              The activity label alone is not sufficient.
             - with_what: the tools, devices or vehicles that were used
             - where: the place where it happened
             - start_time: the clock time at which it started
             - how_long: how long it took
-            Answer true only if the user said it, also when the answer is nobody or nothing.
-            Answer false if you would have to guess.
+
+            Assign one status to each slot:
+            - mentioned: the user already answered it, including
+              nobody, nothing, not knowing or not remembering.
+            - inferred: a reasonable value can be inferred.
+            - missing: the information is unknown and worth asking.
+            - irrelevant: the slot does not apply to this activity.
+
+            {INFERENCE_RULES}
+
+            Interpret short answers such as "yes" and "no" in
+            relation to the preceding question.
+
+            Location, start time and duration are important for
+            every activity. Do not mark them as irrelevant.
+
+            Do not mark a slot as irrelevant merely because
+            the answer is unknown.
+
+            Only consider information belonging to the current
+            activity. Do not treat suggestions from the interviewer
+            as confirmed unless the user confirms them.
             """
-        schema = {"type": "object", "required": SLOT_ORDER,
-                  "properties": {slot: {"type": "boolean"} for slot in SLOT_ORDER}}
+
+        schema = {
+            "type": "object",
+            "required": SLOT_ORDER,
+            "properties": {
+                slot: {
+                    "type": "string",
+                    "enum": [
+                        "mentioned",
+                        "inferred",
+                        "missing",
+                        "irrelevant"
+                    ]
+                }
+                for slot in SLOT_ORDER
+            }
+        }
+
         response = self.client.chat.completions.create(
-            model=self.model, temperature=0,
-            messages=[{"role": "system", "content": instruction},
-                      {"role": "user", "content": self.get_conversation() + "\n\nJSON:"}],
-            response_format={"type": "json_schema", "json_schema": {"name": "mentioned", "schema": schema}})
-        return parse_json(response.choices[0].message.content)
+            model=self.model,
+            temperature=0,
+            messages=[
+                {"role": "system", "content": instruction},
+                {"role": "user", "content":
+                    self.get_conversation() + "\n\nJSON:"}
+            ],
+            response_format={
+                "type": "json_schema",
+                "json_schema": {
+                    "name": "slot_statuses",
+                    "schema": schema
+                }
+            }
+        )
+
+        self.slot_statuses = parse_json(
+            response.choices[0].message.content
+        )
+
+        return self.slot_statuses
+    # def get_mentioned_slots(self):
+    #     """Asks the slot LLM which slots the user already answered about this action, so that the agent only asks for
+    #     the others. A yes/no question per slot is more reliable than checking which slots the LLM leaves empty,
+    #     since the LLM tends to guess the slots that were not mentioned."""
+    #     instruction = """
+    #         Read what the user said and tell for each question whether the user already answered it for the
+    #         activity at the end. Only that activity counts, not the other activities in the answer.
+    #         - with_whom: who took part in the activity, or that the user was alone
+    #         - what: the specific content, objects or topics involved in
+    #             the activity. The activity label alone is not sufficient.
+    #             For example, "I had breakfast" is false, while
+    #             "I had eggs for breakfast" is true.
+    #         - with_what: the tools, devices or vehicles that were used
+    #         - where: the place where it happened
+    #         - start_time: the clock time at which it started
+    #         - how_long: how long it took
+
+    #         Do not confuse activity labels with slot values.
+    #         Only consider information confirmed by the user
+    #         for the current activity.
+    #         Answer true only if the user explicitly answered the slot,
+    #         including when the answer is nobody or nothing.
+
+    #         Also answer true if the user explicitly says they do not
+    #         know, do not remember or do not want to answer that slot.
+
+    #         Answer false if the slot has not been addressed or if
+    #         you would have to guess.
+    #         """
+    #     schema = {"type": "object", "required": SLOT_ORDER,
+    #             "properties": {slot: {"type": "boolean"} for slot in SLOT_ORDER}}
+    #     response = self.client.chat.completions.create(
+    #         model=self.model, temperature=0,
+    #         messages=[{"role": "system", "content": instruction},
+    #                 {"role": "user", "content": self.get_conversation() + "\n\nJSON:"}],
+    #         response_format={"type": "json_schema", "json_schema": {"name": "mentioned", "schema": schema}})
+    #     return parse_json(response.choices[0].message.content)
 
     def get_example_where(self):
         # the home of the user as the end of the example for where, e.g. ["Leiden", "the Netherlands", "Europe"]
@@ -896,25 +1241,33 @@ class Actioninterviewer:
             - event_label: a short label for the activity, e.g. "breakfast" or "cycling to work"
             - description: one short sentence about the activity without the subject, e.g. "made coffee and read the news"
             - what: the things the activity was about: food, objects, topics, e.g. ["coffee", "newspaper"]
+                Do not use the activity label itself or generic descriptions as slot values.
+                For example, "I had breakfast" returns [], while "I had eggs for breakfast" returns ["eggs"].
             - with_what: the tools, devices or vehicles that were used, e.g. ["coffee machine", "bicycle"]
             - with_whom: the people or animals that took part, with their relation if known, e.g. ["his colleague Tom"]
             - where: the place from the most specific to the most general, ending with the town, country and continent,
-              e.g. {self.get_example_where()}
+                e.g. {self.get_example_where()}
             - start_time: the time at which the activity started as "HH:MM" in 24 hours
             - how_long: the duration in minutes
 
-            Only use what the user said: use an empty list if the user did not mention anything for a list,
-            or said there was nothing or nobody, e.g. ["alone"] or ["herself"] is wrong, [] is right.
-            Also use an empty list if the user does not remember or does not know, do not make things up.
-            Use null for start_time and how_long if the user did not say them or does not know, do not estimate them.
+            {INFERENCE_RULES}
 
-            - mentioned: true only if the user already said it for this activity, also when the answer is nobody or nothing.
-            - ask: true if the interviewer should still ask it. Decide this for every slot separately, and set it to
-            false whenever asking would be pointless or odd: the slot does not make sense for this activity, or the
-            answer is obvious or private. This holds for every slot, with_whom, what, with_what, where, start_time
-            and how_long alike. Ask only what a curious person would really want to know about this activity.
-            - default: values to assume if the slot is not asked, only when they are obvious and nearly always true for
-            this activity, otherwise []. Never for with_whom, start_time or how_long.
+            Interpret short answers such as "yes" and "no" in
+            relation to the preceding question.
+
+            Use an empty list if no value is known or can reasonably
+            be inferred, or if the user said there was nothing or nobody.
+
+            For example, ["alone"] or ["herself"] is wrong, [] is right.
+
+            Respect explicit unknown or declined answers.
+            Use null for start_time and how_long when they cannot
+            be determined.
+
+            Only assign values to the current activity.
+            Use information from other activities when it supports
+            a reasonable inference about the current activity.
+
             Examples:
             - "I woke up": with_whom ask false, what ask false, with_what ask false default ["bed", "alarm clock"],
             where ask false default ["bedroom"], start_time ask true, how_long ask false.

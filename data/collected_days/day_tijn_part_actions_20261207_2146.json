@@ -1,0 +1,162 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "tijn"
+    ],
+    "what": [],
+    "description": "woke up and realized after 5 minutes",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Alright, tijn! Let’s start with your morning routine. What did you do first thing after waking up?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Let’s dive into that part of your day—waking up feels like a great starting point! Where were you when you first woke up?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "What did you use to wake up?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "How long did it take you to realize you were awake?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "You must have been alone at home when you woke up, so I’m curious—who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 8:30 and had breakfast after"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "I was at home"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "I used my alarm on my phone"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "5 minutes"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "no one"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "alarm on his phone"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "tijn"
+    ],
+    "what": [
+      "pan",
+      "plate",
+      "glass"
+    ],
+    "description": "prepared and ate breakfast using a pan, plate, and glass",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Alright, tijn! Let’s start with your morning routine. What did you do first thing after waking up?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Alright, let’s dive into breakfast then. Who were you with?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Who were you with for breakfast today?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Where were you for breakfast today?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "How long did it take you to prepare and eat breakfast at home today?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "What kind of items did you use to make your breakfast at home today?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "i woke up at 8:30 and had breakfast after"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "no one"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "no one"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "at home"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "30. mins"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "a pan, and a plate and a glass"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "pan",
+      "plate",
+      "glass"
+    ],
+    "with_whom": []
+  }
+}

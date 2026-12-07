@@ -1,0 +1,572 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up after snoozing his alarm",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, Tijn! So, what did you do in the morning?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Got it! Let’s dive into that part of your day. How long did it take you to wake up after your alarm went off?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Alright, let’s keep it in that part of the day! Who were you with when you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9am, hopped in the shower, had some breakfast and watched some tv"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "20 minutes, i was snoozing"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Nobody"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Amsterdam",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bed",
+      "alarm clock"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "took a shower for 10 minutes (7 minutes actual showering, 3 minutes drying)",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, Tijn! So, what did you do in the morning?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "So, let’s go back to the showering part—what details can you share about that?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "How long did it take for you to shower today?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "You must have really enjoyed that quiet time—no one else around while you were washing up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9am, hopped in the shower, had some breakfast and watched some tv"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "10 minutes, 7 minutes in the actual shower and 3 minutes for drying"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "No"
+      }
+    ],
+    "where": [
+      "bathroom of his house in Amsterdam",
+      "bathroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "shower",
+      "bath towel"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "eggs",
+      "bread"
+    ],
+    "description": "prepared eggs in a pot, cut bread with a knife, and ate from a plate while watching TV",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, Tijn! So, what did you do in the morning?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Alright, let’s shift gears to your breakfast time then. How long did it take?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "What kind of tools or items did you use to prepare your breakfast?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9am, hopped in the shower, had some breakfast and watched some tv"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "30 minutes"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "I used a plate, a pot for cooking eggs, and a knife to cut the bread"
+      }
+    ],
+    "where": [
+      "kitchen of his house in Amsterdam",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "plate",
+      "pot",
+      "knife",
+      "TV"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "watching YouTube on TV",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "YouTube content"
+    ],
+    "description": "watched YouTube content on the television",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, Tijn! So, what did you do in the morning?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Ah, television then! That sounds like a great way to unwind after breakfast. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9am, hopped in the shower, had some breakfast and watched some tv"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "i watched youtube on my tv for 3 hours"
+      }
+    ],
+    "where": [
+      "living room of his house in Amsterdam",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 180,
+    "with_what": [
+      "TV",
+      "YouTube app/website on TV"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "study",
+    "event_label": "attending university",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "attended university classes",
+    "agent_turn": [
+      {
+        "turn_id": 21,
+        "utterance": "Did you do anything else besides breakfast and watching YouTube after breakfast?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "yes i did, i went to uni"
+      }
+    ],
+    "where": [
+      "lecture hall or classroom at the university in Amsterdam",
+      "university building",
+      "Amsterdam University (e.g., Vrije Universiteit Amsterdam or Universiteit van Amsterdam)",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "university building equipment (e.g., lecture hall chairs, whiteboard, possibly laptop for notes)"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "returning home via cycling",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "cycled home alone after university",
+    "agent_turn": [
+      {
+        "turn_id": 25,
+        "utterance": "So, after university, what did you do in the afternoon?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Ah, arriving home after uni—what a nice way to end the day! How long did it take to get back?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "I see you cycled home alone—that’s a quick way to get back! Who were you with after cycling?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Did you just drop your things and relax after cycling, or did you do something specific right when you got home?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 26,
+        "utterance": "i came home"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "i cycled for 10 minutes, before i arrived at home"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "my roommate Dean"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "i did some coding for my assignments"
+      }
+    ],
+    "where": [
+      "Amsterdam University (e.g., Vrije Universiteit Amsterdam or Universiteit van Amsterdam)",
+      "university campus",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "16:00",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "had dinner with his roommate",
+    "agent_turn": [
+      {
+        "turn_id": 35,
+        "utterance": "How did your evening go after finishing up those assignments?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "Let’s dive into that dinner a bit more—what a nice way to unwind after coding! At what time did you start?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "How long did it take you to finish dinner? You sound like you really enjoyed it after your work."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 36,
+        "utterance": "it went great, i had dinner with my roommate and played video games afterwards"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "18"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "i finished at 19:00"
+      }
+    ],
+    "where": [
+      "shared living space of his student flat in Amsterdam",
+      "living space",
+      "his student flat",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 60,
+    "with_what": [],
+    "with_whom": [
+      "roommate"
+    ]
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "video gaming session",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "played video games for 3 hours",
+    "agent_turn": [
+      {
+        "turn_id": 35,
+        "utterance": "How did your evening go after finishing up those assignments?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Alright, I’m curious about that gaming session too! How long did it take to finish playing?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "How long before dinner did you start playing those games?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "At what time did you start playing those games?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 36,
+        "utterance": "it went great, i had dinner with my roommate and played video games afterwards"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "i played games for 3 hours"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "what"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "21"
+      }
+    ],
+    "where": [
+      "shared living space of his student flat in Amsterdam",
+      "living space",
+      "his student flat",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 180,
+    "with_what": [
+      "game controller",
+      "console",
+      "PC",
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "leisure",
+    "event_label": "video gaming after dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "played video games following dinner",
+    "agent_turn": [
+      {
+        "turn_id": 47,
+        "utterance": "Did you stop there after those three hours, or did you wrap up your gaming session before dinner?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 48,
+        "utterance": "not before, i played games after dinner."
+      }
+    ],
+    "where": [
+      "shared living space of his student flat in Amsterdam",
+      "living space",
+      "his student flat",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 180,
+    "with_what": [
+      "game controller",
+      "console (e.g., PlayStation, Xbox, or PC setup)"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "roommate",
+      "name": "roommate",
+      "type": "person",
+      "description": "Tijn's living partner or roommate",
+      "mentions": [
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "roommate"
+        }
+      ]
+    }
+  ]
+}
