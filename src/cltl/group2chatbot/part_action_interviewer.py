@@ -77,6 +77,16 @@ QUESTIONS = {
     "how_long": "How long did it take?",
 }
 
+SLOT_KEYWORDS = {
+    "with_whom": ["who", "with whom", "alone", "anyone", "company"],
+    "what": ["what"],
+    "with_what": ["use", "tool", "device", "vehicle"],
+    "where": ["where", "place", "location"],
+    "start_time": ["time", "when", "start"],
+    "how_long": ["how long", "take", "minutes", "hours", "duration"],
+}
+
+
 NUMBER_WORDS = ["twelve", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven"]
 MINUTE_WORDS = {5: "five", 10: "ten", 15: "quarter", 20: "twenty", 25: "twenty-five", 30: "half"}
 # (hour before which the part applies, phrase, part of the day), as used in the example days
@@ -212,12 +222,12 @@ class Act:
     fallback: str
     question: bool = True
     suffix: str = ""
-
+    slot: str = ""
 
 class ResponseWriter:
     """Phrases the reply of the agent with a small instruct LLM (Ministral 3B), following the instruction of the policy."""
 
-    def __init__(self, client: OpenAI, model, temperature=0.7, nr_of_turns=6):
+    def __init__(self, client: OpenAI, model, temperature=0.5, nr_of_turns=6):
         self.client = client
         self.model = model
         self.temperature = temperature
@@ -231,21 +241,14 @@ class ResponseWriter:
             Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
 
             Rules:
-            - Do what the instruction says. If it tells you to ask something, ask that.
-                You may reword it, but it must ask for the same information. 
+            - Do what the instruction says. You must ask for the same information.
                 Pay attention to the verb of the instruction e.g. : what did you do, is not, how did it go.
                 Never make it vaguer or more indirect than the instruction.
-            - When asking about a slot, only ask about the slot specified in the instruction.
-                Adapt the question naturally to the activity being discussed.
-            - Do not ask additional questions or decide which information to collect.
-            - If relevant, start with a short reaction to what {name} said, maximum one sentence.
-            - Only use information provided by the user or visual observations provided in the instruction.
-                Do not make up facts, give advice or judge.
+            - questions only about what happened in the current event, not about {name}'s feelings.
+            - in some turns include a short reaction to what {name} said, maximum one sentence.
             - When visual observations are provided, use them to contextualise the question.
-            Do not assume what the user was doing, when it happened or who was involved.
-            - Respond appropriately when the current topic is sensitive.
             - Do not introduce new topics.
-            - Do not ask about feelings, opinions or motivations unless explicitly instructed.
+            - Do not ask about feelings, opinions or motivations.
             - Keep the tone goofy, but without excessive enthusiasm.
             - At most three short sentences, simple and casual. No lists, no emojis.
             - Only write the words of the interviewer, no quotes and no labels.
@@ -574,16 +577,15 @@ class Actioninterviewer:
         self.pending_slots = [slot for slot in SLOT_ORDER if not mentioned.get(slot)]
         return self.ask_next()
 
-    def make_act(self, question, instruction):
-        """The act for a question about the current action. The first question about an action also announces it."""
+    def make_act(self, question, instruction, slot=""):
         self.question_id = self.turn_id + 1
         label = self.action["label"]
         if self.announce:
             self.announce = False
             return Act(f"Tell {self.name} you would now like to hear a bit more about '{label}'. Then {instruction}",
-                       f"Let's talk a bit more about {label}. {question}")
-        return Act(f"This is about '{label}'. {instruction[0].upper()}{instruction[1:]}", question)
-
+                    f"Let's talk a bit more about {label}. {question}", slot=slot)
+        return Act(f"This is about '{label}'. {instruction[0].upper()}{instruction[1:]}", question, slot=slot)
+    
     def ask_next(self):
         """Asks about the photo if the user has a photo of the action, otherwise the next slot."""
         if self.photo_description is None and self.has_photo():
@@ -606,8 +608,9 @@ class Actioninterviewer:
         if not self.pending_slots:
             return self.save_action()
         self.state = "slot"
-        question = QUESTIONS[self.pending_slots.pop(0)]
-        return self.make_act(question, f"ask: {question}")
+        slot = self.pending_slots.pop(0)
+        question = QUESTIONS[slot]
+        return self.make_act(question, f"ask: {question}", slot)
 
 
     def _on_slot(self, utterance):
