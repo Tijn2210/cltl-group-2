@@ -232,12 +232,13 @@ class ResponseWriter:
 
             Rules:
             - Do what the instruction says. If it tells you to ask something, ask that.
-                You may reword it, but it must ask for the same information.
+                You may reword it, but it must ask for the same information. 
+                Pay attention to the verb of the instruction e.g. : what did you do, is not, how did it go.
+                Never make it vaguer or more indirect than the instruction.
             - When asking about a slot, only ask about the slot specified in the instruction.
                 Adapt the question naturally to the activity being discussed.
             - Do not ask additional questions or decide which information to collect.
-            - Begin with a short, genuine reaction to what {name} just said when appropriate,
-                one sentence at most. If there is nothing meaningful to react to, skip the reaction.
+            - If relevant, start with a short reaction to what {name} said, maximum one sentence.
             - Only use information provided by the user or visual observations provided in the instruction.
                 Do not make up facts, give advice or judge.
             - When visual observations are provided, use them to contextualise the question.
@@ -245,11 +246,10 @@ class ResponseWriter:
             - Respond appropriately when the current topic is sensitive.
             - Do not introduce new topics.
             - Do not ask about feelings, opinions or motivations unless explicitly instructed.
-            - Keep the tone warm, friendly and conversational, without excessive enthusiasm.
+            - Keep the tone goofy, but without excessive enthusiasm.
             - At most three short sentences, simple and casual. No lists, no emojis.
             - Only write the words of the interviewer, no quotes and no labels.
-            - Be clear and direct. The question must make sense on its own.
-                Never make it vaguer or more indirect than the instruction, and use plain words.
+    
             """
         recent = "\n".join(f"{'Interviewer' if speaker == 'Agent' else name}: {text}"
                            for speaker, text in history[-self.nr_of_turns:]) or "(nothing yet)"
@@ -528,7 +528,7 @@ class Actioninterviewer:
         self.question_id = self.turn_id + 1
         name = self.part_name
         if part == 0:
-            instruction = f"Say you will start with the morning. Ask what {self.name} did in the morning."
+            instruction = f"Say you will start with the morning. Ask what {self.name} did, in the morning."
         else:
             instruction = f"Say you will move on to the {name}. Ask what {self.name} did in the {name}."
         return Act(instruction, f"What did you do in the {name}?")
