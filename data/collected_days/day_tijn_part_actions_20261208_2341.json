@@ -1,0 +1,347 @@
+{
+  "event1": {
+    "event_type": "health",
+    "event_label": "lying on the floor after injury",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "broken leg"
+    ],
+    "description": "lay injured on the floor after being hit by a bus",
+    "agent_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "No way! You’re still on your feet?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Got it, that’s a bit of a wild story. Let’s talk a bit more about lying on the floor—at what time did you start?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "Right, so where were you when this happened? Looks like you’re not too far from that busy street corner."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Oh, so you were on the floor for a bit?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "No, as you can see, I am laying on the floor. injured"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "I was hit by the byus at 10 am"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "I was at the end of my street, churchill-laan"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "yes, I had a broken leg and was there for half an hour"
+      }
+    ],
+    "where": [
+      "sidewalk at the end of Churchilllaan",
+      "sidewalk",
+      "Churchilllaan",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "health",
+    "event_label": "going to the hospital",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "was transported to the hospital by paramedics after lying on the floor",
+    "agent_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "So after that half-hour on the floor, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "Let's talk a bit more about going to the hospital—was it just you, or did someone come with you? That sounds like quite the trip after being on the floor."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Oh, and at what time did you start heading to the hospital? That’s quite the story with the paramedics already on board."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "That’s interesting—how long did it take to get to the hospital from there?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "yes I went to the hospital"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "the paramedics came with me, one was called John and the other was called Theodorus V"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "10:30"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "Amsterdam Medical Center (AMC) or nearest hospital",
+      "hospital",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:30",
+      "half past ten",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "ambulance"
+    ],
+    "with_whom": [
+      "paramedic John",
+      "paramedic Theodorus V"
+    ]
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "raw pickles"
+    ],
+    "description": "ate raw pickles",
+    "agent_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "So after all that, did you do anything else in the morning before the ambulance arrived?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Oh, right—breakfast sounds like quite the start to the morning. How long did it take you to finish?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "yes I had breakfast before at 8 am, just raw pickles"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "15 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "plate",
+      "fork"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up from sleep and spent time lying down before getting up",
+    "agent_turn": [
+      {
+        "turn_id": 26,
+        "utterance": "So after breakfast and before the ambulance showed up, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "That’s interesting—waking up at 7:30 must have been pretty early. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "yeah I woke up at 7:30"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "15 minutes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bed",
+      "alarm clock"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "took a shower to start the day",
+    "agent_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "You mentioned breakfast and waking up—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Oh, showering sounds like a good way to start the day. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "yes between 7:45 and 8 I showered"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "15 minutes"
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:45",
+      "quarter to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "shower",
+      "shower gel",
+      "shampoo",
+      "towel"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    },
+    {
+      "entity_id": "john",
+      "name": "John",
+      "type": "person",
+      "description": "A paramedic (likely colleague or associate of Tijn)",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "paramedic John"
+        }
+      ]
+    },
+    {
+      "entity_id": "theodorus_v",
+      "name": "Theodorus V",
+      "type": "person",
+      "description": "A paramedic (likely colleague or associate of Tijn)",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "paramedic Theodorus V"
+        }
+      ]
+    }
+  ]
+}

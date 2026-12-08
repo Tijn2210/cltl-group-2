@@ -575,12 +575,22 @@ class Actioninterviewer:
         # Store the visual observations for later event extraction
         self.visual_context = visual_context
 
+        self.pending_visual_action = {
+            "label": activity,
+            "text": f"Possible activity shown in photo: {activity}",
+            "category": "other"
+        }
+
+        self.state = "visual_confirm"
+
         instruction = (
             f"The user shared a photo. The visual system detected: "
             f"{visual_context}. "
             f"This may indicate {activity}. "
-            "Briefly describe what is visible and ask the user whether "
-            "they were personally participating in this activity. "
+            "Briefly acknowledge what is visible in the photo. "
+            "Ask one natural, context-specific question to clarify "
+            "what the user was doing during this activity. "
+            "Do not ask for information the user already provided. "
             "Do not assume that the person in the image is the user. "
             "Do not assume the time, location or people involved."
         )
@@ -590,8 +600,7 @@ class Actioninterviewer:
 
         return self.speak(Act(
             instruction,
-            self.turn_id,
-            self.question_id
+            "Could you tell me what you were doing in this photo?"
         ))
 
     def _on_visual_confirm(self, utterance):
@@ -600,7 +609,17 @@ class Actioninterviewer:
 
         if any(word in answer for word in ["yes", "yeah", "yep", "correct"]):
 
+            self.part_question = self.question
+            self.part_question_id = self.question_id
+            self.part_answer = utterance
+            self.part_turn_id = self.turn_id
+
+            self.pending_visual_action["text"] += (
+                f". User confirmation: {utterance}"
+            )
+
             self.actions.insert(0, self.pending_visual_action)
+            self.pending_visual_action = None
 
             return self.next_action()
 
@@ -925,6 +944,8 @@ class Actioninterviewer:
         self.turns = []
         self.photo_description = None
         self.photo = None
+        self.visual_context = None
+        self.pending_visual_action = None
         self.save()
         return event
 
