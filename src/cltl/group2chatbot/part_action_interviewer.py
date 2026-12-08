@@ -45,8 +45,8 @@ from openai import OpenAI
 from cltl.group2chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
 
 
-SLOT_URL = "http://localhost:8081/v1"
-WRITER_URL = "http://localhost:8080/v1"
+SLOT_URL = "http://localhost:8082/v1"
+WRITER_URL = "http://localhost:8082/v1"
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 EXAMPLE_DAYS = os.path.join(PROJECT_ROOT, "data", "example_days")
 OUTPUT_FOLDER = os.path.join(PROJECT_ROOT, "data", "collected_days")
@@ -440,6 +440,8 @@ class Actioninterviewer:
         self.writer = writer
         self.output_folder = output_folder
         self.ask_all = ask_all
+        self.visual_context = None
+        self.pending_visual_action = None
         days = load_example_days(examples_folder)
         if not days:
             raise ValueError(f"No example days found in {examples_folder}")
@@ -539,8 +541,85 @@ class Actioninterviewer:
         self.turn_id += 1
         return reply
 
+
     def respond_to_photo(self, observations):
         """Generate a question based on visual observations."""
+
+        if not observations or self.state not in {"part", "more"}:
+            return None
+
+        # Handle dictionary output
+        if isinstance(observations, dict):
+            visual_context = json.dumps(
+                observations,
+                ensure_ascii=False
+            )
+
+            activity = observations.get("activity", "an unknown activity")
+
+        # Handle list output
+        elif isinstance(observations, list):
+            visual_context = ". ".join(
+                json.dumps(item, ensure_ascii=False)
+                if isinstance(item, dict)
+                else str(item)
+                for item in observations
+            )
+
+            activity = "an activity suggested by the image"
+
+        else:
+            visual_context = str(observations)
+            activity = "an activity suggested by the image"
+
+        # Store the visual observations for later event extraction
+        self.visual_context = visual_context
+
+        instruction = (
+            f"The user shared a photo. The visual system detected: "
+            f"{visual_context}. "
+            f"This may indicate {activity}. "
+            "Briefly describe what is visible and ask the user whether "
+            "they were personally participating in this activity. "
+            "Do not assume that the person in the image is the user. "
+            "Do not assume the time, location or people involved."
+        )
+
+        self.turn_id += 1
+        self.question_id = self.turn_id
+
+        return self.speak(Act(
+            instruction,
+            self.turn_id,
+            self.question_id
+        ))
+
+    def _on_visual_confirm(self, utterance):
+
+        answer = utterance.lower()
+
+        if any(word in answer for word in ["yes", "yeah", "yep", "correct"]):
+
+            self.actions.insert(0, self.pending_visual_action)
+
+            return self.next_action()
+
+        else:
+
+            self.pending_visual_action = None
+            self.visual_context = None
+
+            self.state = "part"
+
+            return Act(
+                "Ask the user what activity was actually happening.",
+                "What were you doing when this photo was taken?"
+            )
+
+
+    """
+    def respond_to_photo(self, observations):
+        
 
         if not observations or self.state not in {"part", "more"}:
             return None
@@ -562,6 +641,7 @@ class Actioninterviewer:
             instruction,
             "Could you tell me what you were doing in this photo?"
         ))
+    """
 
     ## Getting to know the user
     # def _on_name(self, utterance):
@@ -852,6 +932,77 @@ class Actioninterviewer:
     def get_focus(self):
         return f"The activity to fill in is: {self.action['label']} ({self.action['text']})"
 
+
+
+    def get_conversation(self):
+        # Get the conversation turns
+        turns = "\n".join(
+            f"{speaker}: {text}"
+            for speaker, _, text in self.turns
+        )
+
+        # Get previously recorded activities
+        previous_activities = []
+
+        for event in self.day.values():
+            previous_activities.append({
+                "activity": event.get("event_label"),
+                "when": event.get("when"),
+                "how_long": event.get("how_long"),
+                "where": event.get("where"),
+                "with_whom": event.get("with_whom")
+            })
+
+        context = (
+            "Previously recorded activities "
+            "(may contain inferred values):\n"
+            + json.dumps(previous_activities, ensure_ascii=False)
+        )
+
+        # Add visual observations from the uploaded image
+        visual_context = ""
+
+        if getattr(self, "visual_context", None):
+            if isinstance(self.visual_context, (dict, list)):
+                visual_description = json.dumps(
+                    self.visual_context,
+                    ensure_ascii=False,
+                    indent=2
+                )
+            else:
+                visual_description = str(self.visual_context)
+
+            visual_context = (
+                "\n\nVisual observations from the uploaded image "
+                "(these are observations, not yet confirmed by the user):\n"
+                + visual_description
+            )
+
+        # Include the potential activity identified from the image
+        pending_action = ""
+
+        if getattr(self, "pending_visual_action", None):
+            pending_action = (
+                "\n\nPotential activity identified from the image:\n"
+                + json.dumps(
+                    self.pending_visual_action,
+                    ensure_ascii=False,
+                    indent=2
+                )
+            )
+
+        # Combine all available context
+        return (
+            f"{context}\n\n"
+            f"{turns}"
+            f"{visual_context}"
+            f"{pending_action}\n\n"
+            f"{self.get_focus()}"
+        )
+
+    
+
+    """
     def get_conversation(self):
         turns = "\n".join(
             f"{speaker}: {text}"
@@ -876,6 +1027,8 @@ class Actioninterviewer:
         )
 
         return f"{context}\n\n{turns}\n\n{self.get_focus()}"
+
+    """
     
     # def get_conversation(self):
     #     turns = "\n".join(f"{speaker}: {text}" for speaker, _, text in self.turns)

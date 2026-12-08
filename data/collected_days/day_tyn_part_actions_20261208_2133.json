@@ -1,0 +1,272 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tyn"
+    ],
+    "what": [],
+    "description": "woke up without an alarm and took his time to get ready",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Oh, morning sounds so cozy—what did you do first thing this morning?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "That sounds like a solid start—how long did it take you to get up and ready for the day?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Breakfast sounds great—how long did it take you to get up and ready after waking?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, that’s a good one—what did it involve?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "So you had a movie to wake up to?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "I woke up at 8, had a shower,"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "have breakfast"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "and then I"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "watched a movie"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "It took me around 10 minutes to wake up."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Tyn"
+    ],
+    "what": [],
+    "description": "took a shower",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Oh, morning sounds so cozy—what did you do first thing this morning?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Oh, a movie wake-up sounds like the perfect way to start the day—what did you do next?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Ah, a movie wake-up sounds like the perfect way to start the day—how long did it take to shower after that?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Okay, so you were in the shower for ten minutes—at what time did you start?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "So you were in the shower for ten minutes—what time did you start?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "I woke up at 8, had a shower,"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I had breakfast after waking up."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "I was in the shower for 10 minutes."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "That's"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "I started at 9."
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "shower"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tyn"
+    ],
+    "what": [
+      "eggs",
+      "bread"
+    ],
+    "description": "ate eggs with bread",
+    "agent_turn": [
+      {
+        "turn_id": 29,
+        "utterance": "So you were in the shower for ten minutes starting at nine—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Oh, breakfast sounds like a good lead-in—what did it involve?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, Brett?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Got it—so you had eggs for breakfast with Brett. At what time did you start eating?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "Ah, eggs with Brett at 9:30—didn’t expect that! How long did it take?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Got it—so no Brett involved. Then how long did it take to eat your eggs?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Oh, so you had eggs but not bread?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Got it—so you had eggs and bread for breakfast. Who were you with?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "\"Yes, I had breakfast after.\""
+      },
+      {
+        "turn_id": 32,
+        "utterance": "I had Brett with"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "eggs."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "9.30"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "No, I wasn't with breath."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "I ate bread."
+      },
+      {
+        "turn_id": 42,
+        "utterance": "I had eggs with bread."
+      },
+      {
+        "turn_id": 44,
+        "utterance": "It took me around"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:30",
+      "half past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "plate",
+      "knife",
+      "fork"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tyn",
+      "name": "Tyn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tyn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tyn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tyn"
+        }
+      ]
+    }
+  ]
+}
