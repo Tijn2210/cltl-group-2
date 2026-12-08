@@ -45,8 +45,8 @@ from openai import OpenAI
 from cltl.group2chatbot.day_statistics import make_turn, get_utterances, get_role_values, PHOTO_PLACEHOLDER
 
 
-SLOT_URL = "http://localhost:8081/v1"
-WRITER_URL = "http://localhost:8080/v1"
+SLOT_URL = "http://localhost:8082/v1"
+WRITER_URL = "http://localhost:8082/v1"
 PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 EXAMPLE_DAYS = os.path.join(PROJECT_ROOT, "data", "example_days")
 OUTPUT_FOLDER = os.path.join(PROJECT_ROOT, "data", "collected_days")
