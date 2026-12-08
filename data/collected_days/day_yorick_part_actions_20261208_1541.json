@@ -1,0 +1,70 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "alarm"
+    ],
+    "description": "woke up using an alarm and was with his girlfriend",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Ah, Yorick, how did your morning start?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Ah, so you’re sharing more about that morning start! How long did it take for you to wake up fully?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "What did you use to wake up, like an alarm, a device, or even sunlight?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Who were you with when you woke up? It sounds like you had a pretty smooth morning so far."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 9am"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "about 10 minutes"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "I used an alarm yes"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I was with my girlfriend"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Amsterdam",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm"
+    ],
+    "with_whom": [
+      "his girlfriend"
+    ]
+  }
+}

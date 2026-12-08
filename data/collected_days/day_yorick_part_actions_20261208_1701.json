@@ -1,0 +1,298 @@
+{
+  "event1": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "blue-colored meal",
+      "fork",
+      "knife",
+      "newspaper",
+      "cup"
+    ],
+    "description": "ate a blue-colored meal with a fork and knife while reading the newspaper",
+    "agent_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "Ah, that looks cozy—there’s a spread of blue food with a fork and knife, a cup, and a newspaper. Were you the one enjoying that breakfast?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "That spread looks like it could fuel a marathon—did you grab it quick or take your time with it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "yes that is me"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "I had breakfast for 20 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "fork",
+      "knife",
+      "cup",
+      "glass",
+      "newspaper"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "sport",
+    "event_label": "gym workout",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "weights"
+    ],
+    "description": "used the weights for one hour",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Ah, this place looks like it’s ready for a full workout—treadmill, weights, even a TV for motivation. Were you the one using any of that equipment?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "That sounds like a full morning—let’s talk a bit more about going to the gym. What did it involve?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Yes after breakfast i went to the gym"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "I used the weights for one hour, i was alone"
+      }
+    ],
+    "where": [
+      "gym of his house",
+      "gym",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:20",
+      "twenty past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "weight machine"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "personal_care",
+    "event_label": "reading",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "book"
+    ],
+    "description": "read a book alone in a dimly lit room",
+    "agent_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "The room looks like it’s set up for some focused time—there’s a book, guitar, and even a notebook. Were you doing any of those things while you were here?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Ah, a book—so you were actually multitasking here. Let's talk a bit more about reading. How long did it take?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "That’s a long stretch of reading—did you have company or were you flying solo with that book?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Got it—so just to clarify, were there any other people physically present in the room while you read?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Yes"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "2 hours"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "I was alone"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "No"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "pencil"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "hobby",
+    "event_label": "playing guitar",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "guitar"
+    ],
+    "description": "played guitar in the dimly lit living room",
+    "agent_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "The room looks like it’s set up for some focused time—there’s a book, guitar, and even a notebook. Were you doing any of those things while you were here?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Yes"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "guitar"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "personal_care",
+    "event_label": "taking notes",
+    "who": [
+      "Yorick"
+    ],
+    "what": [
+      "notes",
+      "book"
+    ],
+    "description": "took notes while studying or reading a book",
+    "agent_turn": [
+      {
+        "turn_id": 16,
+        "utterance": "The room looks like it’s set up for some focused time—there’s a book, guitar, and even a notebook. Were you doing any of those things while you were here?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 17,
+        "utterance": "Yes"
+      }
+    ],
+    "where": [
+      "living room of his house",
+      "living room",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 120,
+    "with_what": [
+      "pencil",
+      "notebook"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "yorick",
+      "name": "Yorick",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Yorick"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Yorick"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Yorick"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Yorick"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Yorick"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Yorick"
+    ],
+    "what": [],
+    "description": "woke up after the alarm went off and got out of bed",
+    "agent_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "Ah, that’s a lovely picture! Looks like someone’s enjoying a stretch—so relaxed and open. Were you personally doing that kind of movement this morning?"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "Alright, let’s dive into that! What did you use to wake up this morning?"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "What exactly did you use to wake up—like, what device or method helped you get going?"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "You’re right—I’ll stick to the facts! So, how long did it take you to wake up after the alarm went off?"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Oh, interesting! So, after the alarm went off, what exactly did you do?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Yes i was waking up"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "I set an alarm at 9am, i needed 10 minutes to wake up and i was with my girlfriend"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "I set an alarm on my phone"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "10 minutes"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "i got out of bed"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "the Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm on his phone"
+    ],
+    "with_whom": [
+      "his girlfriend"
+    ]
+  }
+}
