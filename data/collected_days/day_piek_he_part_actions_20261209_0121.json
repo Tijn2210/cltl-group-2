@@ -1,0 +1,530 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Piek He"
+    ],
+    "what": [],
+    "description": "woke up and took time to enjoy the shower",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Piek He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Oh, showering sounds refreshing—did you have time to enjoy that warm water?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "How long did it take you to get out of bed after waking up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 8, showered"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "yes"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "10 minutes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bed",
+      "alarm clock"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Piek He"
+    ],
+    "what": [],
+    "description": "took a shower",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Piek He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, I bet that shower felt great—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 8, showered"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "10 minutes"
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "shower",
+      "shower gel",
+      "shampoo",
+      "towel"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "special",
+    "event_label": "handing in PhD analysis",
+    "who": [
+      "Piek He"
+    ],
+    "what": [
+      "PhD analysis",
+      "signature"
+    ],
+    "description": "signed the final physical copy of her PhD analysis to submit it",
+    "agent_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Got it—so you were there with Rita for the paperwork, but what *specific* part of the process was happening right when the photo was snapped? The papers look pretty formal."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "That looks like a big moment—handing in her PhD analysis must be a special one. Where were you exactly when she finished signing?"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Oh, that’s a big milestone! What time did you start the paperwork with Rita?"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "So, the paperwork was done pretty quickly—how long did it take from when Rita started signing until she handed it in?"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "Oh, nice! Was that a physical copy or digital submission?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 15,
+        "utterance": "She was putting her signature down to hand in her phd analysis"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Vu Amsterdam"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "13:00"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "30 minutes"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "physical copy"
+      }
+    ],
+    "where": [
+      "Vu Amsterdam",
+      "Vrije Universiteit Amsterdam",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:30",
+      "half past one",
+      "1 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "pen",
+      "paper",
+      "physical copy"
+    ],
+    "with_whom": [
+      "his wife Rita"
+    ]
+  },
+  "event4": {
+    "event_type": "travel",
+    "event_label": "returning home",
+    "who": [
+      "Piek He"
+    ],
+    "what": [],
+    "description": "returned home from the university",
+    "agent_turn": [
+      {
+        "turn_id": 26,
+        "utterance": "Got it! So, what did you do after the paperwork was wrapped up?"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Oh, returning home sounds like a nice break! At what time did you start playing?"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "Ah, sounds like you got home pretty quickly—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "I went home and played some videogames"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "14:00"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "It took me 15 minutes to get home from the Vu on my bike"
+      }
+    ],
+    "where": [
+      "Vrije Universiteit Amsterdam (Vu Amsterdam), Amsterdam",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "13:45",
+      "quarter to two",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "leisure",
+    "event_label": "playing videogames",
+    "who": [
+      "Piek He"
+    ],
+    "what": [
+      "video games"
+    ],
+    "description": "played video games to relax",
+    "agent_turn": [
+      {
+        "turn_id": 26,
+        "utterance": "Got it! So, what did you do after the paperwork was wrapped up?"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "Oh, sounds like a fun way to wind down! Let’s talk a bit more about playing videogames—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 27,
+        "utterance": "I went home and played some videogames"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "I played from 14:00 to 21:00"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 420,
+    "with_what": [
+      "PC",
+      "game controller",
+      "headphones"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "ordering a pizza",
+    "who": [
+      "Piek He"
+    ],
+    "what": [
+      "pizza"
+    ],
+    "description": "ordered a pizza for delivery",
+    "agent_turn": [
+      {
+        "turn_id": 36,
+        "utterance": "Alright, so you were gaming all afternoon—what did you do in the evening?"
+      },
+      {
+        "turn_id": 38,
+        "utterance": "Oh, pizza sounds cozy—how long did it take for that to arrive?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "After 21, when I finished gaming, I ordered a pizza"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "10 minutes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:00",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "smartphone",
+      "pizza delivery app"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "eating pizza",
+    "who": [
+      "Piek He"
+    ],
+    "what": [
+      "pepperoni pizza"
+    ],
+    "description": "ate a large pepperoni pizza",
+    "agent_turn": [
+      {
+        "turn_id": 40,
+        "utterance": "After pizza arrived so quickly, did you do anything else in the evening?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "Let's talk about that pizza—how long did it take to finish it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 41,
+        "utterance": "Yes I ate the pizza"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "30 minutes, it was a big pizza pepperoni"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:05",
+      "five past nine",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "plate",
+      "knife",
+      "fork"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "watching TV",
+    "who": [
+      "Piek He"
+    ],
+    "what": [
+      "Dutch soap opera *Goede Tijden, Slechte Tijden*"
+    ],
+    "description": "watched a Dutch soap opera episode",
+    "agent_turn": [
+      {
+        "turn_id": 44,
+        "utterance": "Ah, a big pepperoni pizza—must’ve been delicious. After that, did you do anything else in the evening?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "Oh, TV sounds interesting—what did you end up watching?"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "So, that Dutch show—how long did it take to watch?"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "Oh, a 50-minute show—did you catch it right after dinner?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 45,
+        "utterance": "I watched some tv"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Its a Dutch show called Goede Tijden Slechte Tijden"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "50 minutes"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "yes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Utrecht",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:35",
+      "twenty-five to ten",
+      "10 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 50,
+    "with_what": [
+      "television",
+      "remote control"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "piek_he",
+      "name": "Piek He",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Piek He"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Piek He"
+        }
+      ]
+    },
+    {
+      "entity_id": "rita",
+      "name": "Rita",
+      "type": "person",
+      "description": "Piek He's wife",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "his wife Rita"
+        }
+      ]
+    }
+  ]
+}

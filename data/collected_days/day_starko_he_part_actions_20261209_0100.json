@@ -1,0 +1,259 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Starko He"
+    ],
+    "what": [],
+    "description": "woke up without mentioning an alarm",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Starko He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Ah, waking up—what a great start to the day! How long did it take you to get ready after you woke up at 8?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 8, showered after, had breakfast, and went to work"
+      },
+      {
+        "turn_id": 8,
+        "utterance": "10 minutes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Rotterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Starko He"
+    ],
+    "what": [],
+    "description": "washed himself under the water",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Starko He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, showering sounds refreshing! How long did it take you to get ready under the water?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "That sounds like a quick morning routine—you mentioned showering after waking up at 8. At what time did you start?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Got it—so you showered around 8:30. What did you do while under the water?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 8, showered after, had breakfast, and went to work"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "15 minutes"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "8:30"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "wash myself"
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Rotterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "shower"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "having breakfast",
+    "who": [
+      "Starko He"
+    ],
+    "what": [
+      "hamburger",
+      "bread",
+      "meat",
+      "condiments"
+    ],
+    "description": "made a hamburger for breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Starko He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, that’s a great transition—breakfast sounds like the perfect way to start the day. What did you eat, make, or enjoy during your breakfast?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "That sounds like a fun breakfast choice! How long did it take you to make your hamburger this morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 8, showered after, had breakfast, and went to work"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "I made a hamburger for breakfast"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "5 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Rotterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:05",
+      "five past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "frying pan",
+      "knife",
+      "plate",
+      "toaster (for bread)"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "work",
+    "event_label": "cycling to work",
+    "who": [
+      "Starko He"
+    ],
+    "what": [],
+    "description": "cycled to work",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Starko He! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Alright, let’s shift gears—what did your commute or time before work involve?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Got it—so, what did your time before work actually *include*?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Oh, I see! So before heading into work, where were you heading to?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Got it—when you left your home, where were you headed?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, that sounds like a nice start to the day! How long did it take you to get to work by cycling?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 8, showered after, had breakfast, and went to work"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "wait, I also ate my breakfast, that took 30 minutes"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "eating my breakfast, and then cycling to work"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "nowhere"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "to work"
+      },
+      {
+        "turn_id": 28,
+        "utterance": "5 minutes, im pretty close by"
+      }
+    ],
+    "where": [
+      "front door of his house in Rotterdam",
+      "front door",
+      "his house",
+      "Rotterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  }
+}

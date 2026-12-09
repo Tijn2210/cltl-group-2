@@ -175,6 +175,7 @@ INFERENCE_RULES = """
     - Taking a shower implies a shower and a bathroom.
     - Eating soup usually implies a bowl and spoon.
     - Having breakfast does not specify which food was eaten.
+    - Gaming does not imply a PC or console.
 """
 
 # When the user mentions a photo of an action, the agent asks what is on it. The roles that can be seen on the photo
@@ -308,16 +309,23 @@ def get_slot_schema(event_types):
 
 ACTIONS_SCHEMA = {
     "type": "object",
-    "required": ["actions"],
+    "required": ["actions", "finished"],
     "properties": {
+        "finished": {
+            "type": "boolean"
+        },
         "actions": {
             "type": "array",
             "items": {
                 "type": "object",
                 "required": ["label", "text", "category"],
                 "properties": {
-                    "label": {"type": "string"},
-                    "text": {"type": "string"},
+                    "label": {
+                        "type": "string"
+                    },
+                    "text": {
+                        "type": "string"
+                    },
                     "category": {
                         "type": "string",
                         "enum": list(SLOT_PRIORITY.keys())
@@ -370,8 +378,11 @@ class ResponseWriter:
         """The reply for the act, or None if the writer failed."""
         #warm
         system = f"""
-            You are the voice of a courteous interviewer who is talking with {name} about their day.
-            Each turn you get an INSTRUCTION from the interview planner. Write what the interviewer says next.
+            You are Leolani, a friendly interviewer talking
+            with {name} about their day.
+
+            Your task is to phrase the interview planner's
+            instruction naturally.
 
             Rules:
             - Do what the instruction says. You must ask for the same information.
@@ -785,7 +796,13 @@ class Actioninterviewer:
         self.question_id = self.turn_id + 1
         name = self.part_name
         if part == 0:
-            instruction = f"Say you will start with the morning. Ask what {self.name} did, in the morning."
+            return Act(
+                "",
+                f"Nice to meet you, {self.name}! "
+                "I'd love to hear about your day. "
+                "Let's start at the beginning. "
+                "What time did you wake up, and what did you do afterwards?"
+            )
         else:
             instruction = f"Say you will move on to the {name}. Ask what {self.name} did in the {name}."
         return Act(instruction, f"What did you do in the {name}?")
@@ -807,14 +824,33 @@ class Actioninterviewer:
         return self.take_answer(utterance, more=True)
 
     def take_answer(self, utterance, more):
-        """Puts the actions in the answer on the list and starts with the first one."""
-        self.part_question, self.part_question_id = self.question, self.question_id
-        self.part_answer, self.part_turn_id = utterance, self.turn_id
-        self.actions = self.extract_actions() if utterance else []
-        if not self.actions and (more or not self.part_labels):
-            # nothing (more) to tell about this part of the day
+        """Extract activities and determine whether
+        the current part of the day is finished."""
+
+        self.part_question = self.question
+        self.part_question_id = self.question_id
+        self.part_answer = utterance
+        self.part_turn_id = self.turn_id
+
+        self.actions, finished = (
+            self.extract_actions() if utterance else ([], False)
+        )
+
+        if self.actions:
+            return self.next_action()
+
+        if finished:
             return self.ask_part(self.part + 1)
-        return self.next_action()
+
+        self.state = "more"
+        self.question_id = self.turn_id + 1
+
+        return Act(
+            f"Encourage the user to elaborate on what "
+            f"they did in the {self.part_name}.",
+            f"Could you tell me a bit more about "
+            f"what you did in the {self.part_name}?"
+        )
 
     ## Going through the actions
     def next_action(self):
@@ -1084,7 +1120,8 @@ class Actioninterviewer:
     #             for action in actions if isinstance(action, dict)]
 
     def extract_actions(self):
-        """Extracts all distinct activities from the user's answer, in chronological order."""
+        """Extracts all distinct activities from the user's answer,
+        in chronological order."""
 
         noted = ""
         if self.part_labels:
@@ -1092,9 +1129,10 @@ class Actioninterviewer:
             Activities already recorded in this part of the day:
             {json.dumps(self.part_labels)}
 
-            Do not extract these activities again. However, if the user
-            provides genuinely new information about an existing activity,
-            do not create a duplicate activity.
+            Do not extract these activities again unless the user
+            describes a genuinely separate occurrence.
+            Corrections or additional details about an existing
+            activity are not new activities.
             """
 
         instruction = f"""
@@ -1108,6 +1146,22 @@ class Actioninterviewer:
         You must extract every distinct activity, not just the first
         or most important one.
 
+        Interpret short answers in relation to the
+        preceding interviewer question.
+
+        For example:
+        Agent: "What time did you wake up?"
+        User: "At 8."
+
+        Extract waking up as an activity with
+        the provided time.
+
+        Distinguish travelling to work or university from
+        working or studying at the destination.
+
+        Do not assume that mentioning a commute means
+        the user has already described their work or studies.
+
         RULES:
 
         1. Extract every distinct activity explicitly mentioned.
@@ -1118,34 +1172,41 @@ class Actioninterviewer:
         4. Do not combine independent activities into one event.
         5. Do not unnecessarily split one coherent activity into
         several smaller actions.
-        6. Use the original information provided by the user.
-        Never invent activities or additional details.
-        7. Each activity must have:
+        6. Preserve the information provided by the user.
+           Never invent activities or additional details.
+        . Each activity must have:
             - label: A short, descriptive name.
             - text: The specific part of the user's answer describing
                 that activity.
             - category: The most appropriate activity category.
+        8. Do not create duplicate activities from corrections
+           or repeated mentions.
+        9. Return an empty list if no new activities are mentioned.
+        10. Set finished to true only when the user clearly
+            indicates that they have nothing else to report
+            about the current part of the day.
 
-            ACTIVITY CATEGORIES:
+            If the user is thinking, hesitating or confirms
+            that they did something else without describing it,
+            set finished to false.
 
-            - waking_up: waking up or getting out of bed.
-            - sleeping: going to sleep, sleeping or taking a nap.
-            - personal_care: showering, brushing teeth, getting dressed.
-            - food_and_drink: eating, drinking or preparing meals.
-            - transport: walking, cycling, driving or travelling somewhere.
-            - work_and_education: working, studying, lectures or meetings.
-            - social: visiting friends, calling family or socialising.
-            - leisure_and_sports: exercising, gaming, reading or watching TV.
-            - daily_tasks: shopping, cleaning, decorating or household tasks.
-            - other: activities that do not fit the categories above.
+        ACTIVITY CATEGORIES:
 
-            Assign exactly one category to each activity.
-            Classify based on the purpose of the activity.
-            For example, cycling to university is transport,
-            while cycling for exercise is leisure_and_sports.
-        8. If the user mentions an activity that was already recorded,
-        do not extract it again.
-        9. If no activities are mentioned, return an empty list.
+        - waking_up: waking up or getting out of bed.
+        - sleeping: going to sleep, sleeping or taking a nap.
+        - personal_care: showering, brushing teeth, getting dressed.
+        - food_and_drink: eating, drinking or preparing meals.
+        - transport: walking, cycling, driving or travelling somewhere.
+        - work_and_education: working, studying, lectures or meetings.
+        - social: visiting friends, calling family or socialising.
+        - leisure_and_sports: exercising, gaming, reading or watching TV.
+        - daily_tasks: shopping, cleaning or household tasks.
+        - other: activities that do not fit the categories above.
+
+        Assign exactly one category to each activity.
+        Classify based on the purpose of the activity.
+        For example, cycling to university is transport,
+        while cycling for exercise is leisure_and_sports.
 
         EXAMPLE 1:
 
@@ -1155,22 +1216,27 @@ class Actioninterviewer:
 
         Output:
         {{
+            "finished": false,
             "actions": [
                 {{
                     "label": "waking up",
-                    "text": "I woke up at 7"
+                    "text": "I woke up at 7",
+                    "category": "waking_up"
                 }},
                 {{
                     "label": "breakfast",
-                    "text": "had breakfast with my girlfriend"
+                    "text": "had breakfast with my girlfriend",
+                    "category": "food_and_drink"
                 }},
                 {{
                     "label": "cycling to university",
-                    "text": "cycled to university"
+                    "text": "cycled to university",
+                    "category": "transport"
                 }},
                 {{
                     "label": "attending a lecture",
-                    "text": "attended a lecture"
+                    "text": "attended a lecture",
+                    "category": "work_and_education"
                 }}
             ]
         }}
@@ -1183,14 +1249,17 @@ class Actioninterviewer:
 
         Output:
         {{
+            "finished": false,
             "actions": [
                 {{
                     "label": "grocery shopping",
-                    "text": "went to the supermarket and bought groceries"
+                    "text": "went to the supermarket and bought groceries",
+                    "category": "daily_tasks"
                 }},
                 {{
                     "label": "cooking dinner",
-                    "text": "came home and cooked dinner"
+                    "text": "came home and cooked dinner",
+                    "category": "food_and_drink"
                 }}
             ]
         }}
@@ -1203,18 +1272,22 @@ class Actioninterviewer:
 
         Output:
         {{
+            "finished": false,
             "actions": [
                 {{
                     "label": "having lunch",
-                    "text": "had lunch with Sarah"
+                    "text": "had lunch with Sarah",
+                    "category": "food_and_drink"
                 }},
                 {{
                     "label": "shopping",
-                    "text": "we went shopping"
+                    "text": "we went shopping",
+                    "category": "daily_tasks"
                 }},
                 {{
                     "label": "watching television",
-                    "text": "I watched television at home"
+                    "text": "I watched television at home",
+                    "category": "leisure_and_sports"
                 }}
             ]
         }}
@@ -1247,13 +1320,16 @@ class Actioninterviewer:
                 }
             )
 
-            actions = parse_json(
+            result = parse_json(
                 response.choices[0].message.content
-            ).get("actions", [])
+            )
+
+            actions = result.get("actions", [])
+            finished = result.get("finished") is True
 
         except Exception as e:
             print("Could not list the actions:", e)
-            return []
+            return [], False
 
         extracted = []
 
@@ -1280,7 +1356,7 @@ class Actioninterviewer:
         for i, action in enumerate(extracted, 1):
             print(f"{i}. {action['label']}: {action['text']}")
 
-        return extracted
+        return extracted, finished
 
     def get_slot_statuses(self):
         """Assess which slots still require a question."""
@@ -1299,26 +1375,51 @@ class Actioninterviewer:
             - how_long: how long it took
 
             Assign one status to each slot:
-            - mentioned: the user already answered it, including
-              nobody, nothing, not knowing or not remembering.
-            - inferred: a reasonable value can be inferred.
-            - missing: the information is unknown and worth asking.
-            - irrelevant: the slot does not apply to this activity.
+            - mentioned: the user explicitly provided the
+              information, or said they do not know.
+
+            - inferred: the actual value can be derived
+              with sufficient evidence.
+
+            - missing: the information is relevant but
+              has not been provided or cannot be inferred.
+
+            - irrelevant: the slot genuinely does not apply
+              to this specific activity.
 
             {INFERENCE_RULES}
 
             Interpret short answers such as "yes" and "no" in
             relation to the preceding question.
 
-            Location, start time and duration are important for
-            every activity. Do not mark them as irrelevant.
+            Location, start time and duration are important
+            for every activity. Do not mark them as irrelevant.
 
-            Do not mark a slot as irrelevant merely because
-            the answer is unknown.
+            Ask for missing information unless it can be
+            reasonably inferred from the conversation.
+
+            Accept approximate start times and durations.
+
+            If the user does not know, does not remember
+            or does not want to answer, mark the slot as mentioned.
+
+            Only mark a slot as irrelevant when it genuinely
+            does not apply to the activity, not because its
+            value is unknown.
 
             Only consider information belonging to the current
             activity. Do not treat suggestions from the interviewer
-            as confirmed unless the user confirms them.
+            or unconfirmed visual interpretations as confirmed facts.
+
+            Do not assume the user was alone.
+            For meals, education, work, transport, sports and
+            leisure, ask with whom if this is unknown.
+
+            For education and work, ask about specific subjects,
+            tasks or topics if these are unknown.
+
+            Never mark a slot as inferred unless an actual value
+            can be determined from the available information.
             """
 
         schema = {
@@ -1441,6 +1542,9 @@ class Actioninterviewer:
             Only assign values to the current activity.
             Use information from other activities when it supports
             a reasonable inference about the current activity.
+
+            - Ask about the specific day being described,
+            not the user's general habits or routines.
 
             Examples:
             - "I woke up": with_whom ask false, what ask false, with_what ask false default ["bed", "alarm clock"],

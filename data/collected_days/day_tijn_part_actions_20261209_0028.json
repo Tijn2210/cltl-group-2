@@ -1,0 +1,664 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "woke up",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Tijn! I'd love to hear about your day. Let's start at the beginning. What time did you wake up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "8"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:00",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "showering",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "took a shower",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it! What kinds of things did you do after waking up?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "That sounds refreshing—what time did you start your shower?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, that’s great! How long did it take you to shower?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I had a shower, had breakfast and went to university"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "8:15"
+      },
+      {
+        "turn_id": 12,
+        "utterance": "15 minutes"
+      }
+    ],
+    "where": [
+      "bathroom of his house",
+      "bathroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:15",
+      "quarter past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "shower",
+      "shower gel",
+      "shampoo",
+      "towel"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "breakfast",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "bread",
+      "peanut butter",
+      "cappuccino"
+    ],
+    "description": "ate a slice of bread with peanut butter and drank a cappuccino",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it! What kinds of things did you do after waking up?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Got it—breakfast sounds like a nice start to the day. Could you tell me what you usually do or eat for breakfast?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "So you enjoyed a nice breakfast—what time did you start eating?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, that sounds delicious—how long did it take you to eat and enjoy your breakfast?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I had a shower, had breakfast and went to university"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "I had a slice of bread with peanut butter, and a cappuccino"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "9"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "30 minutes"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "09:00",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "toaster",
+      "knife",
+      "plate",
+      "cup",
+      "espresso machine"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "travel",
+    "event_label": "cycling to university",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "traveled to university by bicycle",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Got it! What kinds of things did you do after waking up?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh, that’s a cozy start! Now, let’s chat about getting to university—did you leave right after breakfast?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Oh, interesting—what did you use to get there, like a bike or public transport?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Got it—so, what time did you leave your house for university?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, I see! That sounds convenient—how long did it take you to get there on your bike?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I had a shower, had breakfast and went to university"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "no I left at 10"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I used my bike"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "I just said that"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "it took me 15 minutes"
+      }
+    ],
+    "where": [
+      "front door of his house in Amsterdam",
+      "front door",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe",
+      "University of Amsterdam campus",
+      "campus",
+      "university",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:00",
+      "10 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "personal_care",
+    "event_label": "clipping toenails",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "toenails"
+    ],
+    "description": "clipped his toenails",
+    "agent_turn": [
+      {
+        "turn_id": 29,
+        "utterance": "That sounds interesting—could you tell me a bit more about what you did in the morning?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Oh, clipping toenails—sounds like a fun little morning ritual! At what time did you start that?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, clipping toenails—did that take you a while?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "I forgot to say that I clipped my toenails"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "8:45"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "no just 5 minutes"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:45",
+      "quarter to nine",
+      "9 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "nail clippers"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "study",
+    "event_label": "attending classes",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "lectures",
+      "seminars",
+      "course materials"
+    ],
+    "description": "attended lectures and possibly seminars at Vrije Universiteit",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Well, let’s switch gears—what did you get up to in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "I had my classes at the vrije university, from 11 till 15"
+      }
+    ],
+    "where": [
+      "lecture hall of Vrije Universiteit",
+      "lecture hall",
+      "Vrije Universiteit campus",
+      "campus",
+      "university",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "11:00",
+      "11 o'clock",
+      "late in the morning",
+      "morning"
+    ],
+    "how_long": 240,
+    "with_what": [
+      "notebook",
+      "pen",
+      "laptop"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "having dinner",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "pasta",
+      "pesto sauce"
+    ],
+    "description": "prepared and ate pasta pesto for two people",
+    "agent_turn": [
+      {
+        "turn_id": 41,
+        "utterance": "Alright, let’s talk about the evening—what did you do after your classes ended?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Dinner sounds cozy—could you tell me a bit more about what it involved?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Oh, that sounds delicious! Where were you enjoying your pasta?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "So, about that pasta—what time did you start cooking it?"
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Got it! So, from start to finish—how long did making that pasta take you?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 42,
+        "utterance": "I had dinner"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "Yes I made pasta pesto for 2 persons"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "yes I was for sure"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "18:00"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "it took me 30 minutes to make it"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "18:00",
+      "6 o'clock",
+      "early in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "pot",
+      "stove",
+      "knife",
+      "cutting board",
+      "bowl",
+      "fork",
+      "plate"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "chilling",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "relaxed at home without specific activities",
+    "agent_turn": [
+      {
+        "turn_id": 51,
+        "utterance": "Oh, nice! After dinner—did you do anything else in the evening?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "Oh, sounds relaxing! How long did you spend chilling before bed?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 52,
+        "utterance": "no, I just chilled and went to bed"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "4 hours, from 20 to 24"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "20:00",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 240,
+    "with_what": [
+      "bed",
+      "blanket",
+      "pillows"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "personal_care",
+    "event_label": "going to bed",
+    "who": [
+      "Tijn"
+    ],
+    "what": [
+      "toothpaste"
+    ],
+    "description": "brushed teeth, turned off lights, and lay down in bed",
+    "agent_turn": [
+      {
+        "turn_id": 51,
+        "utterance": "Oh, nice! After dinner—did you do anything else in the evening?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "Oh, tell me more about that—how long did it actually take you to get ready for bed?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 52,
+        "utterance": "no, I just chilled and went to bed"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "15 minutes, I brushed my teeth, put all the light out and went to bed"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "21:30",
+      "half past nine",
+      "9 o'clock",
+      "late in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "toothbrush",
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "sport",
+    "event_label": "cycling home from university",
+    "who": [
+      "Tijn"
+    ],
+    "what": [],
+    "description": "cycled back home from the university campus",
+    "agent_turn": [
+      {
+        "turn_id": 62,
+        "utterance": "Oh, that’s a lovely photo—what were you two up to when you snapped this?"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "That sounds like a great way to end the day—what time did you usually start cycling home from university?"
+      },
+      {
+        "turn_id": 68,
+        "utterance": "Oh, that sounds like a great way to end the day—what time did you usually start cycling home from university?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 65,
+        "utterance": "We were cycling home from uni"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "15"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "just told you"
+      }
+    ],
+    "where": [
+      "University of Amsterdam campus",
+      "campus",
+      "university",
+      "Amsterdam",
+      "Netherlands",
+      "Europe",
+      "front door of his house in Amsterdam",
+      "front door",
+      "his house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:45",
+      "quarter to eight",
+      "8 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "tijn",
+      "name": "Tijn",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Tijn"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Tijn"
+        }
+      ]
+    }
+  ]
+}
