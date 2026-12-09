@@ -395,10 +395,11 @@ class ResponseWriter:
             - Do not ask about feelings, opinions or motivations.
             - Keep the conversation friendly, curious and playful. Sound like a natural conversation rather than a formal interview.
                 Avoid forced jokes, exaggerated reactions and repetitive phrases.
-            - At most three short sentences, simple and casual. No lists, no emojis.
+            - At most three short sentences, simple and casual. No lists, no emojis, no emdashes. 
             - Only write the words of the interviewer, no quotes and no labels.
             - Do not make assumptions or suggest answers to your own questions.
             - Ask directly for the required information without changing its meaning.
+            - Replace emdashes by commas!
     
             """
         recent = "\n".join(f"{'Interviewer' if speaker == 'Agent' else name}: {text}"

@@ -1,0 +1,1395 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "woke up to an alarm clock while his wife Ama was still asleep beside him",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Oh, morning sounds like a busy time—what did you do first after waking up?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, that early hour must’ve been something—how long did it take you to feel fully awake after the alarm went off?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "That quiet start sounds cozy—how long did it take you to feel fully awake after the alarm went off?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 5:00 AM to the alarm clock, and Ama was still asleep beside me. I got up quietly, turned on the light, and made my way to the kitchen."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "I drank my first coffee in the dark kitchen, just me and the kettle. It was quiet, and the steam warmed my hands."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "It took me about ten minutes to feel awake—just sipping coffee and getting dressed in the dim light."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm clock"
+    ],
+    "with_whom": [
+      "his wife Ama"
+    ]
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "getting up quietly",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "rose slowly and moved to the kitchen without waking his wife",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Oh, morning sounds like a busy time—what did you do first after waking up?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "That sounds like a sneaky good skill—how long did it take you to get up without waking Ama?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, ten minutes is pretty quick—what did you do to get up without waking Ama?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, you moved *so* smoothly—what did you do to keep it quiet?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 5:00 AM to the alarm clock, and Ama was still asleep beside me. I got up quietly, turned on the light, and made my way to the kitchen."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "It took me about ten minutes—just sipping coffee and getting dressed in the dim light."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "I didn’t wake her—she was already asleep, and I moved quietly, so I didn’t need to wait at all."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "I just got up slowly, turned on the smallest light, and walked barefoot to the kitchen."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm clock",
+      "small bedside lamp",
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "personal_care",
+    "event_label": "turning on the light",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "turned on the kitchen light at low brightness to navigate quietly",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Oh, morning sounds like a busy time—what did you do first after waking up?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "That dim light you used—was it from a nightlight or something else?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "You turned that light on pretty fast—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 5:00 AM to the alarm clock, and Ama was still asleep beside me. I got up quietly, turned on the light, and made my way to the kitchen."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "I kept the floorboards quiet, didn’t open any drawers too hard, and kept the light low."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "It was just the kitchen light, but I turned it on low so it didn’t flood the room."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:10",
+      "ten past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 2,
+    "with_what": [
+      "kitchen light",
+      "light switch"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "household",
+    "event_label": "going to the kitchen",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "moved quietly from the bedroom to the kitchen to grab the kettle and mug",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Oh, morning sounds like a busy time—what did you do first after waking up?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "Oh, the kitchen—did you grab anything specific out there?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, you moved quick! How long did it take to get to the kitchen?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, the kettle—did you use that for something specific?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Oh, you moved so fast—what did it involve in the kitchen?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 5:00 AM to the alarm clock, and Ama was still asleep beside me. I got up quietly, turned on the light, and made my way to the kitchen."
+      },
+      {
+        "turn_id": 24,
+        "utterance": "Just a second—just enough to see the way without blinding myself or anyone else."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "I grabbed the kettle and my mug, then filled the kettle without making a sound."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Less than ten seconds—just a few steps from the bedroom door."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "Yeah, I used it to boil water for my coffee, just like every morning."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:10",
+      "ten past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "kettle",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "meal",
+    "event_label": "preparing hot drink",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "water"
+    ],
+    "description": "filled the kettle with water and poured it into a mug",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Oh, that sounds efficient—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Tell me, that filling the kettle—was that quick or did it take a while?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "I turned on the low kitchen light, filled the kettle, and poured hot water into my mug."
+      },
+      {
+        "turn_id": 34,
+        "utterance": "I ate porridge with a banana, then got ready to cycle to the depot in the cold."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:15",
+      "quarter past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "kettle",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "preparing hot drink",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "hot water"
+    ],
+    "description": "filled the kettle and poured hot water into his mug",
+    "agent_turn": [
+      {
+        "turn_id": 31,
+        "utterance": "Oh, that sounds efficient—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, that sounds like a classic morning move—let’s talk a bit more about pouring hot water into your mug. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 32,
+        "utterance": "I turned on the low kitchen light, filled the kettle, and poured hot water into my mug."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "It took about a minute, just long enough to hear the kettle start humming."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:15",
+      "quarter past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "kettle",
+      "mug",
+      "low kitchen light"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "household",
+    "event_label": "checking bag",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "gloves",
+      "bag contents"
+    ],
+    "description": "checked contents of his bag and ensured it was ready for the day",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Oh, the train station looks like it was buzzing—what were you actually doing there when the photo was taken?"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "That sounds like a quick but thorough routine—how long did it take to check your bag before you headed out?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 41,
+        "utterance": "I grabbed my gloves and checked my bag one last time before cycling to the depot."
+      },
+      {
+        "turn_id": 43,
+        "utterance": "No, I wasn’t at a train station—I was driving bus line 24 through The Hague. That photo was taken at a bus stop where I helped reunite a lost boy with his mother."
+      }
+    ],
+    "where": [
+      "bus at bus stop in The Hague",
+      "bus stop",
+      "bus",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bag",
+      "gloves"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "sport",
+    "event_label": "cycling to the depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "gloves",
+      "keys",
+      "radio",
+      "wife’s sandwich"
+    ],
+    "description": "cycled to the depot while carrying gloves, keys, radio, and his wife’s sandwich",
+    "agent_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "Oh, the train station looks like it was buzzing—what were you actually doing there when the photo was taken?"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "That sounds like a quick ride—when did you leave to start cycling to the depot?"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "Oh, so you were cycling to the depot then?"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "That quick check sounds efficient—how long did it take to cycle to the depot?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 41,
+        "utterance": "I grabbed my gloves and checked my bag one last time before cycling to the depot."
+      },
+      {
+        "turn_id": 45,
+        "utterance": "I was at a bus stop on line 24, waiting with a five-year-old boy who had gotten on the bus alone. His mother came looking for him, and we were reunited there."
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Just a minute—quick check to make sure I had my keys, radio, and my wife’s sandwich."
+      },
+      {
+        "turn_id": 49,
+        "utterance": "I left at 5:40, just after finishing my porridge, and it took me twenty minutes to get there."
+      }
+    ],
+    "where": [
+      "bus stop at line 24 in The Hague",
+      "bus stop",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:40",
+      "twenty to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "sport",
+    "event_label": "cycling from house to depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "cycled to the depot in cold weather while wearing gloves",
+    "agent_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "Twenty minutes on the bike sounds like a nice ride—did you do anything else in the morning before that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 51,
+        "utterance": "Yes, I cycled from my house to the depot in the cold, gloves on, just before 6 a.m."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:50",
+      "ten to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle",
+      "gloves"
+    ],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "sport",
+    "event_label": "cycling from house to depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "cycled through quiet morning streets while wearing gloves and a thick jacket",
+    "agent_turn": [
+      {
+        "turn_id": 52,
+        "utterance": "Oh, you mentioned it was cold—did you do anything else in the morning before heading out?"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "That sounds like a nice ride through the quiet streets—when did you leave your house for the depot?"
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Oh, cycling to the depot—what did you do along the way?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 53,
+        "utterance": "It took me twenty minutes to cycle from my house to the depot, through the quiet morning streets."
+      },
+      {
+        "turn_id": 55,
+        "utterance": "I woke up at 5 a.m., had coffee in the dark kitchen, and ate porridge with a banana before I left."
+      },
+      {
+        "turn_id": 57,
+        "utterance": "I wore my gloves and a thick jacket, and I made sure my bike lights were working before I left."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "quiet streets of The Hague",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:50",
+      "ten to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle",
+      "gloves",
+      "thick jacket",
+      "bike lights"
+    ],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "meal",
+    "event_label": "eating porridge",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "porridge"
+    ],
+    "description": "ate porridge while standing and preparing to leave the house",
+    "agent_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "Did you do anything else before you left your house?"
+      },
+      {
+        "turn_id": 60,
+        "utterance": "Oh, porridge sounds like a great way to start the day! How long did it take you to eat it?"
+      },
+      {
+        "turn_id": 62,
+        "utterance": "You ate your porridge while you were already on the bike?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 59,
+        "utterance": "I left my house at 5:40, just after finishing my porridge and coffee."
+      },
+      {
+        "turn_id": 61,
+        "utterance": "I just focused on the road, keeping steady through the cold morning, with the quiet streets all around me."
+      },
+      {
+        "turn_id": 63,
+        "utterance": "I checked my alarm clock, made sure my uniform was ready, and gave my wife Ama a quick kiss before I left."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "spoon",
+      "kitchen counter"
+    ],
+    "with_whom": []
+  },
+  "event12": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank freshly made coffee while sitting at the kitchen table",
+    "agent_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "Did you do anything else before you left your house?"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "That coffee looked like it was freshly made—did you have it right away or wait for it to cool?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 59,
+        "utterance": "I left my house at 5:40, just after finishing my porridge and coffee."
+      },
+      {
+        "turn_id": 65,
+        "utterance": "I ate it in about ten minutes while sitting at the kitchen table, just before I grabbed my gloves and headed out."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "mug",
+      "kitchen table",
+      "spoon"
+    ],
+    "with_whom": []
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "drinking hot tea",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "tea"
+    ],
+    "description": "drank tea straight from the kettle while it was still hot to warm up",
+    "agent_turn": [
+      {
+        "turn_id": 68,
+        "utterance": "Ah, cool—so you finished breakfast before heading out. Alright, now let’s talk afternoon. What did you do in the afternoon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 69,
+        "utterance": "I poured it straight from the kettle and sipped it while it was still hot, just to warm up before I left."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "kettle"
+    ],
+    "with_whom": []
+  },
+  "event14": {
+    "event_type": "household",
+    "event_label": "checking bag contents",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "keys",
+      "wallet"
+    ],
+    "description": "double-checked contents of his bag and ensured keys and wallet were included",
+    "agent_turn": [
+      {
+        "turn_id": 70,
+        "utterance": "You had breakfast right after that coffee, though?"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "Oh, that sounds like a good habit—always good to double-check before heading out. How long did it take you to check your bag contents?"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "Oh, and how long did it take you to check your bag contents? You seem pretty efficient with that."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "I double-checked my bag, made sure my keys and wallet were in place, then grabbed my gloves and cycled out the door."
+      },
+      {
+        "turn_id": 73,
+        "utterance": "I drove line 24 again after my break, then helped reunite a lost five-year-old boy with his mother at the bus stop."
+      },
+      {
+        "turn_id": 75,
+        "utterance": "Yes, I had my porridge right after the coffee, before I left the house."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:40",
+      "twenty to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 2,
+    "with_what": [
+      "bag"
+    ],
+    "with_whom": []
+  },
+  "event15": {
+    "event_type": "personal_care",
+    "event_label": "putting on gloves",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "selected and put on a pair of worn black gloves",
+    "agent_turn": [
+      {
+        "turn_id": 70,
+        "utterance": "You had breakfast right after that coffee, though?"
+      },
+      {
+        "turn_id": 76,
+        "utterance": "That’s a good one—did you have a favorite pair or just grab the first ones you saw?"
+      },
+      {
+        "turn_id": 78,
+        "utterance": "Oh, those gloves look like they’ve got a story—did you have a favorite pair or just grab the first ones you saw?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "I double-checked my bag, made sure my keys and wallet were in place, then grabbed my gloves and cycled out the door."
+      },
+      {
+        "turn_id": 77,
+        "utterance": "I just grabbed the first gloves I saw—black ones, with a little wear on the fingers. They’ve been with me for years."
+      },
+      {
+        "turn_id": 79,
+        "utterance": "That’s me, Dennis, and Priya in the depot canteen after my shift—just sharing coffee and a laugh. I remember that moment well."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:40",
+      "twenty to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 2,
+    "with_what": [
+      "black gloves with wear on the fingers"
+    ],
+    "with_whom": []
+  },
+  "event16": {
+    "event_type": "sport",
+    "event_label": "cycling out the door",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "cycled out the door to the depot",
+    "agent_turn": [
+      {
+        "turn_id": 70,
+        "utterance": "You had breakfast right after that coffee, though?"
+      },
+      {
+        "turn_id": 80,
+        "utterance": "Oh, cycling out the door sounds like it was a smooth start to your day. How long did it take?"
+      },
+      {
+        "turn_id": 82,
+        "utterance": "Oh, cycling out the door sounds like it was a smooth start to your day. How long did it take?"
+      },
+      {
+        "turn_id": 84,
+        "utterance": "Oh, those gloves look like they’ve got a story—did you have a favorite pair or just grab the first ones you saw?"
+      },
+      {
+        "turn_id": 86,
+        "utterance": "So you had gloves on, but what else did you pack or grab before heading out?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "I double-checked my bag, made sure my keys and wallet were in place, then grabbed my gloves and cycled out the door."
+      },
+      {
+        "turn_id": 81,
+        "utterance": "That’s me, Dennis, and Priya in the depot canteen after my shift—just sharing coffee and a laugh. I remember that moment well."
+      },
+      {
+        "turn_id": 83,
+        "utterance": "I just grabbed the first gloves I saw—black ones, with a little wear on the fingers. They’ve been with me for years."
+      },
+      {
+        "turn_id": 85,
+        "utterance": "It took me about twenty minutes to cycle from my house to the depot. The morning was cold, but the route was quiet."
+      },
+      {
+        "turn_id": 87,
+        "utterance": "It took me about twenty minutes to cycle from my house to the depot. The morning was cold, but the route was quiet."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "quiet streets of The Hague",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:42",
+      "18 minutes to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "black gloves",
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event17": {
+    "event_type": "meal",
+    "event_label": "packing lunch",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "stew",
+      "lunch box"
+    ],
+    "description": "grabbed the pre-packed lunch box with his wife’s stew",
+    "agent_turn": [
+      {
+        "turn_id": 90,
+        "utterance": "Those gloves look pretty sturdy—did you have a specific reason for picking them, or were they just handy?"
+      },
+      {
+        "turn_id": 92,
+        "utterance": "That stew looks really good—how long did it take you to pack your lunch before heading out?"
+      },
+      {
+        "turn_id": 94,
+        "utterance": "Oh, you packed lunch before heading out?"
+      },
+      {
+        "turn_id": 96,
+        "utterance": "Did you start packing your lunch while you were still at home?"
+      },
+      {
+        "turn_id": 98,
+        "utterance": "Oh, the lunch box looks pretty full—how long did it take to pack your lunch before heading out?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 91,
+        "utterance": "I grabbed my helmet, my lunch box with my wife’s stew, and my work bag with my shift notes. That was all I needed."
+      },
+      {
+        "turn_id": 93,
+        "utterance": "After arriving, I did my safety check on bus 412 with Dennis, then drove line 24 twice. Later, I helped reunite a lost boy with his mother at the stop."
+      },
+      {
+        "turn_id": 95,
+        "utterance": "They’re just the ones I keep in my bag—sturdy, warm, and I’ve had them for years. I don’t really think about it, I just grab them."
+      },
+      {
+        "turn_id": 97,
+        "utterance": "I didn’t pack it myself—my wife Ama made it the night before and put it in the lunch box. I just grabbed it on my way out."
+      },
+      {
+        "turn_id": 99,
+        "utterance": "No, my wife packed it for me the night before. I just grabbed the lunch box when I left the house."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event18": {
+    "event_type": "household",
+    "event_label": "preparing work bag",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "shift notes"
+    ],
+    "description": "took his pre-packed work bag with shift notes",
+    "agent_turn": [
+      {
+        "turn_id": 90,
+        "utterance": "Those gloves look pretty sturdy—did you have a specific reason for picking them, or were they just handy?"
+      },
+      {
+        "turn_id": 100,
+        "utterance": "Oh, speaking of getting ready—let’s talk a bit more about preparing for work. How long did it usually take you to get everything together before heading out?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 91,
+        "utterance": "I grabbed my helmet, my lunch box with my wife’s stew, and my work bag with my shift notes. That was all I needed."
+      },
+      {
+        "turn_id": 101,
+        "utterance": "No, I didn’t pack it. My wife did it the night before and put it in the lunch box for me. I just took it with me in the morning."
+      }
+    ],
+    "where": [
+      "bedroom of his house in The Hague",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": 2,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event19": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "woke up at 5:00 sharp and got up quietly while his wife was still asleep",
+    "agent_turn": [
+      {
+        "turn_id": 104,
+        "utterance": "Oh, that sounds like a handy routine—what did you do in the evening?"
+      },
+      {
+        "turn_id": 106,
+        "utterance": "So you mentioned waking up first thing—what time did you start? That sounds like a solid morning start."
+      },
+      {
+        "turn_id": 108,
+        "utterance": "Oh, you mentioned waking up early—what time did you start? That sounds like a solid morning start."
+      },
+      {
+        "turn_id": 110,
+        "utterance": "How long did it take you to wake up and get ready? That sounds like an early start."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 105,
+        "utterance": "About an hour—waking up, drinking coffee, eating breakfast, then cycling to the depot. I like to leave early so I’m not rushed."
+      },
+      {
+        "turn_id": 107,
+        "utterance": "No, I just ate the stew at the depot, had coffee with Dennis and Priya, checked my phone, and wrote the incident report. That was it."
+      },
+      {
+        "turn_id": 109,
+        "utterance": "After work, I cycled home, had a snack with my son Kwame, played football with him in the park, then ate dinner with the whole family."
+      },
+      {
+        "turn_id": 111,
+        "utterance": "I woke up at 5:00 sharp, thanks to my alarm clock. My wife was still asleep, so I got up quietly and started my day."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "bedroom",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "alarm clock"
+    ],
+    "with_whom": [
+      "his wife Ama"
+    ]
+  },
+  "event20": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee while preparing for the day",
+    "agent_turn": [
+      {
+        "turn_id": 104,
+        "utterance": "Oh, that sounds like a handy routine—what did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 105,
+        "utterance": "About an hour—waking up, drinking coffee, eating breakfast, then cycling to the depot. I like to leave early so I’m not rushed."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "coffee machine",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event21": {
+    "event_type": "meal",
+    "event_label": "eating breakfast",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "porridge"
+    ],
+    "description": "ate porridge while drinking coffee",
+    "agent_turn": [
+      {
+        "turn_id": 104,
+        "utterance": "Oh, that sounds like a handy routine—what did you do in the evening?"
+      },
+      {
+        "turn_id": 112,
+        "utterance": "Oh, that’s perfect timing—what did you have for breakfast?"
+      },
+      {
+        "turn_id": 114,
+        "utterance": "Oh, that’s early! What did your breakfast involve?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 105,
+        "utterance": "About an hour—waking up, drinking coffee, eating breakfast, then cycling to the depot. I like to leave early so I’m not rushed."
+      },
+      {
+        "turn_id": 113,
+        "utterance": "I woke up at 5:00, right on time. My wife was still sleeping, so I got up and started my morning routine quietly."
+      },
+      {
+        "turn_id": 115,
+        "utterance": "It took me about 30 minutes—waking up, drinking coffee, eating porridge, then getting dressed and heading out. I like to be ready before the sun comes up."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:35",
+      "twenty-five to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "bowl",
+      "spoon",
+      "coffee"
+    ],
+    "with_whom": []
+  },
+  "event22": {
+    "event_type": "work",
+    "event_label": "cycling to the depot",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "rode a bicycle to the depot for work",
+    "agent_turn": [
+      {
+        "turn_id": 104,
+        "utterance": "Oh, that sounds like a handy routine—what did you do in the evening?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 105,
+        "utterance": "About an hour—waking up, drinking coffee, eating breakfast, then cycling to the depot. I like to leave early so I’m not rushed."
+      }
+    ],
+    "where": [
+      "quiet streets of The Hague",
+      "The Hague",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "05:42",
+      "18 minutes to six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event21",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event22",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "ama",
+      "name": "Ama",
+      "type": "person",
+      "description": "Kofi's wife",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife Ama"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his wife Ama"
+        }
+      ]
+    }
+  ]
+}

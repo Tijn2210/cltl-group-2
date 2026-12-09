@@ -1,0 +1,235 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "woke up without mentioning an alarm",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Oh, waking up sounds like it started your day off nicely. How long did it take you to get ready after you stood up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Oh, I woke up at 7:00 and got dressed."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "about 10 minutes\n and then"
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 2,
+    "with_what": [
+      "bed",
+      "pillow"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "getting dressed",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "trousers",
+      "sweater"
+    ],
+    "description": "put on trousers and a sweater",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, getting dressed sounds quick! Let’s talk a bit more about that—how long did it take?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, a walk sounds relaxing! But before that, what did getting dressed actually involve?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Oh, I woke up at 7:00 and got dressed."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "I went for a walk with my dog around the block."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "Just putting on my trousers and sweater?"
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "clothes rack",
+      "wardrobe",
+      "drawers"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "communication",
+    "event_label": "mentioning husband Eric",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "mentioned husband Eric during the conversation about breakfast",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "You mean after breakfast?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, I bet breakfast was nice! Tell me, how long did it take you to have breakfast with Eric?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, you mentioned Eric—where were you having breakfast?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Oh, you mentioned Eric—where were you having breakfast?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Right, so you said you had breakfast with Eric—how long did it take?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, so you and Eric had breakfast together—what time did you start?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, you mentioned Eric—what time did you start breakfast with him?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "husband Eric"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh, that was a quick one."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "20 minutes or so, we"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "- I had mostly and"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "took 20 minutes and"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "And"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "It was in our"
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "husband Eric"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marike",
+      "name": "Marike",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marike"
+        }
+      ]
+    },
+    {
+      "entity_id": "eric",
+      "name": "Eric",
+      "type": "person",
+      "description": "Marike's husband",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "husband Eric"
+        }
+      ]
+    }
+  ]
+}

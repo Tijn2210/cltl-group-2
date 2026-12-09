@@ -1,0 +1,199 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "woke up and got dressed immediately",
+    "agent_turn": [
+      {
+        "turn_id": 9,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, waking up—what a great start to the day! How long did it take you to feel ready to get going after you woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 10,
+        "utterance": "I woke up at seven."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "and got dressed immediately."
+      }
+    ],
+    "where": [
+      "bedroom of her house in Neumacher",
+      "bedroom",
+      "her house",
+      "Neumacher",
+      "Germany",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed",
+      "clothes"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "dog"
+    ],
+    "description": "took the dog for a walk around the neighborhood",
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "Oh, got dressed right away—that’s efficient! Did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, a walk sounds lovely—especially with a pup to keep you company! How long did it take?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, a 30-minute walk—that sounds perfect for a dog! Where were you?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh, nice! A quick loop around the block—did you start right after you got dressed?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "I went for a walk with my dog,"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "That took around 30 minutes."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "I was just walking around the block, around my"
+      },
+      {
+        "turn_id": 20,
+        "utterance": "house"
+      }
+    ],
+    "where": [
+      "garden and streets around her house in Neumacher",
+      "garden",
+      "streets",
+      "her house",
+      "Neumacher",
+      "Germany",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "dog leash",
+      "dog collar"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "household",
+    "event_label": "operating robotic vacuum cleaner",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "vacuuming"
+    ],
+    "description": "operated the robotic vacuum cleaner while the puppy sat on it",
+    "agent_turn": [
+      {
+        "turn_id": 22,
+        "utterance": "Oh, that little pup looks like they’re in charge over there! Was the vacuum running while you were giving them that attention?"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "That looks like a cozy setup—was that something you were working on while you were there?"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "Oh, that little corner looks so carefully arranged—what time did you start setting it up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Yeah, after the walk I had breakfast."
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Thank you."
+      },
+      {
+        "turn_id": 27,
+        "utterance": "whats next"
+      }
+    ],
+    "where": [
+      "living room of her house in Neumacher",
+      "living room",
+      "her house",
+      "Neumacher",
+      "Germany",
+      "Europe"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "robotic vacuum cleaner"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marike",
+      "name": "Marike",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marike"
+        }
+      ]
+    }
+  ]
+}

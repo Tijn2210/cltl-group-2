@@ -1,0 +1,1557 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "radio alarm"
+    ],
+    "description": "woke up to a radio alarm and spent a quiet moment in bed with his wife before getting up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Jan! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 7,
+        "utterance": "Oh, Elsa was already there?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "That was a sweet start—Elsa already waiting for you. How long did it take you to get out of bed and get ready?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 6:30 to the radio alarm, and Elsa was already in bed with me. I got up, stretched, and then we both had a quiet moment before I took Bruno out for our morning walk."
+      },
+      {
+        "turn_id": 8,
+        "utterance": "Yes, she’s usually awake before me, reading or listening to the news. We’ve shared the same bed for over forty years, so she knows my rhythm well."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "It didn’t take long—just ten minutes to get up and grab my jacket. Bruno was already at the door, tail wagging, so we didn’t waste time."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:30",
+      "half past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "radio alarm clock"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "stretching",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "performed basic stretching movements to wake up",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Jan! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, I bet that stretch felt good after such a cozy start. You mentioned you stretched right after waking up—how long did that take?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Oh, so you didn’t do anything fancy—what did it involve exactly?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, so you didn’t need anything fancy for that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 6:30 to the radio alarm, and Elsa was already in bed with me. I got up, stretched, and then we both had a quiet moment before I took Bruno out for our morning walk."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "Just a few minutes—just enough to work out the kinks from sleeping. I didn’t do anything fancy, just a few slow movements to wake up."
+      },
+      {
+        "turn_id": 14,
+        "utterance": "Just standing at the edge of the bed and reaching up, then bending forward to touch my toes, and stretching my arms out to the sides. That’s all it took to feel awake."
+      },
+      {
+        "turn_id": 16,
+        "utterance": "No, not at all. My body knows the routine after all these years. A little stretch and I’m ready to face the day."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:30",
+      "half past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "social",
+    "event_label": "quiet moment with Elsa",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "tea"
+    ],
+    "description": "sat together sipping tea and watching the light over the canals",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Jan! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, that quiet moment with Elsa sounds lovely—you mentioned she’s right there by the window. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 6:30 to the radio alarm, and Elsa was already in bed with me. I got up, stretched, and then we both had a quiet moment before I took Bruno out for our morning walk."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "It wasn’t long—just a few minutes of sitting together, sipping tea, watching the light come up over the canals. We didn’t need to say much."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:35",
+      "twenty-five to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "tea cups",
+      "bedside table"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event4": {
+    "event_type": "pet_care",
+    "event_label": "morning walk with Bruno",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "canal path",
+      "grass",
+      "other dogs"
+    ],
+    "description": "took Bruno for a slow stroll along the canal path, allowing him to explore and interact with his surroundings",
+    "agent_turn": [
+      {
+        "turn_id": 5,
+        "utterance": "Nice to meet you, Jan! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh, Bruno sounds like a real charmer—what did that walk involve?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Oh, you mentioned it was a slow stroll—did Bruno take his time, or did you keep a steady pace?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 6,
+        "utterance": "I woke up at 6:30 to the radio alarm, and Elsa was already in bed with me. I got up, stretched, and then we both had a quiet moment before I took Bruno out for our morning walk."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "Just a slow stroll along the canal path, letting Bruno sniff the grass and greet the other dogs we passed. He loves the morning air."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "He took his time, of course—stopped to sniff every bush and tree like it was a mystery to solve. I didn’t mind; it’s part of the charm."
+      }
+    ],
+    "where": [
+      "canal path near his house in Alkmaar",
+      "canal path",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:40",
+      "twenty to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event5": {
+    "event_type": "meal",
+    "event_label": "having coffee with Elsa",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee while sitting with Elsa and watching the sunrise",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Oh, that sounds so peaceful—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "That sounds cozy—what time did you start your coffee with Elsa?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, you mentioned the sun was just rising—how long did it take for your coffee to turn into pancakes?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Wait, you said the coffee was done by seven-twenty, but you were already eating pancakes by seven-thirty—so how long did it take to go from coffee to pancakes?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "After the walk, I had coffee with Elsa in the kitchen, then we shared pancakes with blueberries at the table. Simple, but perfect."
+      },
+      {
+        "turn_id": 26,
+        "utterance": "We had coffee at seven-twenty, right after I came back from walking Bruno. It was just the two of us, sipping and watching the sun come up."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "Not long at all—coffee was done by seven-twenty, and by seven-thirty we were already at the table with pancakes and blueberries. The morning moved just right."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "It wasn’t much of a gap—just a few minutes to set the table and heat the pan. The pancakes were ready almost as soon as the coffee cooled."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:20",
+      "twenty past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "mug",
+      "coffee machine",
+      "table"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event6": {
+    "event_type": "meal",
+    "event_label": "eating pancakes with blueberries",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "pancakes",
+      "blueberries"
+    ],
+    "description": "ate fluffy pancakes with fresh blueberries sprinkled on top while sitting at the table",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Oh, that sounds so peaceful—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Oh, those pancakes looked so fresh—were they fluffy or buttery?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, you said the pancakes were on the table by seven-thirty—so was that when you started eating them?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, you mentioned blueberries—did you have them fresh from the bowl or already on the pancakes?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "After the walk, I had coffee with Elsa in the kitchen, then we shared pancakes with blueberries at the table. Simple, but perfect."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "They were fluffy, with a little golden edge from the pan, and the blueberries burst when you bit into them. Elsa always gets the batter just right."
+      },
+      {
+        "turn_id": 34,
+        "utterance": "Yes, we sat down at seven-thirty sharp, and the pancakes were already warm on the plates. We didn’t rush—just enjoyed them slowly."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "They were fresh from the bowl, a little cold, and I sprinkled them on top right before serving. Elsa said they made the pancakes sing."
+      }
+    ],
+    "where": [
+      "dining table in the kitchen of his house",
+      "dining table",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "plates",
+      "spatula",
+      "bowl"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event7": {
+    "event_type": "leisure",
+    "event_label": "reading the paper",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "newspaper",
+      "crossword"
+    ],
+    "description": "read the front section of the newspaper and started the crossword",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "So, pancakes and blueberries were the main event—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Oh, the couch looked cozy with the sunlight streaming in—you said you read the paper there. Let's talk a bit more about that. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "After breakfast, I read the paper on the couch with Bruno curled up beside me. Then I drove to the dunes with Hans and Bruno for birdwatching."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "About thirty minutes—just enough to get through the front section and start the crossword. Bruno stayed right there, snoring like a little engine."
+      }
+    ],
+    "where": [
+      "couch in the living room of his house",
+      "living room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:50",
+      "ten to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "newspaper",
+      "couch"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event8": {
+    "event_type": "travel",
+    "event_label": "driving to the dunes",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "drove to the dunes with Hans and Bruno for birdwatching",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "So, pancakes and blueberries were the main event—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "The dunes sound like a perfect spot for a little adventure—did you take the scenic route?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "So, the dunes are right by the coast—was it a quick drive or did you take your time getting there?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "After breakfast, I read the paper on the couch with Bruno curled up beside me. Then I drove to the dunes with Hans and Bruno for birdwatching."
+      },
+      {
+        "turn_id": 42,
+        "utterance": "I took the main road to Bergen, but the dunes themselves are a maze of paths—each one leading to something new. Hans and I followed the trail by the sea."
+      },
+      {
+        "turn_id": 44,
+        "utterance": "It took about thirty minutes, but I didn’t rush—there’s always something interesting along the way, like a heron in the reeds or a fox darting across the road."
+      }
+    ],
+    "where": [
+      "dunes near Bergen",
+      "dunes",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:50",
+      "ten to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event9": {
+    "event_type": "hobby",
+    "event_label": "birdwatching",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "spoonbills",
+      "redshanks",
+      "heron",
+      "birds"
+    ],
+    "description": "spotted spoonbills and redshanks while observing birds in the dunes and marshes",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "So, pancakes and blueberries were the main event—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Oh, the heron in the reeds sounds like a great find—what kind of birds did you spot along the way?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "The dunes and marshes must’ve been perfect for spotting birds—how long did it take you to find those spoonbills and redshanks?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "After breakfast, I read the paper on the couch with Bruno curled up beside me. Then I drove to the dunes with Hans and Bruno for birdwatching."
+      },
+      {
+        "turn_id": 46,
+        "utterance": "We saw a few spoonbills near the marshes, and a pair of redshanks feeding in the mud. Hans said they were early this year."
+      },
+      {
+        "turn_id": 48,
+        "utterance": "We saw the spoonbills just ten minutes after we arrived, near the edge of the reed bed. The redshanks were right after that, along the tidal path."
+      }
+    ],
+    "where": [
+      "reed bed near the marshes in the dunes",
+      "reed bed",
+      "marshes in the dunes",
+      "dunes near Bergen",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:20",
+      "twenty past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [
+      "binoculars",
+      "car"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event10": {
+    "event_type": "leisure",
+    "event_label": "walking further to spot a white-tailed eagle",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "white-tailed eagle",
+      "nature"
+    ],
+    "description": "walked along the dune path to spot a white-tailed eagle fishing",
+    "agent_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "So, after the birds and the drive, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Oh, a white-tailed eagle—that’s quite the sight! How long did it take to walk further and find it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "After the spoonbills, we walked a bit further and spotted a white-tailed eagle fishing—something I’d never seen in the Netherlands before."
+      },
+      {
+        "turn_id": 52,
+        "utterance": "It wasn’t far—just a fifteen-minute stroll along the dune path, and there it was, circling over the water. I snapped a photo with my telephoto lens."
+      }
+    ],
+    "where": [
+      "dune path near the reed bed in the marshes in the dunes near Bergen",
+      "dune path",
+      "marshes in the dunes",
+      "dunes near Bergen",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:50",
+      "ten to nine",
+      "9 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "telephoto lens",
+      "camera"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event11": {
+    "event_type": "hobby",
+    "event_label": "spotting a white-tailed eagle",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "white-tailed eagle",
+      "fish",
+      "white feathers on tail"
+    ],
+    "description": "observed a white-tailed eagle fishing over the water and identified it using binoculars",
+    "agent_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "So, after the birds and the drive, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "That eagle must’ve been quite the surprise—was it circling close to the water or higher up?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "Oh, you got lucky with that eagle—did you spot it right away when you kept walking?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "After the spoonbills, we walked a bit further and spotted a white-tailed eagle fishing—something I’d never seen in the Netherlands before."
+      },
+      {
+        "turn_id": 54,
+        "utterance": "It was low over the water, just above the sandbars, hunting for fish. I could see the white feathers on its tail clearly."
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Not right away, but within a few minutes of walking the path, I saw a movement in the sky and caught it with my binoculars. It was hovering over the water, then diving."
+      }
+    ],
+    "where": [
+      "dune path near the reed bed in the marshes in the dunes near Bergen",
+      "reed bed",
+      "marshes in the dunes",
+      "dunes near Bergen",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:50",
+      "ten to nine",
+      "9 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "binoculars"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event12": {
+    "event_type": "meal",
+    "event_label": "having coffee and apple pie",
+    "who": [
+      "Jan"
+    ],
+    "what": "<PHOTO>",
+    "description": "sipped coffee and ate apple pie while talking about birds and taking a photo",
+    "agent_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "Oh, that sounds like an amazing sight! Did you do anything else in the morning before heading out?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "That apple pie looked so good—how long did you and Hans enjoy your coffee and pie together?"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "Oh, that photo sounds fun—was it just you and Hans, or did Bruno show up too?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "Oh, I bet you were all enjoying that pie and coffee by the sea! What time did you start your coffee and pie together?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "After the eagle, we stopped at the beach pavilion for coffee and apple pie with Hans. Bruno lay by the table, happy as ever."
+      },
+      {
+        "turn_id": 60,
+        "utterance": "We sat there for about thirty minutes, sipping coffee and talking about the birds we’d seen. I even took a photo of us on the terrace."
+      },
+      {
+        "turn_id": 62,
+        "utterance": "Bruno was right there, lying by the table with his head on his paws. The photo shows all three of us—me, Hans, and Bruno, with the sea behind us."
+      },
+      {
+        "turn_id": 64,
+        "utterance": "We started around ten fifty, right after I reported the hoopoe sighting on the app. It was a perfect little break before heading back to the dunes."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "10:50",
+      "ten to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": "<PHOTO>",
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": null,
+      "note": "Photo Jan took at the beach pavilion terrace during a break; shows Jan, his friend Hans, and his dog Bruno with coffee and apple pie, with the sea in the background",
+      "fills": [
+        "what",
+        "with_what",
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "what": [
+          "coffee",
+          "apple pie"
+        ],
+        "with_what": [
+          "mug",
+          "plate",
+          "camera",
+          "terrace table"
+        ],
+        "with_whom": [
+          "his friend Hans",
+          "his dog Bruno"
+        ],
+        "where": [
+          "beach pavilion by the sea near Bergen",
+          "beach pavilion",
+          "terrace by the sea",
+          "Bergen",
+          "North Holland",
+          "Netherlands",
+          "Europe"
+        ]
+      },
+      "people_in_photo": [
+        {
+          "name": "Jan",
+          "role": "the narrator",
+          "position": "center-left",
+          "appearance": ""
+        },
+        {
+          "name": "Hans",
+          "role": "friend",
+          "position": "center-right",
+          "appearance": ""
+        },
+        {
+          "name": "Bruno",
+          "role": "dog",
+          "position": "by the table, lying down",
+          "appearance": ""
+        }
+      ]
+    }
+  },
+  "event13": {
+    "event_type": "pet_care",
+    "event_label": "Bruno resting by the table",
+    "who": [
+      "Jan"
+    ],
+    "what": "<PHOTO>",
+    "description": "Bruno lay by the table, enjoying the sun and sea breeze",
+    "agent_turn": [
+      {
+        "turn_id": 57,
+        "utterance": "Oh, that sounds like an amazing sight! Did you do anything else in the morning before heading out?"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "That photo’s so cute—Bruno looks like he was enjoying the break too. What did it involve?"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "Bruno looked like he was napping right there by the table—how long did it take?"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "Oh, I’d love to see that photo! Who and what exactly is in it, and where were you standing when you took it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 58,
+        "utterance": "After the eagle, we stopped at the beach pavilion for coffee and apple pie with Hans. Bruno lay by the table, happy as ever."
+      },
+      {
+        "turn_id": 66,
+        "utterance": "It was just a quiet moment after spotting the eagle—coffee, apple pie, and a little rest on the terrace with Hans. Bruno stayed right by the table, soaking in the sun."
+      },
+      {
+        "turn_id": 68,
+        "utterance": "He lay there for about thirty minutes, perfectly still, just enjoying the sun and the sea breeze. I even snapped a photo of him like that."
+      },
+      {
+        "turn_id": 70,
+        "utterance": "It’s a photo from the beach pavilion terrace in Bergen aan Zee—me on the left in my green jacket, Hans on the right in his red windbreaker, and Bruno lying by the table. I was standing just behind my chair, camera in hand."
+      }
+    ],
+    "where": "<PHOTO>",
+    "when": [
+      "09:05",
+      "five past nine",
+      "9 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": "<PHOTO>",
+    "with_whom": "<PHOTO>",
+    "photo": {
+      "file": null,
+      "note": "Photo Jan took of a relaxed moment at the beach pavilion terrace in Bergen aan Zee, showing him, his friend Hans, and his dog Bruno resting by the table",
+      "fills": [
+        "what",
+        "with_what",
+        "with_whom",
+        "where"
+      ],
+      "gold": {
+        "what": [
+          "sun",
+          "sea breeze"
+        ],
+        "with_what": [
+          "terrace",
+          "table"
+        ],
+        "with_whom": [
+          "his friend Hans",
+          "his dog Bruno"
+        ],
+        "where": [
+          "terrace of the beach pavilion in Bergen aan Zee",
+          "beach pavilion terrace",
+          "Bergen aan Zee",
+          "North Holland",
+          "Netherlands",
+          "Europe"
+        ]
+      },
+      "people_in_photo": [
+        {
+          "name": "Jan",
+          "role": "the narrator",
+          "position": "left",
+          "appearance": "man in a green jacket"
+        },
+        {
+          "name": "Hans",
+          "role": "friend",
+          "position": "right",
+          "appearance": "man in a red windbreaker"
+        },
+        {
+          "name": "Bruno",
+          "role": "dog",
+          "position": "by the table",
+          "appearance": "dog lying down"
+        }
+      ]
+    }
+  },
+  "event14": {
+    "event_type": "pet_care",
+    "event_label": "walking Bruno by the canals",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "canal environment",
+      "scents",
+      "surroundings"
+    ],
+    "description": "took a slow, peaceful walk along the canals with Bruno, who sniffed and explored his surroundings",
+    "agent_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "Oh, that sounds like a lovely little break. Did you do anything else in the morning before that?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "Bruno looked so peaceful in that photo—was that the same calm vibe during your canal walk?"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "Oh, you mentioned walking Bruno by the canals—how long did that take? He looked like he enjoyed it."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "Yes, I walked Bruno by the canals at six forty-five, then had coffee and pancakes with Elsa before reading the paper. I was already on my way to the dunes by eight."
+      },
+      {
+        "turn_id": 74,
+        "utterance": "Yes, he was calm and steady on the walk—just a gentle stroll by the canals, sniffing here and there, not a care in the world."
+      },
+      {
+        "turn_id": 76,
+        "utterance": "It took about thirty minutes—just a slow, peaceful walk along the water, with Bruno stopping to check out every little thing."
+      }
+    ],
+    "where": [
+      "canal path near his house in Alkmaar",
+      "canal path",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:45",
+      "quarter to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event15": {
+    "event_type": "meal",
+    "event_label": "having coffee and pancakes",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "pancakes",
+      "blueberries",
+      "coffee"
+    ],
+    "description": "ate pancakes with blueberries and drank coffee while sitting at the dining table",
+    "agent_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "Oh, that sounds like a lovely little break. Did you do anything else in the morning before that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "Yes, I walked Bruno by the canals at six forty-five, then had coffee and pancakes with Elsa before reading the paper. I was already on my way to the dunes by eight."
+      }
+    ],
+    "where": [
+      "dining table in the kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "frying pan",
+      "spatula",
+      "plate",
+      "fork",
+      "knife",
+      "mug",
+      "sugar bowl",
+      "sugar",
+      "saucer"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event16": {
+    "event_type": "meal",
+    "event_label": "having coffee and pancakes",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "pancakes",
+      "blueberries",
+      "coffee"
+    ],
+    "description": "ate pancakes with blueberries and drank coffee while sitting at the dining table",
+    "agent_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "Oh, that sounds like a lovely little break. Did you do anything else in the morning before that?"
+      },
+      {
+        "turn_id": 77,
+        "utterance": "Oh, the paper sounds like a cozy way to start the day—did you grab it while you were already at the table with Elsa?"
+      },
+      {
+        "turn_id": 79,
+        "utterance": "Oh, so you were curled up with Bruno—what did you actually do while reading the paper?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "Yes, I walked Bruno by the canals at six forty-five, then had coffee and pancakes with Elsa before reading the paper. I was already on my way to the dunes by eight."
+      },
+      {
+        "turn_id": 78,
+        "utterance": "No, I read it on the living room couch after breakfast, with Bruno curled up beside me. I didn’t get to the paper until after we’d eaten pancakes and coffee."
+      },
+      {
+        "turn_id": 80,
+        "utterance": "I just sat there with my reading glasses on, going through the news, and Bruno stayed right by my feet, like he was keeping me company."
+      }
+    ],
+    "where": [
+      "dining table in the kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "plate",
+      "fork",
+      "knife",
+      "mug",
+      "reading glasses"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event17": {
+    "event_type": "travel",
+    "event_label": "driving to the dunes",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "drove to the dunes with his dog and friend",
+    "agent_turn": [
+      {
+        "turn_id": 81,
+        "utterance": "Oh, so you read the paper while Bruno kept you company—was that the only thing you did after breakfast?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 82,
+        "utterance": "After breakfast, I read the paper on the couch, then drove to the dunes with Bruno and Hans. That’s when the real birdwatching began."
+      }
+    ],
+    "where": [
+      "dunes near Bergen",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:50",
+      "ten to eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event18": {
+    "event_type": "hobby",
+    "event_label": "birdwatching",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "birds",
+      "white-tailed eagle",
+      "nature"
+    ],
+    "description": "observed birds in the reed bed and surrounding marshes",
+    "agent_turn": [
+      {
+        "turn_id": 81,
+        "utterance": "Oh, so you read the paper while Bruno kept you company—was that the only thing you did after breakfast?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 82,
+        "utterance": "After breakfast, I read the paper on the couch, then drove to the dunes with Bruno and Hans. That’s when the real birdwatching began."
+      }
+    ],
+    "where": [
+      "reed bed near the marshes in the dunes near Bergen",
+      "marshes in the dunes",
+      "dunes near Bergen",
+      "Bergen",
+      "North Holland",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "08:20",
+      "twenty past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 40,
+    "with_what": [
+      "binoculars",
+      "notebook"
+    ],
+    "with_whom": [
+      "his friend Hans",
+      "his dog Bruno"
+    ]
+  },
+  "event19": {
+    "event_type": "personal_care",
+    "event_label": "waking up to the radio",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "radio broadcast"
+    ],
+    "description": "woke up to the radio playing in the bedroom",
+    "agent_turn": [
+      {
+        "turn_id": 83,
+        "utterance": "So you’ve already covered breakfast, the paper, and the drive to the dunes—did you do anything else in the morning before that?"
+      },
+      {
+        "turn_id": 85,
+        "utterance": "That sounds cozy—you listening to the radio while waking up. How long did it take you to get ready after that?"
+      },
+      {
+        "turn_id": 87,
+        "utterance": "The radio was on when you woke up—how long did it take you to get up after that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 84,
+        "utterance": "I woke up at six thirty to the radio, then walked Bruno by the canals right after. That was the first thing I did that morning."
+      },
+      {
+        "turn_id": 86,
+        "utterance": "I didn’t really get ready—just pulled on my jacket and headed out with Bruno. I’m not one for fussing over clothes in the morning."
+      },
+      {
+        "turn_id": 88,
+        "utterance": "I was up and out the door within fifteen minutes—Bruno was already waiting by the door, tail wagging."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:30",
+      "half past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "bedside radio"
+    ],
+    "with_whom": [
+      "his wife Elsa"
+    ]
+  },
+  "event20": {
+    "event_type": "pet_care",
+    "event_label": "walking Bruno by the canals",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took his dog Bruno for a walk along the canal path",
+    "agent_turn": [
+      {
+        "turn_id": 83,
+        "utterance": "So you’ve already covered breakfast, the paper, and the drive to the dunes—did you do anything else in the morning before that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 84,
+        "utterance": "I woke up at six thirty to the radio, then walked Bruno by the canals right after. That was the first thing I did that morning."
+      }
+    ],
+    "where": [
+      "canal path near his house in Alkmaar",
+      "canal path",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:45",
+      "quarter to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "leash"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "jan",
+      "name": "Jan",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event16",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event17",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event18",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event19",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event20",
+          "field": "who",
+          "mention": "Jan"
+        }
+      ]
+    },
+    {
+      "entity_id": "elsa",
+      "name": "Elsa",
+      "type": "person",
+      "description": "Jan's wife",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event15",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event16",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        },
+        {
+          "event": "event19",
+          "field": "with_whom",
+          "mention": "his wife Elsa"
+        }
+      ]
+    },
+    {
+      "entity_id": "bruno",
+      "name": "Bruno",
+      "type": "animal",
+      "description": "Jan's dog",
+      "mentions": [
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event7",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event12",
+          "field": "photo.gold.with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event13",
+          "field": "photo.gold.with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event14",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event20",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        }
+      ]
+    },
+    {
+      "entity_id": "hans",
+      "name": "Hans",
+      "type": "person",
+      "description": "Jan's friend",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event12",
+          "field": "photo.gold.with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event13",
+          "field": "photo.gold.with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event17",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        },
+        {
+          "event": "event18",
+          "field": "with_whom",
+          "mention": "his friend Hans"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "woke up and dressed immediately",
+    "agent_turn": [
+      {
+        "turn_id": 3,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 5,
+        "utterance": "Oh, waking up sounds like a good place to start! You mentioned you woke up at 7:00—how long did it take you to feel ready to get going?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 4,
+        "utterance": "I woke up at 7:00 and got"
+      },
+      {
+        "turn_id": 6,
+        "utterance": "dressed immediately."
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "bed",
+      "clothes"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "took the dog for a walk around the block",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Did you do anything else in the morning after getting dressed?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I took my dog to a walk around the block."
+      }
+    ],
+    "where": [
+      "neighborhood around her house",
+      "her neighborhood",
+      "Nijmegen",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "dog leash",
+      "dog collar"
+    ],
+    "with_whom": [
+      "her dog"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marike",
+      "name": "Marike",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marike"
+        }
+      ]
+    },
+    {
+      "entity_id": "marike_s_dog",
+      "name": "Marike's dog",
+      "type": "animal",
+      "description": "Marike's pet dog",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "her dog"
+        }
+      ]
+    }
+  ]
+}

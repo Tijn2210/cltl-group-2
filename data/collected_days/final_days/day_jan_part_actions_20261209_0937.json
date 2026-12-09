@@ -1,0 +1,1108 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "woke up alongside his wife",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Nice to meet you, Jan! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, waking up sounds cozy—especially with your wife right there! How long did it take you to feel fully awake after that 6:30 start?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "My wife and I woke up at around 6.30."
+      },
+      {
+        "turn_id": 10,
+        "utterance": "And then afterwards I went and walked my dog Bruno along the canals."
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:30",
+      "half past six",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": [
+      "his wife"
+    ]
+  },
+  "event2": {
+    "event_type": "leisure",
+    "event_label": "returning home",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "walked back home after walking Bruno",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "So after walking Bruno, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "That sounds like a lovely start—coffee by the canals?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, walking Bruno must have been great for a morning stretch! When did you head back home after that?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, nice espresso machine—how did you get home after walking Bruno?"
+      },
+      {
+        "turn_id": 19,
+        "utterance": "Oh, so you didn’t walk home?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Oh, you got home at 7:20—did you walk or drive back?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "That’s a nice walk! How long did it take you to get back home?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Yeah, I returned home and then I had the nice coffee"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "with my wife, with our"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "new espresso machine."
+      },
+      {
+        "turn_id": 18,
+        "utterance": "and then I had breakfast."
+      },
+      {
+        "turn_id": 20,
+        "utterance": "back home at around 7:20 a.m."
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I walked back"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "About 30 minutes."
+      }
+    ],
+    "where": [
+      "canals of Alkmaar",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "06:50",
+      "ten to seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "walking shoes"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "meal",
+    "event_label": "having coffee",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "prepared and enjoyed a cup of coffee",
+    "agent_turn": [
+      {
+        "turn_id": 11,
+        "utterance": "So after walking Bruno, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, coffee sounds like a great way to start the day! At what time did you start your morning coffee?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, you had coffee before heading out—how long did it take to enjoy that first cup?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 12,
+        "utterance": "Yeah, I returned home and then I had the nice coffee"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "At about 720."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "I mean the coffee was about 10 minutes and then half an hour for breakfast."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:20",
+      "twenty past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "coffee machine",
+      "mug"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "leisure",
+    "event_label": "reading newspapers",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "New York Times"
+    ],
+    "description": "read newspapers while sitting on the couch",
+    "agent_turn": [
+      {
+        "turn_id": 29,
+        "utterance": "Did you do anything else after breakfast this morning?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "That sounds like a cozy way to start the day—what paper did you pick up?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, Bruno’s right there with you—did you notice how long you spent with the paper?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, Bruno looks like he’s already settled in—did you notice the time when you first picked up the paper?"
+      },
+      {
+        "turn_id": 37,
+        "utterance": "So, what time did you grab the New York Times this morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 30,
+        "utterance": "Yeah, then I moved on to the couch like always where I read the newspapers"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "with Bruno at my feet."
+      },
+      {
+        "turn_id": 34,
+        "utterance": "Um"
+      },
+      {
+        "turn_id": 36,
+        "utterance": "The New York Times."
+      },
+      {
+        "turn_id": 38,
+        "utterance": "I went to the count about eight."
+      }
+    ],
+    "where": [
+      "couch in his house",
+      "living room",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "newspaper",
+      "couch"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event5": {
+    "event_type": "travel",
+    "event_label": "traveling to Bergen",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "bird watching"
+    ],
+    "description": "drove to Bergen for bird watching with his dog Bruno",
+    "agent_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "That sounds like a fun shift—what did you end up doing after leaving home?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Oh, Bergen sounds like a nice trip! So you headed there after work, right?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "You drove up there after work, right?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "Oh, no work then—how did you get there?"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "What did you use to get to Bergen—something like a car or maybe a bike?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "to Bergen,\n um,"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "near the dune."
+      },
+      {
+        "turn_id": 54,
+        "utterance": "No, I don't work. I'm retired. I'm rich."
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Yeah, I drove to Bergen. It takes about 30 minutes and I brought my dog Bruno and my"
+      },
+      {
+        "turn_id": 58,
+        "utterance": "bird watching"
+      }
+    ],
+    "where": [
+      "Bergen",
+      "near the dune",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "car"
+    ],
+    "with_whom": [
+      "his dog Bruno"
+    ]
+  },
+  "event6": {
+    "event_type": "leisure",
+    "event_label": "taking a nap",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took a nap after returning from Bergen",
+    "agent_turn": [
+      {
+        "turn_id": 65,
+        "utterance": "Oh, you mentioned something about the afternoon—what exactly did you do then after packing?"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "Oh, you mentioned coming back home after lunch—let’s hear a bit more about that. At what time did you start returning?"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "So you mentioned coming back home—did you leave the place you were at around a certain time, or was that more of a gradual thing?"
+      },
+      {
+        "turn_id": 71,
+        "utterance": "Oh, you mentioned staying in Bergen—how long did it take to get back home?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "Oh, you mentioned staying in Bergen—did you say how long it took to get back home?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 66,
+        "utterance": "back home and having lunch."
+      },
+      {
+        "turn_id": 68,
+        "utterance": "I took a nap."
+      },
+      {
+        "turn_id": 70,
+        "utterance": "Yeah, I stayed in Bergen until about"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "uh,\n uh,"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "11"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "meal",
+    "event_label": "having lunch",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "prepared and ate a meal",
+    "agent_turn": [
+      {
+        "turn_id": 65,
+        "utterance": "Oh, you mentioned something about the afternoon—what exactly did you do then after packing?"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "Oh, I’d love to hear more about that—so what did lunch actually look like?"
+      },
+      {
+        "turn_id": 77,
+        "utterance": "Oh, 11 hours?"
+      },
+      {
+        "turn_id": 79,
+        "utterance": "Oh, and what time did you start lunch?"
+      },
+      {
+        "turn_id": 81,
+        "utterance": "So you drove back home after lunch—what time did you start eating?"
+      },
+      {
+        "turn_id": 83,
+        "utterance": "Oh, so you started eating at 12:20—how long did it take?"
+      },
+      {
+        "turn_id": 85,
+        "utterance": "You started eating at 12:20—how long did it take for you to finish?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 66,
+        "utterance": "back home and having lunch."
+      },
+      {
+        "turn_id": 76,
+        "utterance": "uh,"
+      },
+      {
+        "turn_id": 78,
+        "utterance": "And then I came"
+      },
+      {
+        "turn_id": 80,
+        "utterance": "I drove back home"
+      },
+      {
+        "turn_id": 82,
+        "utterance": "12, 20 and"
+      },
+      {
+        "turn_id": 84,
+        "utterance": "came back to"
+      },
+      {
+        "turn_id": 86,
+        "utterance": "I had the"
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:20",
+      "twenty past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "meal",
+    "event_label": "eating bread and cheese",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "bread",
+      "cheese"
+    ],
+    "description": "ate bread and cheese",
+    "agent_turn": [
+      {
+        "turn_id": 87,
+        "utterance": "Oh, so you started eating at 12:20—did you do anything else in the afternoon?"
+      },
+      {
+        "turn_id": 89,
+        "utterance": "Oh, bread and cheese sounds simple but cozy—what kind did you have?"
+      },
+      {
+        "turn_id": 91,
+        "utterance": "Oh, so you had bread and cheese—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 88,
+        "utterance": "Bread and cheese."
+      },
+      {
+        "turn_id": 90,
+        "utterance": "Yeah, after lunch I took a nap about"
+      },
+      {
+        "turn_id": 92,
+        "utterance": "half an hour."
+      }
+    ],
+    "where": [
+      "kitchen of his house",
+      "kitchen",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:40",
+      "twenty to one",
+      "1 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "plate",
+      "knife",
+      "knife and fork"
+    ],
+    "with_whom": []
+  },
+  "event9": {
+    "event_type": "social",
+    "event_label": "visiting Bruno (and Bruno)",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "cookies"
+    ],
+    "description": "visited Bruno at his place and spent time with him and grandson Mace",
+    "agent_turn": [
+      {
+        "turn_id": 93,
+        "utterance": "Oh, so you had lunch, a snack, and a nap—did you do anything else in the afternoon?"
+      },
+      {
+        "turn_id": 95,
+        "utterance": "Oh, Bruno—did you just mean you stopped by, or was it a proper visit?"
+      },
+      {
+        "turn_id": 97,
+        "utterance": "Oh, Bruno—did you meet him at his place or somewhere else?"
+      },
+      {
+        "turn_id": 99,
+        "utterance": "So, you mentioned Bruno—where were you when you visited him?"
+      },
+      {
+        "turn_id": 101,
+        "utterance": "Oh, so Mace came along too?"
+      },
+      {
+        "turn_id": 103,
+        "utterance": "Oh, how long did it take to get to Bruno’s place?"
+      },
+      {
+        "turn_id": 105,
+        "utterance": "Oh, so you and Mace went to see Bruno?"
+      },
+      {
+        "turn_id": 107,
+        "utterance": "Oh, so you left around 3pm?"
+      },
+      {
+        "turn_id": 109,
+        "utterance": "Oh, cool—so you and Mace went to see Bruno. What did you use to get there, like a car or something?"
+      },
+      {
+        "turn_id": 111,
+        "utterance": "Oh, \"God\" for transportation?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 94,
+        "utterance": "and Bruno"
+      },
+      {
+        "turn_id": 96,
+        "utterance": "Ouch."
+      },
+      {
+        "turn_id": 98,
+        "utterance": "My"
+      },
+      {
+        "turn_id": 100,
+        "utterance": "grandson Mace came"
+      },
+      {
+        "turn_id": 102,
+        "utterance": "We had some"
+      },
+      {
+        "turn_id": 104,
+        "utterance": "him and then"
+      },
+      {
+        "turn_id": 106,
+        "utterance": "around 3pm and then we"
+      },
+      {
+        "turn_id": 108,
+        "utterance": "had some cookies in"
+      },
+      {
+        "turn_id": 110,
+        "utterance": "God."
+      },
+      {
+        "turn_id": 112,
+        "utterance": "I was home."
+      }
+    ],
+    "where": [
+      "place of Bruno",
+      "Bruno's house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:00",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [],
+    "with_whom": [
+      "his grandson Mace",
+      "his dog Bruno"
+    ]
+  },
+  "event10": {
+    "event_type": "personal_care",
+    "event_label": "waking up from nap",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "woke up from the nap",
+    "agent_turn": [
+      {
+        "turn_id": 113,
+        "utterance": "Oh, so you stayed at home the whole time?"
+      },
+      {
+        "turn_id": 115,
+        "utterance": "Oh, that sounds like a good way to start the day—did you feel rested after your nap?"
+      },
+      {
+        "turn_id": 117,
+        "utterance": "Oh, you just woke up?"
+      },
+      {
+        "turn_id": 119,
+        "utterance": "Oh, you just woke up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 114,
+        "utterance": "I woke up from my nap and made"
+      },
+      {
+        "turn_id": 116,
+        "utterance": "was there."
+      },
+      {
+        "turn_id": 118,
+        "utterance": "yes and"
+      },
+      {
+        "turn_id": 120,
+        "utterance": "came in"
+      }
+    ],
+    "where": [
+      "bedroom of his house",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event11": {
+    "event_type": "social",
+    "event_label": "playing with grandson",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "cookies",
+      "coffee"
+    ],
+    "description": "played with grandson while eating cookies and drinking coffee in the garden",
+    "agent_turn": [
+      {
+        "turn_id": 123,
+        "utterance": "Oh, you just got up then?"
+      },
+      {
+        "turn_id": 125,
+        "utterance": "Oh, that sounds fun! Tell me more about what you did while playing with your grandson. What did you two eat, build, or chat about?"
+      },
+      {
+        "turn_id": 127,
+        "utterance": "Oh, that sounds cozy! How long did it take while you two played?"
+      },
+      {
+        "turn_id": 129,
+        "utterance": "Oh, you were out in the garden with him?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 124,
+        "utterance": "played with my grandson"
+      },
+      {
+        "turn_id": 126,
+        "utterance": "Yeah, so we had some cookies"
+      },
+      {
+        "turn_id": 128,
+        "utterance": "coffee in the garden and then"
+      },
+      {
+        "turn_id": 130,
+        "utterance": "He helped me reevaluate."
+      }
+    ],
+    "where": [
+      "garden of his house",
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "garden chairs",
+      "table",
+      "coffee mugs"
+    ],
+    "with_whom": [
+      "his grandson Mace"
+    ]
+  },
+  "event12": {
+    "event_type": "household",
+    "event_label": "refilling the bird feeder",
+    "who": [
+      "Jan"
+    ],
+    "what": [
+      "bird seeds"
+    ],
+    "description": "filled the bird feeder with seeds",
+    "agent_turn": [
+      {
+        "turn_id": 131,
+        "utterance": "That sounds like a great way to spend time together. Did you do anything else in the afternoon after that?"
+      },
+      {
+        "turn_id": 133,
+        "utterance": "Oh, a bird feeder?"
+      },
+      {
+        "turn_id": 135,
+        "utterance": "Oh, you refilled the bird feeder?"
+      },
+      {
+        "turn_id": 137,
+        "utterance": "Oh, you and your grandfather filled it together?"
+      },
+      {
+        "turn_id": 139,
+        "utterance": "Ah, so you filled it with your grandpa—what time did you start?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 132,
+        "utterance": "Yeah, so after we refilled the bird feeder, we went for a walk"
+      },
+      {
+        "turn_id": 134,
+        "utterance": "Yeah, I like birds"
+      },
+      {
+        "turn_id": 136,
+        "utterance": "Yes, with my grandfather."
+      },
+      {
+        "turn_id": 138,
+        "utterance": "on mace"
+      },
+      {
+        "turn_id": 140,
+        "utterance": "I'm the grandfather, Mace is my grandson."
+      }
+    ],
+    "where": [
+      "garden of his house",
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:30",
+      "half past three",
+      "3 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 5,
+    "with_what": [
+      "bird feeder",
+      "scoop"
+    ],
+    "with_whom": [
+      "his grandson Mace"
+    ]
+  },
+  "event13": {
+    "event_type": "leisure",
+    "event_label": "going for a walk",
+    "who": [
+      "Jan"
+    ],
+    "what": [],
+    "description": "took a walk with his grandson Mace after refilling the bird feeder",
+    "agent_turn": [
+      {
+        "turn_id": 131,
+        "utterance": "That sounds like a great way to spend time together. Did you do anything else in the afternoon after that?"
+      },
+      {
+        "turn_id": 141,
+        "utterance": "Oh, a walk sounds nice—did you take the same path as usual?"
+      },
+      {
+        "turn_id": 143,
+        "utterance": "Ah, and how long did it take for your walk with Mace?"
+      },
+      {
+        "turn_id": 145,
+        "utterance": "So, what did you two do or talk about during the walk?"
+      },
+      {
+        "turn_id": 147,
+        "utterance": "Oh, you mentioned a walk earlier—where were you? That sounds like a nice spot."
+      },
+      {
+        "turn_id": 149,
+        "utterance": "Oh, you mentioned a walk earlier—where were you? That sounds like a nice spot."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 132,
+        "utterance": "Yeah, so after we refilled the bird feeder, we went for a walk"
+      },
+      {
+        "turn_id": 142,
+        "utterance": "And then afterwards"
+      },
+      {
+        "turn_id": 144,
+        "utterance": "I had dinner with my wife."
+      },
+      {
+        "turn_id": 146,
+        "utterance": "nothing after the walk I came back home"
+      },
+      {
+        "turn_id": 148,
+        "utterance": "had dinner at around 6 p.m."
+      },
+      {
+        "turn_id": 150,
+        "utterance": "with my wife."
+      }
+    ],
+    "where": [
+      "garden of his house",
+      "garden",
+      "his house",
+      "Alkmaar",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "15:35",
+      "twenty-five to four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "walking shoes"
+    ],
+    "with_whom": [
+      "his grandson Mace"
+    ]
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "jan",
+      "name": "Jan",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Jan"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Jan"
+        }
+      ]
+    },
+    {
+      "entity_id": "jan_s_wife",
+      "name": "Jan's wife",
+      "type": "person",
+      "description": "Jan's spouse",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "with_whom",
+          "mention": "his wife"
+        }
+      ]
+    },
+    {
+      "entity_id": "bruno",
+      "name": "Bruno",
+      "type": "animal",
+      "description": "Jan's dog",
+      "mentions": [
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        },
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his dog Bruno"
+        }
+      ]
+    },
+    {
+      "entity_id": "mace",
+      "name": "Mace",
+      "type": "person",
+      "description": "Jan's grandson",
+      "mentions": [
+        {
+          "event": "event9",
+          "field": "with_whom",
+          "mention": "his grandson Mace"
+        },
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "his grandson Mace"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "his grandson Mace"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "his grandson Mace"
+        }
+      ]
+    }
+  ]
+}

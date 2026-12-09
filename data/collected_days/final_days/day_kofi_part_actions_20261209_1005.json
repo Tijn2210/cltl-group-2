@@ -1,0 +1,1275 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "woke up without mentioning an alarm or specific actions",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Nice to meet you, Kofi! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, I’m curious—what did waking up look like for you?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, five AM?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "You won't believe it, but I woke up"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "at five."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "And then I went down to the"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Dehemi",
+      "bedroom",
+      "his house",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "not waking up wife",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "decided not to wake his wife",
+    "agent_turn": [
+      {
+        "turn_id": 13,
+        "utterance": "So, after heading downstairs, was there anything else you did before the day really got going?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "That’s interesting—did you mean to skip waking her up?"
+      },
+      {
+        "turn_id": 17,
+        "utterance": "Oh, you snuck out pretty early then?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 14,
+        "utterance": "didn't wake up my wife"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "porridge without"
+      },
+      {
+        "turn_id": 18,
+        "utterance": "And after that, I went"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Dehemi",
+      "bedroom",
+      "his house",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": [
+      "his wife"
+    ]
+  },
+  "event3": {
+    "event_type": "sport",
+    "event_label": "cycling to work",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "rode a bicycle to work",
+    "agent_turn": [
+      {
+        "turn_id": 19,
+        "utterance": "So, you mentioned you went somewhere after that—what else happened in the morning before that?"
+      },
+      {
+        "turn_id": 21,
+        "utterance": "Oh, cycling sounds like it could’ve been fun—did you take a nice route?"
+      },
+      {
+        "turn_id": 23,
+        "utterance": "So you took your bike out—where were you riding? That sounds like a good way to start the day."
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, the depot?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "So you rode your bike to work?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "That’s a nice ride—how long did it take you to get there?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Oh, you biked to work?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, you biked to work and at what?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, you biked to work and at what did you do along the way?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 20,
+        "utterance": "on my bike"
+      },
+      {
+        "turn_id": 22,
+        "utterance": "I had to buy"
+      },
+      {
+        "turn_id": 24,
+        "utterance": "I went to the depot"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "I am a bus driver."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "I rode my bike to work."
+      },
+      {
+        "turn_id": 30,
+        "utterance": "me 20 minutes"
+      },
+      {
+        "turn_id": 32,
+        "utterance": "I biked to work and at"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "was freezing."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Along the way, I didn't do anything."
+      }
+    ],
+    "where": [
+      "bedroom of his house in Dehemi",
+      "bedroom",
+      "his house",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "05:20",
+      "twenty past five",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "bicycle"
+    ],
+    "with_whom": []
+  },
+  "event4": {
+    "event_type": "personal_care",
+    "event_label": "getting ready for work",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus number",
+      "work preparations"
+    ],
+    "description": "checked bus number and prepared for work",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Did you do anything else before heading to work this morning?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Oh, you arrived at the depot at six—so that means you got ready pretty early! What did you do to get ready for work?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "So, you mentioned you got ready early—what time did you actually start getting ready?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "You said you got ready early—what time did you actually start?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Oh, you said you got ready early—did it take you a bit or was it pretty quick?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Got it—so you started at six. How long did it take you to get ready?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "arrived at 6 at the depot"
+      },
+      {
+        "turn_id": 40,
+        "utterance": "and then I had to check bus number"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "No, I didn't do"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "So I start working at"
+      },
+      {
+        "turn_id": 46,
+        "utterance": "6 o'clock."
+      },
+      {
+        "turn_id": 48,
+        "utterance": "Well, when I arrived at 6:00 I had to"
+      }
+    ],
+    "where": [
+      "depot in Dehemi",
+      "depot",
+      "workplace",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "06:00",
+      "6 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "bus schedule",
+      "work uniform",
+      "work bag"
+    ],
+    "with_whom": []
+  },
+  "event5": {
+    "event_type": "work",
+    "event_label": "conducting a security check",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus security",
+      "bus 142"
+    ],
+    "description": "performed a security check on the bus",
+    "agent_turn": [
+      {
+        "turn_id": 49,
+        "utterance": "Oh, you had to do something at six—did you do anything else in the morning after that?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "Oh, a security check sounds important—what exactly did you do there?"
+      },
+      {
+        "turn_id": 53,
+        "utterance": "That sounds like it took a little time—when did you actually start the security check on bus 142?"
+      },
+      {
+        "turn_id": 55,
+        "utterance": "So you mentioned you did the check with Dennis—what time did you start on bus 142?"
+      },
+      {
+        "turn_id": 57,
+        "utterance": "Oh, you worked with Dennis—was that a quick check or did it take a while?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 50,
+        "utterance": "do a security check on the bus."
+      },
+      {
+        "turn_id": 52,
+        "utterance": "on bus 142."
+      },
+      {
+        "turn_id": 54,
+        "utterance": "with Dennis."
+      },
+      {
+        "turn_id": 56,
+        "utterance": "Dennis is the mechanic."
+      },
+      {
+        "turn_id": 58,
+        "utterance": "After that,"
+      }
+    ],
+    "where": [
+      "bus 142 depot in Dehemi",
+      "bus depot",
+      "workplace",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "security tools",
+      "checklist"
+    ],
+    "with_whom": [
+      "mechanic Dennis"
+    ]
+  },
+  "event6": {
+    "event_type": "work",
+    "event_label": "taking bus 24",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "bus route 24",
+      "passenger safety",
+      "route planning"
+    ],
+    "description": "started driving bus 24 for his shift",
+    "agent_turn": [
+      {
+        "turn_id": 63,
+        "utterance": "Ah, about what you were doing in the morning—you mentioned starting on bus 142, so was that your main focus right after waking up?"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "Oh, you switched to bus 24—that sounds different. At what time did you start there?"
+      },
+      {
+        "turn_id": 67,
+        "utterance": "So you’re talking about bus 24 now—did you clock in right when you got to the depot, or was there anything before you started?"
+      },
+      {
+        "turn_id": 69,
+        "utterance": "Oh, bus 24—how long did it take you to get to the depot from home this morning?"
+      },
+      {
+        "turn_id": 71,
+        "utterance": "Oh, bus 24—how long did it take you to get to the depot from home this morning?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 64,
+        "utterance": "number 24\n a"
+      },
+      {
+        "turn_id": 66,
+        "utterance": "Uses?\n Number one."
+      },
+      {
+        "turn_id": 68,
+        "utterance": "I did my first shift"
+      },
+      {
+        "turn_id": 70,
+        "utterance": "until 8.30pm"
+      },
+      {
+        "turn_id": 72,
+        "utterance": "and then I had a break."
+      }
+    ],
+    "where": [
+      "bus 24 route in Dehemi",
+      "bus route 24",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bus 24",
+      "driver’s license",
+      "bus keys",
+      "GPS/navigation system",
+      "bus radio"
+    ],
+    "with_whom": []
+  },
+  "event7": {
+    "event_type": "leisure",
+    "event_label": "taking a break",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "took a break after his shift before heading home",
+    "agent_turn": [
+      {
+        "turn_id": 73,
+        "utterance": "So you mentioned your shift ended at 8:30—did you do anything else in the morning before that?"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "Got it—so you didn’t head straight home after work?"
+      },
+      {
+        "turn_id": 77,
+        "utterance": "Oh, you didn’t head home right after your shift?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 74,
+        "utterance": "So I didn't go home yet."
+      },
+      {
+        "turn_id": 76,
+        "utterance": "my first shift."
+      },
+      {
+        "turn_id": 78,
+        "utterance": "No, I had a break."
+      }
+    ],
+    "where": [
+      "bus 24 route in Dehemi",
+      "bus route 24",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "16:30",
+      "half past four",
+      "4 o'clock",
+      "late in the afternoon",
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee while discussing the best drivers",
+    "agent_turn": [
+      {
+        "turn_id": 79,
+        "utterance": "So you took a break after your shift—what else did you do that morning?"
+      },
+      {
+        "turn_id": 81,
+        "utterance": "That sounds like a nice way to unwind. What time did you start drinking coffee?"
+      },
+      {
+        "turn_id": 83,
+        "utterance": "Oh, you mentioned coffee—did you grab it right when you sat down, or did you wait a bit?"
+      },
+      {
+        "turn_id": 85,
+        "utterance": "That coffee looked strong—how long did it take you to finish it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 80,
+        "utterance": "In the canteen, I drank coffee with"
+      },
+      {
+        "turn_id": 82,
+        "utterance": "other best drivers."
+      },
+      {
+        "turn_id": 84,
+        "utterance": "We had coffee at 8:30."
+      },
+      {
+        "turn_id": 86,
+        "utterance": "Well, the break was hard."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot in Dehemi",
+      "canteen",
+      "bus depot",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "mug",
+      "coffee pot"
+    ],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event9": {
+    "event_type": "personal_care",
+    "event_label": "sleeping",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "slept for an hour",
+    "agent_turn": [
+      {
+        "turn_id": 87,
+        "utterance": "Oh, that break sounds a bit intense—did you do anything else in the morning besides that?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 88,
+        "utterance": "an hour"
+      }
+    ],
+    "where": [
+      "bedroom of his house in Dehemi",
+      "bedroom",
+      "his house",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "05:00",
+      "5 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "bed"
+    ],
+    "with_whom": []
+  },
+  "event10": {
+    "event_type": "meal",
+    "event_label": "having a cheese sandwich",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "cheese sandwich"
+    ],
+    "description": "ate a cheese sandwich",
+    "agent_turn": [
+      {
+        "turn_id": 89,
+        "utterance": "So, you had that coffee and the break—did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 91,
+        "utterance": "Oh, you had a TC too?"
+      },
+      {
+        "turn_id": 93,
+        "utterance": "Oh, you had a TC too?"
+      },
+      {
+        "turn_id": 95,
+        "utterance": "Oh, you had a cheese sandwich instead?"
+      },
+      {
+        "turn_id": 97,
+        "utterance": "Ah, a cheese sandwich instead—must’ve been a quick break then?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 90,
+        "utterance": "I also had a TC"
+      },
+      {
+        "turn_id": 92,
+        "utterance": "I had a"
+      },
+      {
+        "turn_id": 94,
+        "utterance": "Not really, I had a cheese sandwich."
+      },
+      {
+        "turn_id": 96,
+        "utterance": "page."
+      },
+      {
+        "turn_id": 98,
+        "utterance": "And then at 9 o'clock I did my second shift."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot in Dehemi",
+      "canteen",
+      "bus depot",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "plate",
+      "knife",
+      "fork"
+    ],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event11": {
+    "event_type": "work",
+    "event_label": "driving the bus",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "lost item of a child"
+    ],
+    "description": "drove the bus while a young child boarded and cried because he had lost something",
+    "agent_turn": [
+      {
+        "turn_id": 101,
+        "utterance": "Oh, right—you said you did something before the sandwich. What did you have on your plate before that?"
+      },
+      {
+        "turn_id": 103,
+        "utterance": "Oh, driving the bus sounds like it was a big part of your morning. That’s the shift before the sandwich, right?"
+      },
+      {
+        "turn_id": 105,
+        "utterance": "So you were driving the bus before the sandwich?"
+      },
+      {
+        "turn_id": 107,
+        "utterance": "Oh, so you were driving the bus when that little one came on?"
+      },
+      {
+        "turn_id": 109,
+        "utterance": "That was a quick shift, huh?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 102,
+        "utterance": "I was driving the bus, there was a"
+      },
+      {
+        "turn_id": 104,
+        "utterance": "came in the bus crying"
+      },
+      {
+        "turn_id": 106,
+        "utterance": "about five years old, I think."
+      },
+      {
+        "turn_id": 108,
+        "utterance": "Yes."
+      },
+      {
+        "turn_id": 110,
+        "utterance": "was crying he lost his"
+      }
+    ],
+    "where": [
+      "bus route 24 in Dehemi",
+      "bus route 24",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "07:30",
+      "half past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 60,
+    "with_what": [
+      "bus",
+      "bus steering wheel",
+      "bus horn",
+      "bus microphone"
+    ],
+    "with_whom": [
+      "young child (around five years old)"
+    ]
+  },
+  "event12": {
+    "event_type": "meal",
+    "event_label": "drinking water",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "water"
+    ],
+    "description": "had water to drink while calming the crying child",
+    "agent_turn": [
+      {
+        "turn_id": 111,
+        "utterance": "Oh, before we wrap up, did you do anything else in the morning?"
+      },
+      {
+        "turn_id": 113,
+        "utterance": "Oh, you mentioned water—was that right after the little one came on?"
+      },
+      {
+        "turn_id": 115,
+        "utterance": "Oh, you mentioned drinking water—who were you with then?"
+      },
+      {
+        "turn_id": 117,
+        "utterance": "Got it—so when did you actually start drinking that water?"
+      },
+      {
+        "turn_id": 119,
+        "utterance": "Oh, so you were alone when you drank it?"
+      },
+      {
+        "turn_id": 121,
+        "utterance": "You were alone in the room then?"
+      },
+      {
+        "turn_id": 123,
+        "utterance": "Oh, so you drank it right after you got to the room?"
+      },
+      {
+        "turn_id": 125,
+        "utterance": "Oh, you didn’t drink it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 112,
+        "utterance": "water."
+      },
+      {
+        "turn_id": 114,
+        "utterance": "Well,"
+      },
+      {
+        "turn_id": 116,
+        "utterance": "It was halfway my second shift."
+      },
+      {
+        "turn_id": 118,
+        "utterance": "with me."
+      },
+      {
+        "turn_id": 120,
+        "utterance": "room"
+      },
+      {
+        "turn_id": 122,
+        "utterance": "arrived."
+      },
+      {
+        "turn_id": 124,
+        "utterance": "No, I didn't drink."
+      },
+      {
+        "turn_id": 126,
+        "utterance": "in the bus with the crying boy"
+      }
+    ],
+    "where": [
+      "bus 24 on route in Dehemi",
+      "bus 24",
+      "bus route",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "bottle"
+    ],
+    "with_whom": [
+      "young child (around five years old)"
+    ]
+  },
+  "event13": {
+    "event_type": "meal",
+    "event_label": "drinking coffee",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "drank coffee while at the canteen",
+    "agent_turn": [
+      {
+        "turn_id": 129,
+        "utterance": "You didn’t drink it at all?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 130,
+        "utterance": "Just coffee in the morning."
+      }
+    ],
+    "where": [
+      "canteen at the bus depot in Dehemi",
+      "canteen",
+      "bus depot",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "08:30",
+      "half past eight",
+      "8 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "mug",
+      "coffee cup"
+    ],
+    "with_whom": [
+      "other bus drivers"
+    ]
+  },
+  "event14": {
+    "event_type": "special",
+    "event_label": "reunion between mother and boy",
+    "who": [
+      "Kofi"
+    ],
+    "what": [
+      "reunion",
+      "emotional moment"
+    ],
+    "description": "facilitated the reunion between the mother and the young child",
+    "agent_turn": [
+      {
+        "turn_id": 133,
+        "utterance": "That’s interesting—coffee only?"
+      },
+      {
+        "turn_id": 135,
+        "utterance": "Ah, that sounds emotional—what happened during their reunion?"
+      },
+      {
+        "turn_id": 137,
+        "utterance": "That must’ve been quite a moment. How long did it take for them to reunite?"
+      },
+      {
+        "turn_id": 139,
+        "utterance": "Oh, so you started before noon then?"
+      },
+      {
+        "turn_id": 141,
+        "utterance": "Ah, so their reunion happened in the afternoon then?"
+      },
+      {
+        "turn_id": 143,
+        "utterance": "Oh, they must’ve had a special way to make that happen so smoothly! What did you use for it, like tools, devices, or a vehicle?"
+      },
+      {
+        "turn_id": 145,
+        "utterance": "Oh, so the reunion happened right at noon?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 134,
+        "utterance": "After the mother and the boy got reunited, I continued"
+      },
+      {
+        "turn_id": 136,
+        "utterance": "my round."
+      },
+      {
+        "turn_id": 138,
+        "utterance": "Until 12."
+      },
+      {
+        "turn_id": 140,
+        "utterance": "I finished."
+      },
+      {
+        "turn_id": 142,
+        "utterance": "at 12:30"
+      },
+      {
+        "turn_id": 144,
+        "utterance": "happened at noon"
+      },
+      {
+        "turn_id": 146,
+        "utterance": "Yes."
+      }
+    ],
+    "where": [
+      "bus 24 on route in Dehemi",
+      "bus route 24",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "12:00",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "mobile phone",
+      "communication app"
+    ],
+    "with_whom": [
+      "mother",
+      "young child (around five years old)"
+    ]
+  },
+  "event15": {
+    "event_type": "work",
+    "event_label": "starting second shift",
+    "who": [
+      "Kofi"
+    ],
+    "what": [],
+    "description": "clocked in for the second shift at the depot",
+    "agent_turn": [
+      {
+        "turn_id": 149,
+        "utterance": "Oh, so you wrapped up right after noon—nice! What did you do in the afternoon?"
+      },
+      {
+        "turn_id": 151,
+        "utterance": "Oh, second shift—sounds like a whole new story! What did it involve?"
+      },
+      {
+        "turn_id": 153,
+        "utterance": "Oh, you had lunch during your shift—what kind of food did you get?"
+      },
+      {
+        "turn_id": 155,
+        "utterance": "Oh, you mentioned a second shift—how long after noon did you clock in?"
+      },
+      {
+        "turn_id": 157,
+        "utterance": "Got it—so you started second shift after lunch, right?"
+      },
+      {
+        "turn_id": 159,
+        "utterance": "Oh, you took those pictures after starting second shift—how long did it take?"
+      },
+      {
+        "turn_id": 161,
+        "utterance": "Oh, you only took one picture?"
+      },
+      {
+        "turn_id": 163,
+        "utterance": "Oh, so you didn’t take that photo during second shift—what did you use to start your shift then?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 150,
+        "utterance": "This is my second shift."
+      },
+      {
+        "turn_id": 152,
+        "utterance": "shift I had lunch"
+      },
+      {
+        "turn_id": 154,
+        "utterance": "and the depot."
+      },
+      {
+        "turn_id": 156,
+        "utterance": "And Dennis sat with me during lunch."
+      },
+      {
+        "turn_id": 158,
+        "utterance": "These are the pictures of the day"
+      },
+      {
+        "turn_id": 160,
+        "utterance": "No, the pictures, one picture"
+      },
+      {
+        "turn_id": 162,
+        "utterance": "year is from before."
+      },
+      {
+        "turn_id": 164,
+        "utterance": "and the other one is from after"
+      }
+    ],
+    "where": [
+      "bus 142 depot in Dehemi",
+      "bus depot",
+      "workplace",
+      "Dehemi",
+      "Ghana",
+      "Africa"
+    ],
+    "when": [
+      "afternoon"
+    ],
+    "how_long": null,
+    "with_what": [
+      "depot clock-in system",
+      "work schedule"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "kofi",
+      "name": "Kofi",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event9",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event10",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event11",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event12",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event13",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event14",
+          "field": "who",
+          "mention": "Kofi"
+        },
+        {
+          "event": "event15",
+          "field": "who",
+          "mention": "Kofi"
+        }
+      ]
+    },
+    {
+      "entity_id": "kofi_s_wife",
+      "name": "Kofi's wife",
+      "type": "person",
+      "description": "Kofi's spouse",
+      "mentions": [
+        {
+          "event": "event2",
+          "field": "with_whom",
+          "mention": "his wife"
+        }
+      ]
+    },
+    {
+      "entity_id": "dennis",
+      "name": "Dennis",
+      "type": "person",
+      "description": "Kofi's colleague (mechanic)",
+      "mentions": [
+        {
+          "event": "event5",
+          "field": "with_whom",
+          "mention": "mechanic Dennis"
+        }
+      ]
+    },
+    {
+      "entity_id": "bus_drivers",
+      "name": "Bus Drivers",
+      "type": "group",
+      "description": "Other colleagues of Kofi (bus drivers)",
+      "mentions": [
+        {
+          "event": "event8",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        },
+        {
+          "event": "event10",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        },
+        {
+          "event": "event13",
+          "field": "with_whom",
+          "mention": "other bus drivers"
+        }
+      ]
+    },
+    {
+      "entity_id": "young_child",
+      "name": "Young Child",
+      "type": "animal",
+      "description": "A child around five years old (likely unrelated to Kofi, but mentioned in context)",
+      "mentions": [
+        {
+          "event": "event11",
+          "field": "with_whom",
+          "mention": "young child (around five years old)"
+        },
+        {
+          "event": "event12",
+          "field": "with_whom",
+          "mention": "young child (around five years old)"
+        },
+        {
+          "event": "event14",
+          "field": "with_whom",
+          "mention": "young child (around five years old)"
+        }
+      ]
+    },
+    {
+      "entity_id": "kofi_s_mother",
+      "name": "Kofi's Mother",
+      "type": "person",
+      "description": "Kofi's mother",
+      "mentions": [
+        {
+          "event": "event14",
+          "field": "with_whom",
+          "mention": "mother"
+        }
+      ]
+    }
+  ]
+}

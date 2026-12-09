@@ -1,0 +1,719 @@
+{
+  "event1": {
+    "event_type": "personal_care",
+    "event_label": "waking up",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "woke up immediately and prepared to go for a walk with her dog",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 9,
+        "utterance": "Oh, waking up sounds interesting—what was that like?"
+      },
+      {
+        "turn_id": 11,
+        "utterance": "Oh, you dressed right away—did you have coffee or tea first?"
+      },
+      {
+        "turn_id": 13,
+        "utterance": "Oh, you dressed right away—did you use anything special to wake up?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 and dressed"
+      },
+      {
+        "turn_id": 10,
+        "utterance": "immediately."
+      },
+      {
+        "turn_id": 12,
+        "utterance": "No, before coffee we went"
+      },
+      {
+        "turn_id": 14,
+        "utterance": "for a walk with my dog"
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": null,
+    "with_what": [
+      "clothing"
+    ],
+    "with_whom": []
+  },
+  "event2": {
+    "event_type": "personal_care",
+    "event_label": "getting dressed",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "clothes"
+    ],
+    "description": "put on clothes",
+    "agent_turn": [
+      {
+        "turn_id": 7,
+        "utterance": "Nice to meet you, Marike! I'd love to hear about your day. Let's start at the beginning. What time did you wake up, and what did you do afterwards?"
+      },
+      {
+        "turn_id": 15,
+        "utterance": "Oh, you dressed right away—let’s talk a bit more about that. How long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 8,
+        "utterance": "I woke up at 7 and dressed"
+      },
+      {
+        "turn_id": 16,
+        "utterance": "max around the"
+      }
+    ],
+    "where": [
+      "bedroom of her house",
+      "bedroom",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:00",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 10,
+    "with_what": [
+      "wardrobe",
+      "dressing table",
+      "mirror"
+    ],
+    "with_whom": []
+  },
+  "event3": {
+    "event_type": "pet_care",
+    "event_label": "walking the dog",
+    "who": [
+      "Marike"
+    ],
+    "what": [],
+    "description": "took the dog for a walk around the neighborhood",
+    "agent_turn": [
+      {
+        "turn_id": 23,
+        "utterance": "Oh, Max looks like he was having a blast—did you do anything specific with him in the afternoon?"
+      },
+      {
+        "turn_id": 25,
+        "utterance": "Oh, that sounds like a nice break! Let’s talk a bit more about walking the dog—what did it involve?"
+      },
+      {
+        "turn_id": 27,
+        "utterance": "Oh, Max seems to have loved every step—what did you do with him during that walk?"
+      },
+      {
+        "turn_id": 29,
+        "utterance": "Oh, Max looks like he had plenty of energy—how long did it take to walk him around?"
+      },
+      {
+        "turn_id": 31,
+        "utterance": "Oh, Max looks so happy—where were you walking him?"
+      },
+      {
+        "turn_id": 33,
+        "utterance": "Oh, Max looks like he’s still fresh—what time did you start walking him?"
+      },
+      {
+        "turn_id": 35,
+        "utterance": "Oh, Max looks like he’s still fresh—when did you begin walking him?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 24,
+        "utterance": "After our walk with the dog, we had"
+      },
+      {
+        "turn_id": 26,
+        "utterance": "breakfast."
+      },
+      {
+        "turn_id": 28,
+        "utterance": "We just walked around the walk and"
+      },
+      {
+        "turn_id": 30,
+        "utterance": "I came back.\n It was pretty quick.\n 20 minutes."
+      },
+      {
+        "turn_id": 32,
+        "utterance": "I was walking him"
+      },
+      {
+        "turn_id": 34,
+        "utterance": "in my neighborhood."
+      },
+      {
+        "turn_id": 36,
+        "utterance": "Well, around 10 past 7 we started"
+      }
+    ],
+    "where": [
+      "her neighborhood in Amsterdam",
+      "neighborhood",
+      "Amsterdam Noord or Zuid (inferred from typical dog-walking areas in Amsterdam)",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "07:10",
+      "ten past seven",
+      "7 o'clock",
+      "early in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "dog leash"
+    ],
+    "with_whom": [
+      "her dog Max"
+    ]
+  },
+  "event4": {
+    "event_type": "sport",
+    "event_label": "walking with dog",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "ball"
+    ],
+    "description": "took the dog for a walk in the park and played fetch with a ball",
+    "agent_turn": [
+      {
+        "turn_id": 37,
+        "utterance": "Oh, Max looks so happy—did you do anything else in the afternoon?"
+      },
+      {
+        "turn_id": 39,
+        "utterance": "Oh, Max looks like he’s still full of energy—let’s talk a bit more about walking. How long did it take?"
+      },
+      {
+        "turn_id": 41,
+        "utterance": "Oh, Max looks like he’s enjoying the breeze—where were you for the walk?"
+      },
+      {
+        "turn_id": 43,
+        "utterance": "Oh, Max seems to be wagging his tail pretty hard—what did you do during that walk?"
+      },
+      {
+        "turn_id": 45,
+        "utterance": "Max sure has a lot of space to run—where were you for that walk?"
+      },
+      {
+        "turn_id": 47,
+        "utterance": "Oh, you went to the park—how long did it take? Max looks like he’s still full of energy from it."
+      },
+      {
+        "turn_id": 49,
+        "utterance": "Oh, you threw a ball—what else did that walk involve?"
+      },
+      {
+        "turn_id": 51,
+        "utterance": "You went to the park—what time did you head out? Max still looks ready to keep going."
+      },
+      {
+        "turn_id": 53,
+        "utterance": "Ooooh, \"half\" sounds like a fun time to start—did you mean half past something?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 38,
+        "utterance": "walking."
+      },
+      {
+        "turn_id": 40,
+        "utterance": "Yeah, after I had my first coffee, I checked"
+      },
+      {
+        "turn_id": 42,
+        "utterance": "my emails in my"
+      },
+      {
+        "turn_id": 44,
+        "utterance": "Nothing."
+      },
+      {
+        "turn_id": 46,
+        "utterance": "You know what? In the afternoon, we actually went to the park"
+      },
+      {
+        "turn_id": 48,
+        "utterance": "I threw a ball\n there"
+      },
+      {
+        "turn_id": 50,
+        "utterance": "at him"
+      },
+      {
+        "turn_id": 52,
+        "utterance": "We had a we had ads for that walk at half"
+      },
+      {
+        "turn_id": 54,
+        "utterance": "12."
+      }
+    ],
+    "where": [
+      "Vondelpark or another large park in Amsterdam (inferred from context of park visit and dog activity)",
+      "park",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "12:30",
+      "half past twelve",
+      "12 o'clock",
+      "around noon",
+      "midday"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "dog leash",
+      "ball"
+    ],
+    "with_whom": [
+      "her dog Max"
+    ]
+  },
+  "event5": {
+    "event_type": "study",
+    "event_label": "translating a chapter of a novel",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "Spanish text",
+      "Dutch translation"
+    ],
+    "description": "translated a chapter from Spanish to Dutch",
+    "agent_turn": [
+      {
+        "turn_id": 55,
+        "utterance": "Oh, and did you do anything else in the afternoon? That ball throw looked like it could use a follow-up."
+      },
+      {
+        "turn_id": 57,
+        "utterance": "That sounds like a big task—did you have a cozy spot set up for it?"
+      },
+      {
+        "turn_id": 59,
+        "utterance": "Oh, that sounds like a big task—where were you working on the translation?"
+      },
+      {
+        "turn_id": 61,
+        "utterance": "Oh, and when did you start on that chapter?"
+      },
+      {
+        "turn_id": 63,
+        "utterance": "Oh, and how long did it take you to finish that chapter?"
+      },
+      {
+        "turn_id": 65,
+        "utterance": "Oh, and what did you use for it, like tools or devices? I bet your office has some cool gadgets."
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 56,
+        "utterance": "Yeah, I translated a chapter of the novel I'm working on."
+      },
+      {
+        "turn_id": 58,
+        "utterance": "translate from Spanish to Dutch."
+      },
+      {
+        "turn_id": 60,
+        "utterance": "I was just working on it at home in my office."
+      },
+      {
+        "turn_id": 62,
+        "utterance": "I started around"
+      },
+      {
+        "turn_id": 64,
+        "utterance": "20 past 10."
+      },
+      {
+        "turn_id": 66,
+        "utterance": "I just use my computer."
+      }
+    ],
+    "where": [
+      "her office at home",
+      "office",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "10:40",
+      "twenty to eleven",
+      "11 o'clock",
+      "in the morning",
+      "morning"
+    ],
+    "how_long": 20,
+    "with_what": [
+      "computer"
+    ],
+    "with_whom": []
+  },
+  "event6": {
+    "event_type": "social",
+    "event_label": "visiting",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "coffee"
+    ],
+    "description": "received Joke and had coffee together while Max was present",
+    "agent_turn": [
+      {
+        "turn_id": 71,
+        "utterance": "Joke came over, right?"
+      },
+      {
+        "turn_id": 73,
+        "utterance": "Oh, Joke came over?"
+      },
+      {
+        "turn_id": 75,
+        "utterance": "Oh, that sounds cozy! What did you two do together while Joke was there?"
+      },
+      {
+        "turn_id": 77,
+        "utterance": "Oh, how long did it take for Joke to visit?"
+      },
+      {
+        "turn_id": 79,
+        "utterance": "Oh, you had coffee together—did you start right when Joke arrived?"
+      },
+      {
+        "turn_id": 81,
+        "utterance": "Oh, you had coffee with Joke—what time did you start then?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 72,
+        "utterance": "visited me to"
+      },
+      {
+        "turn_id": 74,
+        "utterance": "turn me my dish."
+      },
+      {
+        "turn_id": 76,
+        "utterance": "Yeah, for a coffee."
+      },
+      {
+        "turn_id": 78,
+        "utterance": "We had a coffee for like half an hour."
+      },
+      {
+        "turn_id": 80,
+        "utterance": "our dog"
+      },
+      {
+        "turn_id": 82,
+        "utterance": "my dog Max"
+      }
+    ],
+    "where": [
+      "living room of her house",
+      "living room",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "19:00",
+      "7 o'clock",
+      "in the evening",
+      "evening"
+    ],
+    "how_long": 30,
+    "with_what": [
+      "coffee machine",
+      "cups",
+      "sugar",
+      "spoons"
+    ],
+    "with_whom": [
+      "friend Joke"
+    ]
+  },
+  "event7": {
+    "event_type": "special",
+    "event_label": "receiving first prints of book",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "first prints of her book",
+      "box"
+    ],
+    "description": "received the first prints of her book in a box delivered by the postman and celebrated the arrival",
+    "agent_turn": [
+      {
+        "turn_id": 85,
+        "utterance": "Ah, Max was there too—what did you do after that?"
+      },
+      {
+        "turn_id": 87,
+        "utterance": "Oh, first prints of your book—how exciting! What did you use for it, like tools or a vehicle?"
+      },
+      {
+        "turn_id": 89,
+        "utterance": "Ah, the box must have been heavy—when did you start opening it?"
+      },
+      {
+        "turn_id": 91,
+        "utterance": "Wow, a whole box—did it take you long to finish opening it?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 86,
+        "utterance": "In the evening actually the first prints of my book arrived."
+      },
+      {
+        "turn_id": 88,
+        "utterance": "Postman brought them in a box."
+      },
+      {
+        "turn_id": 90,
+        "utterance": "I started opening it around 2:00"
+      },
+      {
+        "turn_id": 92,
+        "utterance": "Opening was quick but celebration took 15 minutes"
+      }
+    ],
+    "where": [
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "14:00",
+      "2 o'clock",
+      "early in the afternoon",
+      "afternoon"
+    ],
+    "how_long": 15,
+    "with_what": [
+      "box",
+      "scissors",
+      "unpacking tools (e.g., knife or scissors if used)"
+    ],
+    "with_whom": []
+  },
+  "event8": {
+    "event_type": "leisure",
+    "event_label": "enjoying coffee and chocolates",
+    "who": [
+      "Marike"
+    ],
+    "what": [
+      "coffee",
+      "chocolates"
+    ],
+    "description": "sipped coffee and ate chocolates while relaxing",
+    "agent_turn": [
+      {
+        "turn_id": 93,
+        "utterance": "Oh, that sounds like a fun evening—did you do anything else in the evening?"
+      },
+      {
+        "turn_id": 95,
+        "utterance": "That sounds like a cozy way to wind down—let’s talk a bit more about enjoying coffee and chocolates. At what time did you start?"
+      },
+      {
+        "turn_id": 97,
+        "utterance": "Oh, you cooked first?"
+      },
+      {
+        "turn_id": 99,
+        "utterance": "Oh, I love a good chicken curry—where were you enjoying your coffee and chocolates afterward?"
+      },
+      {
+        "turn_id": 101,
+        "utterance": "So you spent the whole time just relaxing with coffee and chocolates?"
+      },
+      {
+        "turn_id": 103,
+        "utterance": "Oh, you had some time to savor that coffee and chocolates—how long did it take?"
+      }
+    ],
+    "human_turn": [
+      {
+        "turn_id": 94,
+        "utterance": "with coffee and chocolates."
+      },
+      {
+        "turn_id": 96,
+        "utterance": "Yeah, we cooked so"
+      },
+      {
+        "turn_id": 98,
+        "utterance": "together with Eric a chicken curry."
+      },
+      {
+        "turn_id": 100,
+        "utterance": "I enjoyed all of them in my kitchen at home."
+      },
+      {
+        "turn_id": 102,
+        "utterance": "I also worked before the dinner."
+      },
+      {
+        "turn_id": 104,
+        "utterance": "I will continue translating my book."
+      }
+    ],
+    "where": [
+      "kitchen of her house",
+      "kitchen",
+      "her house",
+      "Amsterdam",
+      "Netherlands",
+      "Europe"
+    ],
+    "when": [
+      "evening"
+    ],
+    "how_long": null,
+    "with_what": [
+      "mug",
+      "chocolate bar",
+      "kitchen table"
+    ],
+    "with_whom": []
+  },
+  "coreference_chains": [
+    {
+      "entity_id": "marike",
+      "name": "Marike",
+      "type": "person",
+      "description": "the narrator",
+      "mentions": [
+        {
+          "event": "event1",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event2",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event3",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event4",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event5",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event6",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event7",
+          "field": "who",
+          "mention": "Marike"
+        },
+        {
+          "event": "event8",
+          "field": "who",
+          "mention": "Marike"
+        }
+      ]
+    },
+    {
+      "entity_id": "max",
+      "name": "Max",
+      "type": "animal",
+      "description": "Marike's dog",
+      "mentions": [
+        {
+          "event": "event3",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        },
+        {
+          "event": "event4",
+          "field": "with_whom",
+          "mention": "her dog Max"
+        }
+      ]
+    },
+    {
+      "entity_id": "joke",
+      "name": "Joke",
+      "type": "person",
+      "description": "Marike's friend",
+      "mentions": [
+        {
+          "event": "event6",
+          "field": "with_whom",
+          "mention": "friend Joke"
+        }
+      ]
+    }
+  ]
+}
