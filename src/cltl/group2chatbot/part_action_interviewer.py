@@ -1,37 +1,55 @@
-"""A partly scripted conversational agent that asks a user about their day, by part of the day.
+"""A hybrid task-oriented conversational agent that reconstructs a user's
+day through a general-to-specific interviewing strategy.
 
-Per part of the day (morning, afternoon, evening):
- 1-  The agent asks what the user did in that <part>
- 2- The slot LLM (llama.cpp) lists the separate actions in the answer, in temporal order.
- 3- The agent goes through that list one action at a time: it asks the follow-up questions for the slots that are still
-    unknown (with whom, what, with what, where, when, for how long). If the user mentions a photo of the action, the
-    agent asks what is on it, as in the original interviewer.
-    
-    ---- LATER ADAPT TO GET THE INFORMATION FROM THE VLM AND CONNECT THAT INFO, NOT ONLY ASK TO DESCRIBE EVERYTHING----------------
-    
-    
- 4-  When the list is empty, the agent asks "Did you do anything else in the <part>?". If the user says yes, the new
-    actions are added to the list and the agent goes through them. If the user says no, it moves to the next part.
+Dialogue flow:
+1. Collect the user's name, pronouns and place of residence.
+2. Ask about each part of the day (morning, afternoon and evening).
+3. Extract and classify distinct activities from the user's answer
+   in chronological order.
+4. Assess the status of each slot for the current activity:
+   - mentioned: explicitly addressed by the user;
+   - inferred: reasonably derivable from available information;
+   - missing: relevant but not yet known;
+   - irrelevant: not applicable to the activity.
+5. Ask follow-up questions only for missing slots, prioritised
+   according to the activity category.
+6. Reassess slot statuses after each answer, allowing new information
+   and inferences to reduce unnecessary questions.
+   Each slot is asked at most twice.
+7. Save the completed event and continue with the next activity.
+8. Ask whether any additional activities took place before moving
+   to the next part of the day.
 
-For the task of slot filling and the one of responding, two differebt LLMs are used: 
- - the slot LLM (e.g. Qwen2.5-7B) lists the actions and fills the slots, always with temperature 0 and a JSON schema;
- - the writer LLM (Ministral 3B Instruct) only phrases the replies. The scripted policy decides WHAT to say (the
-   instruction, e.g. "ask: Who were you with?"), the writer says it in a warm and personal way with a short reaction to
-   the last answer. If the writer fails or leaves out the question, the scripted question is used.
-   
-   
+Multimodal interaction:
+The agent can use visual observations from uploaded images to
+identify potential activities and generate contextual questions.
+Visual observations are distinguished from user-confirmed information.
+The agent also supports user-provided descriptions of photographs.
 
-Start two llama.cpp servers:
+LLM architecture:
+- The slot LLM handles activity extraction, classification, slot
+  assessment, inference, event extraction and coreference resolution.
+  It uses temperature 0 and structured JSON schemas.
+- The writer LLM generates natural and context-aware responses
+  based on instructions from the scripted dialogue policy.
+  Scripted responses are used as a fallback.
 
-    llama-server -hf Qwen/Qwen2.5-7B-Instruct-GGUF:Q4_K_M --port 8081 -c 4096
-    llama-server -hf mistralai/Ministral-3-3B-Instruct-2512-GGUF --port 8080 -c 2048
+Output:
+Events are saved incrementally as structured JSON. Coreference
+chains are added when the conversation finishes.
 
-!! run the agent from the root of the project:
+Run from the project root:
 
     python -m src.cltl.group2chatbot.part_action_interviewer
 
-Type 'stop' at any moment to end the conversation and save the day. Use --plain to run without the writer LLM.
+Both LLM clients currently default to http://localhost:8082/v1.
+Alternative endpoints can be specified using --url and --writer-url.
+
+Use --plain to disable the writer LLM.
+Type 'stop' at any time to finish the conversation and save the day.
 """
+
+
 import argparse
 import glob
 import json
@@ -53,17 +71,18 @@ OUTPUT_FOLDER = os.path.join(PROJECT_ROOT, "data", "collected_days")
 
 STOP_WORDS = {"stop", "quit", "exit", "bye", "goodbye", "done", "end", "finish", "finished", "the end",
               "that's all", "that is all", "enough", "stop please", "please stop", "i want to stop"}
-#The answer to "Did you do anything else in the ...?" that means no
+
+# The answer to "Did you do anything else in the ...?" that means no
 NO_ANSWER = re.compile(r"(no|nope|nah|not really|nothing( else)?|that'?s (all|it)|i don'?t think so)( thanks| thank you)?")
 
 PARTS_OF_THE_DAY = ["morning", "afternoon", "evening"]
 
-# The slots the agent asks for when the user did not mention them, in the order of asking
+# Slots assessed for each activity, question order is determined by SLOT_PRIORITY
 SLOT_ORDER = ["with_whom", "what", "with_what", "where", "start_time", "how_long"]
 LIST_SLOTS = ["what", "with_what", "with_whom", "where"]
 NOT_OTHERS = {"alone", "nobody", "no one", "none", "myself", "herself", "himself", "themselves", "themself", "self"}
 
-# Slot priority per activity category (1 = highest, 6 = lowest)
+# slot priority per activity category (1 = highest, 6 = lowest)
 SLOT_PRIORITY = {
     "waking_up": {
         "start_time": 1,
@@ -193,15 +212,6 @@ QUESTIONS = {
     "how_long": "How long did it take?",
 }
 
-SLOT_KEYWORDS = {
-    "with_whom": ["who", "with whom", "alone", "anyone", "company"],
-    "what": ["what"],
-    "with_what": ["use", "tool", "device", "vehicle"],
-    "where": ["where", "place", "location"],
-    "start_time": ["time", "when", "start"],
-    "how_long": ["how long", "take", "minutes", "hours", "duration"],
-}
-
 
 NUMBER_WORDS = ["twelve", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven"]
 MINUTE_WORDS = {5: "five", 10: "ten", 15: "quarter", 20: "twenty", 25: "twenty-five", 30: "half"}
@@ -246,17 +256,6 @@ def make_when(start_time):
             break
     return when
 
-# A name after e.g. 'my name is', anywhere in the answer: the phrase is matched in any case, the name has capitals
-NAME_PATTERN = re.compile(r"\b(?i:my name is|i am|i'm|this is|call me|it's|it is)\s+([A-Z][\w'-]*(?:\s+[A-Z][\w'-]*)?)")
-
-def parse_name(text):
-    """The name in an answer such as 'Henk', 'My name is Henk' or 'Hi! I'm Henk, nice to meet you.'. Without such a
-    phrase, the first words of the answer are taken."""
-    match = NAME_PATTERN.search(text)
-    if match:
-        return match.group(1)
-    return " ".join(re.findall(r"[\w'-]+", text)[:3]) or "the user"
-
 
 ## EXAMPLES
 def load_example_days(folder):
@@ -297,7 +296,7 @@ def get_example_prompts(days, nr_of_examples=3):
 
 ## LLM helpers
 def get_slot_schema(event_types):
-    """JSON schema for the answer of the slot LLM, null means that the user did not say anything about the slot."""
+    """JSON schema for event extraction, with null for unknown values."""
     string_list = {"anyOf": [{"type": "array", "items": {"type": "string"}}, {"type": "null"}]}
     properties = {"event_type": {"type": "string", "enum": event_types},
                   "event_label": {"type": "string"},
@@ -366,7 +365,7 @@ class Act:
     slot: str = ""
 
 class ResponseWriter:
-    """Phrases the reply of the agent with a small instruct LLM (Ministral 3B), following the instruction of the policy."""
+    """Phrases the reply of the agent with an LLM, following the instruction of the policy."""
 
     def __init__(self, client: OpenAI, model, temperature=0.4, nr_of_turns=6):
         self.client = client
@@ -376,7 +375,6 @@ class ResponseWriter:
 
     def write(self, name, history, act: Act):
         """The reply for the act, or None if the writer failed."""
-        #warm
         system = f"""
             You are Leolani, a friendly interviewer talking
             with {name} about their day.
@@ -515,13 +513,6 @@ class Actioninterviewer:
         return PARTS_OF_THE_DAY[self.part]
 
     ## Talking
-    # def start(self):
-    #     self.turn_id = 1
-    #     return self.speak(Act(
-    #         "Greet the user, say you would like to hear about their day, part by part, and that they can type 'stop' "
-    #         "at any time. Then ask for their name.",
-    #         "Hi! I would like to hear about your day, part by part. You can type 'stop' at any time. What is your name?"))
-
     def start(self):
         self.turn_id = 1
         return self.speak(Act(
@@ -647,54 +638,6 @@ class Actioninterviewer:
                 "What were you doing when this photo was taken?"
             )
 
-
-    """
-    def respond_to_photo(self, observations):
-        
-
-        if not observations or self.state not in {"part", "more"}:
-            return None
-
-        visual_context = ". ".join(observations)
-
-        instruction = (
-            f"The user shared a photo. The visual system detected: "
-            f"{visual_context}. "
-            "Briefly describe what is visible and ask what activity "
-            "the user was doing when the photo was taken. "
-            "Do not assume the activity, time or people involved."
-        )
-
-        self.turn_id += 1
-        self.question_id = self.turn_id
-
-        return self.speak(Act(
-            instruction,
-            "Could you tell me what you were doing in this photo?"
-        ))
-    """
-
-    ## Getting to know the user
-    # def _on_name(self, utterance):
-    #     self.name = parse_name(utterance)
-    #     self.state = "pronoun"
-    #     return Act(f"Say it is nice to meet {self.name}. Then ask clearly which pronouns {self.name} would like you to "
-    #                f"use for them in your notes about their day. Name all three options: he/him, she/her or they/them.",
-    #                f"Nice to meet you, {self.name}! Which pronouns should I use for you in my notes: "
-    #                f"he/him, she/her or they/them?",
-    #                keywords=("she", "they"))
-         
-         
-    # def _on_pronoun(self, utterance):
-    #     words = set(re.findall(r"[a-z]+", utterance.lower()))
-    #     self.pronoun = "her" if words & {"she", "her"} else "his" if words & {"he", "him", "his"} else "their"
-    #     self.state = "home"
-    #     return Act("Thank them. Then ask where they live, the town and the country.",
-    #                "Where do you live? Please give the town and the country.")
-
-    # def _on_home(self, utterance):
-    #     self.home = utterance.strip(" .") or "unknown"
-    #     return self.ask_part(0)
 
     def extract_personal_details(self, utterance):
         """Extract personal details using the slot LLM."""
@@ -953,22 +896,6 @@ class Actioninterviewer:
 
         return self.ask_next()
 
-    # def _on_slot(self, utterance):
-    #     self.turns.append(("Agent", self.question_id, self.question))
-    #     self.turns.append(("User", self.turn_id, utterance))
-
-    #     # Check which slots have now been answered
-    #     mentioned = self.get_mentioned_slots()
-
-    #     # Remove answered slots or slots that have been asked twice
-    #     self.pending_slots = [
-    #         slot for slot in self.pending_slots
-    #         if not mentioned.get(slot, False)
-    #         and self.slot_attempts.get(slot, 0) < 2
-    #     ]
-
-    #     return self.ask_next()
-
 
     def save_action(self):
         self.add_event()
@@ -989,7 +916,6 @@ class Actioninterviewer:
     ## The slot LLM
     def get_focus(self):
         return f"The activity to fill in is: {self.action['label']} ({self.action['text']})"
-
 
 
     def get_conversation(self):
@@ -1058,67 +984,6 @@ class Actioninterviewer:
             f"{self.get_focus()}"
         )
 
-    
-
-    """
-    def get_conversation(self):
-        turns = "\n".join(
-            f"{speaker}: {text}"
-            for speaker, _, text in self.turns
-        )
-
-        previous_activities = []
-
-        for event in self.day.values():
-            previous_activities.append({
-                "activity": event.get("event_label"),
-                "when": event.get("when"),
-                "how_long": event.get("how_long"),
-                "where": event.get("where"),
-                "with_whom": event.get("with_whom")
-            })
-
-        context = (
-            "Previously recorded activities "
-            "(may contain inferred values):\n"
-            + json.dumps(previous_activities, ensure_ascii=False)
-        )
-
-        return f"{context}\n\n{turns}\n\n{self.get_focus()}"
-
-    """
-    
-    # def get_conversation(self):
-    #     turns = "\n".join(f"{speaker}: {text}" for speaker, _, text in self.turns)
-    #     return f"{turns}\n\n{self.get_focus()}"
-
-    # def extract_actions(self):
-    #     """Asks the slot LLM for the separate actions in the answer about a part of the day, in temporal order."""
-    #     noted = ""
-    #     if self.part_labels:
-    #         noted = f"\nThese were already noted, do not list them again: {', '.join(self.part_labels)}."
-    #     instruction = f"""
-    #         You list the actions in the {self.part_name} of {self.name} from what {self.name} said in an interview.
-    #         Return a JSON object with a list of actions, one for each separate thing {self.name} did, in the order in
-    #         which they happened. If the user does not say when, put them in the order that makes sense,
-    #         e.g. waking up before breakfast. Each action has:
-    #         - label: a short label, e.g. "breakfast" or "cycling to work"
-    #         - text: what the user said about this action, copied from the answer, only the part about this action
-    #         Only use what the user said. Return an empty list if the user did not do anything or has nothing to tell.{noted}
-    #         """
-    #     try:
-    #         response = self.client.chat.completions.create(
-    #             model=self.model, temperature=0,
-    #             messages=[{"role": "system", "content": instruction},
-    #                       {"role": "user", "content": f"Agent: {self.part_question}\nUser: {self.part_answer}\n\nJSON:"}],
-    #             response_format={"type": "json_schema", "json_schema": {"name": "actions", "schema": ACTIONS_SCHEMA}})
-    #         actions = parse_json(response.choices[0].message.content).get("actions", [])
-    #     except Exception as e:
-    #         print("Could not list the actions:", e)
-    #         return []
-    #     return [{"label": str(action.get("label") or "").strip() or "activity",
-    #              "text": str(action.get("text") or "").strip() or self.part_answer}
-    #             for action in actions if isinstance(action, dict)]
 
     def extract_actions(self):
         """Extracts all distinct activities from the user's answer,
@@ -1462,43 +1327,7 @@ class Actioninterviewer:
         )
 
         return self.slot_statuses
-    # def get_mentioned_slots(self):
-    #     """Asks the slot LLM which slots the user already answered about this action, so that the agent only asks for
-    #     the others. A yes/no question per slot is more reliable than checking which slots the LLM leaves empty,
-    #     since the LLM tends to guess the slots that were not mentioned."""
-    #     instruction = """
-    #         Read what the user said and tell for each question whether the user already answered it for the
-    #         activity at the end. Only that activity counts, not the other activities in the answer.
-    #         - with_whom: who took part in the activity, or that the user was alone
-    #         - what: the specific content, objects or topics involved in
-    #             the activity. The activity label alone is not sufficient.
-    #             For example, "I had breakfast" is false, while
-    #             "I had eggs for breakfast" is true.
-    #         - with_what: the tools, devices or vehicles that were used
-    #         - where: the place where it happened
-    #         - start_time: the clock time at which it started
-    #         - how_long: how long it took
 
-    #         Do not confuse activity labels with slot values.
-    #         Only consider information confirmed by the user
-    #         for the current activity.
-    #         Answer true only if the user explicitly answered the slot,
-    #         including when the answer is nobody or nothing.
-
-    #         Also answer true if the user explicitly says they do not
-    #         know, do not remember or do not want to answer that slot.
-
-    #         Answer false if the slot has not been addressed or if
-    #         you would have to guess.
-    #         """
-    #     schema = {"type": "object", "required": SLOT_ORDER,
-    #             "properties": {slot: {"type": "boolean"} for slot in SLOT_ORDER}}
-    #     response = self.client.chat.completions.create(
-    #         model=self.model, temperature=0,
-    #         messages=[{"role": "system", "content": instruction},
-    #                 {"role": "user", "content": self.get_conversation() + "\n\nJSON:"}],
-    #         response_format={"type": "json_schema", "json_schema": {"name": "mentioned", "schema": schema}})
-    #     return parse_json(response.choices[0].message.content)
 
     def get_example_where(self):
         # the home of the user as the end of the example for where, e.g. ["Leiden", "the Netherlands", "Europe"]
@@ -1647,8 +1476,9 @@ class Actioninterviewer:
         return photo
 
     def make_event(self, slots):
-        """An event with the slots in the order of the example days. A start time or duration that the user did not
-        give is left out: when then only has the part of the day and how_long is null."""
+        """Construct an event in the format of the example days.
+        Unknown start times fall back to the part of the day,
+        and unknown durations are stored as null."""
         start_time = slots.get("start_time")
         if not start_time or not re.fullmatch(r"([01][0-9]|2[0-3]):[0-5][0-9]", start_time):
             start_time = None
