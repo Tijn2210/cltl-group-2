@@ -44,5 +44,5 @@ htmlcov/
 # models folder
 ./models/
 
-# Local configuration
+# local configuration
 config/custom.config
